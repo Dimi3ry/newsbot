@@ -10,8 +10,9 @@ from alerts import notify_owner
 from cards import make_card
 from fulltext import fetch_full_text
 from history import add_item, load_history, save_history, update_feed_health
-from news import fetch_news, is_duplicate, is_quiet_time
+from news import fetch_news, is_duplicate, is_quiet_time, is_russia_related
 from publishers import TelegramPublisher, VKPublisher, publish_to_all
+from summarize import summarize
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 log = logging.getLogger("bot")
@@ -36,18 +37,34 @@ def run_news(publishers: list, force: bool = False) -> None:
     history = load_history(config.HISTORY_FILE)
     items, stats = fetch_news(config.RSS_FEEDS, per_feed=config.FETCH_PER_FEED)
     broken, recovered = update_feed_health(history, stats, config.FEED_FAIL_THRESHOLD)
-    posted, failures = 0, []
+    posted, failures, skipped = 0, [], 0
 
     try:
         for item in items:  # самые свежие вперёд
             if is_duplicate(item, history["items"], config.FUZZY_THRESHOLD):
                 continue
 
-            # Полный текст статьи (выжимается в compose_post)
+            # Фильтр: только новости про Россию
+            if not is_russia_related(item["title"], item.get("description", "")):
+                skipped += 1
+                continue
+
+            # Полный текст статьи
             if config.FULLTEXT_ENABLED:
                 full = fetch_full_text(item["link"], timeout=config.FULLTEXT_TIMEOUT)
                 if full:
                     item["full_text"] = full
+
+            # Выжимка + проверка минимальной длины
+            budget = config.POST_TEXT_LIMIT - 50 - len(item["title"]) - 2  # 50 = шапка
+            body = (item.get("full_text") or item.get("description") or "").strip()
+            summary = summarize(body, max(budget, 0), title=item["title"])
+            if len(summary) < config.MIN_SUMMARY_CHARS:
+                skipped += 1
+                log.info("Пропуск: выжимка слишком короткая (%d символов) — %s",
+                         len(summary), item["title"][:60])
+                continue
+            item["summary"] = summary
 
             # Нет фото из RSS → фирменная карточка
             if not item.get("image"):
@@ -65,15 +82,15 @@ def run_news(publishers: list, force: bool = False) -> None:
                          for name, ok in results.items() if not ok]
 
             if posted >= config.MAX_POSTS_PER_RUN:
-                break  # одна новость опубликована — стоп
+                break
             time.sleep(config.POST_DELAY_SECONDS)
     finally:
         save_history(history, config.HISTORY_FILE)
 
     if posted == 0:
-        log.info("Новых новостей нет — запуск без публикации")
+        log.info("Новых новостей нет — запуск без публикации (пропущено: %d)", skipped)
     else:
-        log.info("Опубликовано новостей: %s", posted)
+        log.info("Опубликовано: %d, пропущено: %d", posted, skipped)
 
     names = {f["url"]: f["source"] for f in config.RSS_FEEDS}
     if broken:
