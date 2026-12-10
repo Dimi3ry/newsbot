@@ -1,0 +1,53 @@
+name: News Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Игнорировать тихий час"
+        type: boolean
+        default: false
+
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore history
+        uses: actions/cache/restore@v4
+        with:
+          path: news_history.json
+          key: news-history-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: news-history-
+
+      - name: Run bot
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          VK_ACCESS_TOKEN: ${{ secrets.VK_ACCESS_TOKEN }}
+          VK_GROUP_ID: ${{ secrets.VK_GROUP_ID }}
+        run: python bot.py ${{ (inputs.force == true || inputs.force == 'true') && '--force' || '' }}
+
+      - name: Save history
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: news_history.json
+          key: news-history-${{ github.run_id }}-${{ github.run_attempt }}
