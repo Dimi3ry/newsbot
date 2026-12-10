@@ -3,7 +3,7 @@ import os
 import pytest
 
 from history import add_item, load_history, save_history, update_feed_health
-from news import categorize, clean_html, entry_timestamp, extract_image, is_duplicate, is_quiet_time
+from news import categorize, clean_html, entry_timestamp, extract_image, is_duplicate, is_quiet_time, is_russia_related
 from publishers import compose_post
 
 ITEM = {
@@ -239,3 +239,17 @@ def test_make_card():
     assert os.path.exists(path)
     with Image.open(path) as im:
         assert im.size == (1280, 720)
+
+
+def test_is_russia_related_positive():
+    assert is_russia_related("Путин провёл совещание по экономике") is True
+    assert is_russia_related("Курс рубля вырос на торгах в Москве") is True
+    assert is_russia_related("Сборная России по хоккею вышла в финал") is True
+    assert is_russia_related("Газпром увеличил поставки в Китай") is True
+    assert is_russia_related("В Новосибирске открыли новый метрополитен") is True
+
+
+def test_is_russia_related_negative():
+    assert is_russia_related("Biden meets with European leaders in Brussels") is False
+    assert is_russia_related("Apple представила новый iPhone в Калифорнии") is False
+    assert is_russia_related("Финал Лиги чемпионов пройдёт в Стамбуле") is False
