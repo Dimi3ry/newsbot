@@ -15,16 +15,25 @@ logger = logging.getLogger(__name__)
 
 
 def compose_post(item: dict, limit: int = POST_TEXT_LIMIT) -> str:
-    """Шапка + заголовок + выжимка сути. Без ссылок, без многоточий,
+    """Шапка + заголовок + выжимка. Без ссылок, без многоточий,
     заканчивается целым предложением. Гарантированно <= limit."""
     category = item.get("category", "общество")
     emoji = CATEGORY_EMOJI.get(category, "📰")
     header = f"📰 {BRAND_NAME}\n{emoji} #{category}\n\n"
     title = (item.get("title") or "").strip()
-    body = (item.get("full_text") or item.get("description") or "").strip()
+
+    # Готовая выжимка (сделана в bot.py) либо полный текст / описание
+    body = (item.get("summary")
+            or item.get("full_text")
+            or item.get("description")
+            or "").strip()
 
     budget = limit - len(header) - len(title) - 2
-    body = summarize(body, max(budget, 0), title=title)
+    if item.get("summary"):  # уже сжато — просто вставляем
+        body = body[:max(budget, 0)]
+    else:
+        body = summarize(body, max(budget, 0), title=title)
+
     post = header + title
     if body:
         post += "\n\n" + body
