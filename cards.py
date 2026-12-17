@@ -39,6 +39,20 @@ def ensure_font() -> str:
 def wrap_words(text, max_width, measure):
     lines, current = [], ""
     for word in text.split():
+        if measure(word) > max_width:
+            # Слишком длинное слово (URL, хештег) — режем по символам, чтобы не вылезло за карточку
+            if current:
+                lines.append(current)
+                current = ""
+            chunk = ""
+            for ch in word:
+                if chunk and measure(chunk + ch) > max_width:
+                    lines.append(chunk)
+                    chunk = ch
+                else:
+                    chunk += ch
+            current = chunk
+            continue
         trial = f"{current} {word}".strip()
         if not current or measure(trial) <= max_width:
             current = trial
@@ -70,14 +84,16 @@ def make_card(title: str, category: str, source: str) -> str:
 
     title = title or "Без заголовка"
     max_w = config.CARD_W - 2 * m
-    for size in range(68, 40, -4):
+    max_lines = 6
+    for size in range(68, 35, -4):
         head_font = ImageFont.truetype(font_path, size)
         lines = wrap_words(title, max_w, lambda s: d.textlength(s, font=head_font))
-        if len(lines) <= 5:
+        if len(lines) <= max_lines:
             break
-    if len(lines) > 5:
-        lines = lines[:5]
-        lines[4] = lines[4].rstrip(" .,") + "…"
+    if len(lines) > max_lines:
+        # Без многоточий: обрезаем по границе строки и ставим точку.
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1].rstrip(" .,;:—") + "."
 
     y = 210
     for line in lines:

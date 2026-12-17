@@ -32,7 +32,9 @@ jobs:
       - name: Restore history
         uses: actions/cache/restore@v4
         with:
-          path: news_history.json
+          path: |
+            news_history.json
+            fonts/
           key: news-history-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: news-history-
 
@@ -49,5 +51,7 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: news_history.json
+          path: |
+            news_history.json
+            fonts/
           key: news-history-${{ github.run_id }}-${{ github.run_attempt }}

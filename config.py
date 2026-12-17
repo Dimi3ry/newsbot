@@ -34,6 +34,7 @@ QUIET_START = 0
 QUIET_END = 7
 
 FEED_FAIL_THRESHOLD = 6
+FEED_TIMEOUT = 15
 
 # Полный текст новости (скачивается, затем выжимается)
 FULLTEXT_ENABLED = True

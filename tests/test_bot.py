@@ -3,8 +3,11 @@ import os
 import pytest
 
 from history import add_item, load_history, save_history, update_feed_health
-from news import categorize, clean_html, entry_timestamp, extract_image, is_duplicate, is_quiet_time, is_russia_related
-from publishers import compose_post
+from news import (
+    categorize, clean_html, entry_timestamp, extract_image, find_duplicate,
+    is_duplicate, is_quiet_time, is_russia_related,
+)
+from publishers import build_header, compose_post
 
 ITEM = {
     "source": "ТАСС",
@@ -253,3 +256,154 @@ def test_is_russia_related_negative():
     assert is_russia_related("Biden meets with European leaders in Brussels") is False
     assert is_russia_related("Apple представила новый iPhone в Калифорнии") is False
     assert is_russia_related("Финал Лиги чемпионов пройдёт в Стамбуле") is False
+
+
+@pytest.mark.parametrize("title", [
+    "Франция усиливает охрану границ",
+    "Новый тип вакцины показал эффективность",
+    "Наша сборная готовится к турниру",
+    "Вкусный рецепт на каждый день",
+    "Читатели выбрали лучшую книгу года",
+    "Иностранные компании уходят с рынка",
+    "Транспорт в Берлине остановился",
+    "Иран назвал условие завершения войны",
+    "Мерц заявил о новой фазе в конфликте",
+    "Хоккеист Овечкин считает, что не заслуживает награды",
+    "Глава Минторга США отверг обвинения по делу о чипах",
+    "ТЦК заблокировали движение в нескольких регионах Украины",
+    "Конгресс преодолел вето Трампа на раскрытие материалов",
+    "«Яндекс» устранил причину списаний денег у пользователей",
+])
+def test_russia_filter_no_false_positives(title):
+    assert is_russia_related(title) is False
+
+
+@pytest.mark.parametrize("title", [
+    "Путин провёл совещание по экономике",
+    "Курс рубля вырос на торгах в Москве",
+    "Сборная России по хоккею вышла в финал",
+    "Газпром увеличил поставки в Китай",
+    "В Новосибирске открыли новый метрополитен",
+    "В МИД России удивились словам посла Японии",
+    "РФ надеется на конструктивный диалог",
+    "В Махачкале на рынке отключили газ",
+    "В ДНР за сутки пострадали четыре человека",
+    "Бойцы СВО вернулись домой",
+    "В Калмыкии трудоустроили ветеранов",
+    "Совет Федерации одобрил закон",
+    "ЦБ сохранил ключевую ставку",
+    "В Чите открыли новый театр",
+])
+def test_russia_filter_true_positives(title):
+    assert is_russia_related(title) is True
+
+
+@pytest.mark.parametrize("title,expected", [
+    ("В центре Парижа открыли музей", "общество"),
+    ("Банкет в честь победы", "общество"),
+    ("Оценка рисков для рынка", "общество"),
+    ("Газета опубликовала расследование", "общество"),
+    ("Курс доллара снизился", "экономика"),
+    ("Цена нефти выросла", "экономика"),
+    ("Путин провёл совещание", "политика"),
+    ("Хоккеист забил гол в матче", "спорт"),
+    ("Запуск новой ракеты-носителя", "технологии"),
+    ("В городе произошёл пожар", "происшествия"),
+])
+def test_categorize_no_false_matches(title, expected):
+    assert categorize(title) == expected
+
+
+def test_summarize_passthrough_fixes_ending():
+    from summarize import summarize
+    assert summarize("Короткая новость без точки...", 500) == "Короткая новость без точки."
+    assert summarize("Короткая новость без точки", 500) == "Короткая новость без точки."
+    assert summarize("Новость!", 500) == "Новость!"
+
+
+def test_summarize_never_exceeds_budget():
+    from summarize import summarize
+    for text in ["а" * 10, "Очень длинное предложение без точек, " * 30 + "конец",
+                 "Предложение первое есть. Второе предложение тоже есть."]:
+        for budget in (1, 5, 20, 50):
+            result = summarize(text, budget, title="тест")
+            assert len(result) <= budget
+            assert "…" not in result
+            if result:
+                assert result[-1] in ".!?"
+
+
+def test_compose_summary_not_cut_mid_sentence():
+    first = "Первое предложение новости целиком и полностью."
+    second = "Второе предложение тоже довольно длинное для проверки."
+    item = dict(ITEM, summary=f"{first} {second}")
+    limit = len(build_header("экономика")) + len(ITEM["title"]) + 2 + len(first) + 5
+    post = compose_post(item, limit)
+    assert len(post) <= limit
+    assert post.endswith(first)
+
+
+def test_compose_very_long_title_within_limit():
+    item = dict(ITEM, title="Д" * 1500, full_text="Текст. " * 100)
+    post = compose_post(item, 950)
+    assert len(post) <= 950
+    assert "…" not in post
+
+
+def test_history_tracks_published_platforms():
+    history = {"items": []}
+    item = {"title": "Новость", "link": "http://a", "category": "общество", "source": "s"}
+    add_item(history, item, limit=10, published_to=["telegram"])
+    record = find_duplicate({"title": "Новость", "link": "http://b"}, history["items"])
+    assert record["published_to"] == ["telegram"]
+
+
+def test_run_news_retries_only_failed_platform(tmp_path, monkeypatch):
+    import time as _time
+
+    import bot
+    import config
+
+    item = {
+        "source": "ТАСС",
+        "title": "Путин провёл совещание по экономике",
+        "description": "Подробное описание новости про экономику России. " * 10,
+        "link": "https://example.com/news",
+        "image": None,
+        "category": "политика",
+        "published": 1.0,
+    }
+    hist_path = str(tmp_path / "history.json")
+    monkeypatch.setattr(config, "HISTORY_FILE", hist_path)
+    monkeypatch.setattr(config, "FULLTEXT_ENABLED", False)
+    monkeypatch.setattr(config, "MIN_SUMMARY_CHARS", 20)
+    monkeypatch.setattr(bot, "fetch_news", lambda *a, **k: ([dict(item)], {}))
+    monkeypatch.setattr(bot, "make_card", lambda *a, **k: "card.png")
+    monkeypatch.setattr(bot, "notify_owner", lambda text: None)
+    monkeypatch.setattr(_time, "sleep", lambda s: None)
+
+    class FakePublisher:
+        def __init__(self, name, ok):
+            self.name, self.ok = name, ok
+            self.calls = 0
+
+        def publish(self, it):
+            self.calls += 1
+            return self.ok
+
+    tg, vk = FakePublisher("telegram", True), FakePublisher("vk", False)
+    bot.run_news([tg, vk], force=True)
+    saved = load_history(hist_path)
+    assert saved["items"][0]["published_to"] == ["telegram"]
+    assert (tg.calls, vk.calls) == (1, 1)
+
+    # Второй запуск: новость уже в TG — досылаем только в VK
+    vk.ok = True
+    bot.run_news([tg, vk], force=True)
+    saved = load_history(hist_path)
+    assert saved["items"][0]["published_to"] == ["telegram", "vk"]
+    assert (tg.calls, vk.calls) == (1, 2)
+
+    # Третий запуск: всё опубликовано — не публикуем повторно
+    bot.run_news([tg, vk], force=True)
+    assert (tg.calls, vk.calls) == (1, 2)

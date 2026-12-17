@@ -34,15 +34,29 @@ def _words(text: str) -> list[str]:
     return [w for w in _WORD.findall(text.lower()) if len(w) > 2 and w not in _STOP]
 
 
+def _finalize(text: str) -> str:
+    """Убирает хвостовые многоточия и гарантирует точку/!/? в конце."""
+    result = (text or "").strip().lstrip(".,;:— ")
+    result = result.rstrip("…. ").rstrip()
+    if result and result[-1] not in ".!?":
+        result += "."
+    return result
+
+
 def _fallback_cut(sentence: str, budget: int) -> str:
     """Одно гигантское предложение: режем по запятой/пробелу, ставим точку."""
-    cut = sentence[:budget].rstrip()
+    if budget <= 1:
+        return ""
+    cut = sentence[:budget - 1].rstrip()
     for sep in (",", ";", " —", " "):
         pos = cut.rfind(sep)
         if pos >= budget // 2:
             cut = cut[:pos]
             break
-    return cut.rstrip(" ,;:-—") + "."
+    cut = cut.rstrip(" ,;:-—.…!?")
+    if not cut:
+        cut = sentence[:budget - 1].rstrip(" ,;:-—.…!?")
+    return cut + "."
 
 
 def summarize(text: str, budget: int, title: str = "") -> str:
@@ -51,7 +65,9 @@ def summarize(text: str, budget: int, title: str = "") -> str:
     if budget <= 0:
         return ""
     if len(text) <= budget:
-        return text
+        candidate = _finalize(text)
+        if len(candidate) <= budget:
+            return candidate
 
     sentences = split_sentences(text)
     if not sentences:
@@ -84,8 +100,7 @@ def summarize(text: str, budget: int, title: str = "") -> str:
         return _fallback_cut(sentences[order[0]], budget)
 
     chosen.sort()  # возвращаем порядок оригинала — связное чтение
-    result = " ".join(sentences[i] for i in chosen).lstrip(".,;:— ").rstrip()
-    result = result.rstrip("…. ")  # никаких многоточий в конце
-    if result and result[-1] not in ".!?":
-        result += "."
+    result = _finalize(" ".join(sentences[i] for i in chosen))
+    if len(result) > budget:  # редкий случай: завершающая точка вышла за бюджет
+        result = _fallback_cut(result, budget)
     return result

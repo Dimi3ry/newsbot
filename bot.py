@@ -10,8 +10,8 @@ from alerts import notify_owner
 from cards import make_card
 from fulltext import fetch_full_text
 from history import add_item, load_history, save_history, update_feed_health
-from news import fetch_news, is_duplicate, is_quiet_time, is_russia_related
-from publishers import TelegramPublisher, VKPublisher, publish_to_all
+from news import fetch_news, find_duplicate, is_quiet_time, is_russia_related
+from publishers import TelegramPublisher, VKPublisher, post_budget, publish_to_all
 from summarize import summarize
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -35,14 +35,23 @@ def run_news(publishers: list, force: bool = False) -> None:
         return
 
     history = load_history(config.HISTORY_FILE)
-    items, stats = fetch_news(config.RSS_FEEDS, per_feed=config.FETCH_PER_FEED)
+    items, stats = fetch_news(config.RSS_FEEDS, per_feed=config.FETCH_PER_FEED,
+                              timeout=config.FEED_TIMEOUT)
     broken, recovered = update_feed_health(history, stats, config.FEED_FAIL_THRESHOLD)
     posted, failures, skipped = 0, [], 0
 
     try:
         for item in items:  # самые свежие вперёд
-            if is_duplicate(item, history["items"], config.FUZZY_THRESHOLD):
-                continue
+            match = find_duplicate(item, history["items"], config.FUZZY_THRESHOLD)
+            targets = publishers
+            if match is not None:
+                done = match.get("published_to")
+                if not isinstance(done, list):
+                    # старые записи без разбивки по платформам считаем опубликованными везде
+                    continue
+                targets = [p for p in publishers if p.name not in done]
+                if not targets:
+                    continue
 
             # Фильтр: только новости про Россию
             if not is_russia_related(item["title"], item.get("description", "")):
@@ -56,9 +65,8 @@ def run_news(publishers: list, force: bool = False) -> None:
                     item["full_text"] = full
 
             # Выжимка + проверка минимальной длины
-            budget = config.POST_TEXT_LIMIT - 50 - len(item["title"]) - 2  # 50 = шапка
             body = (item.get("full_text") or item.get("description") or "").strip()
-            summary = summarize(body, max(budget, 0), title=item["title"])
+            summary = summarize(body, post_budget(item), title=item["title"])
             if len(summary) < config.MIN_SUMMARY_CHARS:
                 skipped += 1
                 log.info("Пропуск: выжимка слишком короткая (%d символов) — %s",
@@ -73,11 +81,19 @@ def run_news(publishers: list, force: bool = False) -> None:
                 except Exception as e:
                     log.warning("Карточка не создана (%s) — пост без картинки", e)
 
-            results = publish_to_all(item, publishers)
-            if any(results.values()):
-                add_item(history, item, config.MAX_HISTORY)
+            # Публикуем только на те платформы, где новости ещё нет:
+            # так частичный сбой (например, VK лёг) дозаправляется в следующий запуск.
+            results = publish_to_all(item, targets)
+            succeeded = [name for name, ok in results.items() if ok]
+            if succeeded:
+                if match is not None:
+                    done = match.get("published_to") or []
+                    match["published_to"] = sorted(set(done) | set(succeeded))
+                else:
+                    add_item(history, item, config.MAX_HISTORY, published_to=succeeded)
                 posted += 1
-                log.info("Опубликовано [%s] %s", item["category"], item["title"][:60])
+                log.info("Опубликовано [%s] %s (%s)",
+                         item["category"], item["title"][:60], ", ".join(succeeded))
             failures += [f"{item['title'][:40]} -> {name}"
                          for name, ok in results.items() if not ok]
 
@@ -108,7 +124,12 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="игнорировать тихий час")
     args = parser.parse_args()
 
-    publishers = init_publishers()
+    try:
+        publishers = init_publishers()
+    except Exception:
+        notify_owner("Не удалось инициализировать платформы:\n"
+                     + traceback.format_exc(limit=3))
+        raise
     if not publishers:
         notify_owner("Не настроена ни одна платформа! Проверьте секреты.")
         sys.exit(1)

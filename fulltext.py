@@ -18,7 +18,11 @@ def fetch_full_text(url: str, timeout: int = 15) -> str | None:
     try:
         resp = requests.get(url, timeout=timeout, headers=HEADERS)
         resp.raise_for_status()
-        resp.encoding = resp.apparent_encoding  # корректная кириллица
+        # Если кодировка не указана в заголовках, requests подставляет ISO-8859-1 —
+        # в этом случае определяем кодировку по содержимому (корректная кириллица).
+        encoding = getattr(resp, "encoding", None)
+        if not encoding or encoding.lower() == "iso-8859-1":
+            resp.encoding = resp.apparent_encoding
         text = trafilatura.extract(
             resp.text,
             include_comments=False,

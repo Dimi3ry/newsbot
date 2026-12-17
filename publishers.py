@@ -14,25 +14,40 @@ from summarize import summarize
 logger = logging.getLogger(__name__)
 
 
+def build_header(category: str = "общество") -> str:
+    """Шапка поста: бренд, эмодзи и хештег категории."""
+    emoji = CATEGORY_EMOJI.get(category, "📰")
+    return f"📰 {BRAND_NAME}\n{emoji} #{category}\n\n"
+
+
+def post_budget(item: dict, limit: int = POST_TEXT_LIMIT) -> int:
+    """Сколько символов остаётся под выжимку (без шапки, заголовка и отступов)."""
+    header = build_header(item.get("category", "общество"))
+    title = (item.get("title") or "").strip()
+    return max(limit - len(header) - len(title) - 2, 0)
+
+
 def compose_post(item: dict, limit: int = POST_TEXT_LIMIT) -> str:
     """Шапка + заголовок + выжимка. Без ссылок, без многоточий,
     заканчивается целым предложением. Гарантированно <= limit."""
     category = item.get("category", "общество")
-    emoji = CATEGORY_EMOJI.get(category, "📰")
-    header = f"📰 {BRAND_NAME}\n{emoji} #{category}\n\n"
+    header = build_header(category)
     title = (item.get("title") or "").strip()
 
-    # Готовая выжимка (сделана в bot.py) либо полный текст / описание
+    # Если даже заголовок не влезает — аккуратно укорачиваем его.
+    max_title = max(limit - len(header) - 2, 0)
+    if len(title) > max_title:
+        title = title[:max_title].rstrip(" ,;:—")
+
+    # Готовая выжимка (сделана в bot.py) либо полный текст / описание.
+    # Даже готовую выжимку при необходимости пересобираем по предложениям,
+    # а не режем посреди слова.
     body = (item.get("summary")
             or item.get("full_text")
             or item.get("description")
             or "").strip()
-
-    budget = limit - len(header) - len(title) - 2
-    if item.get("summary"):  # уже сжато — просто вставляем
-        body = body[:max(budget, 0)]
-    else:
-        body = summarize(body, max(budget, 0), title=title)
+    budget = max(limit - len(header) - len(title) - 2, 0)
+    body = summarize(body, budget, title=title)
 
     post = header + title
     if body:

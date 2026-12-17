@@ -23,12 +23,16 @@ def save_history(history: dict, path: str) -> None:
         json.dump(history, f, ensure_ascii=False, indent=2)
 
 
-def add_item(history: dict, item: dict, limit: int = 500) -> None:
+def add_item(history: dict, item: dict, limit: int = 500,
+             published_to: list | None = None) -> dict:
     record = {k: item[k] for k in ("source", "title", "link", "category") if k in item}
     record["posted_at"] = datetime.now(timezone.utc).isoformat()
+    if published_to is not None:
+        record["published_to"] = list(published_to)
     history["items"].append(record)
     if len(history["items"]) > limit:
         history["items"] = history["items"][-limit:]
+    return record
 
 
 def update_feed_health(history: dict, stats: dict, threshold: int) -> tuple[list, list]:

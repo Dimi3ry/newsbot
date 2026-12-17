@@ -1,7 +1,7 @@
 # 📰 ЧЕСТНО | НОВОСТИ
 
-[![News Bot](https://github.com/USERNAME/chestno-news-bot/actions/workflows/news.yml/badge.svg)](https://github.com/USERNAME/chestno-news-bot/actions/workflows/news.yml)
-[![Tests](https://github.com/USERNAME/chestno-news-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/USERNAME/chestno-news-bot/actions/workflows/tests.yml)
+[![News Bot](https://github.com/Dimi3ry/newsbot/actions/workflows/news.yml/badge.svg)](https://github.com/Dimi3ry/newsbot/actions/workflows/news.yml)
+[![Tests](https://github.com/Dimi3ry/newsbot/actions/workflows/tests.yml/badge.svg)](https://github.com/Dimi3ry/newsbot/actions/workflows/tests.yml)
 
 Новостной бот: RSS (РИА, ТАСС, Lenta, РБК, Коммерсантъ, Интерфакс) → **Telegram + ВКонтакте**.
 GitHub Actions + cron-job.org. Без сервера.
@@ -26,6 +26,6 @@ GitHub Actions + cron-job.org. Без сервера.
 
 ## Запуск
 Расписание в cron-job.org: POST на
-`https://api.github.com/repos/USERNAME/chestno-news-bot/actions/workflows/news.yml/dispatches`
+`https://api.github.com/repos/Dimi3ry/newsbot/actions/workflows/news.yml/dispatches`
 Body: `{"ref":"main","inputs":{"force":"false"}}`
 Ручной запуск: Actions → News Bot → Run workflow.
