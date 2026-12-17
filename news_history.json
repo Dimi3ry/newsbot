@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "source": "Интерфакс",
+      "title": "ЦБ РФ рассмотрит вопрос о ставке, аналитики ждут ее сохранения на уровне 14%",
+      "link": "https://www.interfax.ru/russia/1136375",
+      "category": "экономика",
+      "posted_at": "2026-12-17T21:37:08.321077+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
+    }
+  ],
+  "feed_health": {
+    "https://ria.ru/export/rss2/archive/index.xml": {
+      "fail_count": 0,
+      "last_ok": "2026-12-17T21:36:59.372954+00:00"
+    },
+    "https://tass.ru/rss/v2.xml": {
+      "fail_count": 0,
+      "last_ok": "2026-12-17T21:36:59.372967+00:00"
+    },
+    "https://lenta.ru/rss": {
+      "fail_count": 0,
+      "last_ok": "2026-12-17T21:36:59.372969+00:00"
+    },
+    "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
+      "fail_count": 1
+    },
+    "https://www.kommersant.ru/RSS/news.xml": {
+      "fail_count": 0,
+      "last_ok": "2026-12-17T21:36:59.372972+00:00"
+    },
+    "https://www.interfax.ru/rss.asp": {
+      "fail_count": 0,
+      "last_ok": "2026-12-17T21:36:59.372973+00:00"
+    }
+  }
+}
