@@ -1,3 +1,4 @@
+import io
 import os
 
 import pytest
@@ -407,3 +408,197 @@ def test_run_news_retries_only_failed_platform(tmp_path, monkeypatch):
     # Третий запуск: всё опубликовано — не публикуем повторно
     bot.run_news([tg, vk], force=True)
     assert (tg.calls, vk.calls) == (1, 2)
+
+
+# --- Повторы и отправка фото ---
+
+def test_call_with_retries_retries_transient(monkeypatch):
+    import publishers
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
+    calls = {"n": 0}
+
+    def flaky():
+        calls["n"] += 1
+        if calls["n"] < 3:
+            raise ConnectionError("boom")
+        return "ok"
+
+    assert publishers.call_with_retries(flaky, attempts=3) == "ok"
+    assert calls["n"] == 3
+
+
+def test_call_with_retries_no_retry_on_client_error(monkeypatch):
+    import publishers
+    from telebot.apihelper import ApiTelegramException
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
+    calls = {"n": 0}
+
+    def bad():
+        calls["n"] += 1
+        raise ApiTelegramException(
+            "sendMessage", None, {"error_code": 400, "description": "Bad Request"}
+        )
+
+    with pytest.raises(ApiTelegramException):
+        publishers.call_with_retries(bad, attempts=3)
+    assert calls["n"] == 1
+
+
+def test_retry_after_from_telegram_429(monkeypatch):
+    import publishers
+    from telebot.apihelper import ApiTelegramException
+    sleeps = []
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: sleeps.append(s))
+
+    def limited():
+        raise ApiTelegramException(
+            "sendMessage", None,
+            {"error_code": 429, "description": "Too Many Requests",
+             "parameters": {"retry_after": 7}},
+        )
+
+    with pytest.raises(ApiTelegramException):
+        publishers.call_with_retries(limited, attempts=2)
+    assert sleeps == [7.0]
+
+
+def test_prepare_image_converts_to_jpeg(tmp_path):
+    pytest.importorskip("PIL")
+    from PIL import Image
+    from publishers import prepare_image
+    src = tmp_path / "alpha.png"
+    Image.new("RGBA", (3000, 1000), (255, 0, 0, 128)).save(src)
+    result = prepare_image(str(src))
+    assert result is not None
+    data, filename = result
+    assert filename == "image.jpg"
+    assert data[:2] == b"\xff\xd8"
+    with Image.open(io.BytesIO(data)) as img:
+        assert img.format == "JPEG"
+        assert max(img.size) == 1920
+
+
+def test_prepare_image_bad_bytes(tmp_path):
+    pytest.importorskip("PIL")
+    from publishers import prepare_image
+    bad = tmp_path / "bad.jpg"
+    bad.write_bytes(b"not an image")
+    assert prepare_image(str(bad)) is None
+
+
+def test_telegram_sends_photo_file_with_retry(monkeypatch):
+    import publishers
+    calls = []
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
+    monkeypatch.setattr(publishers, "prepare_image", lambda src: (b"jpegdata", "image.jpg"))
+
+    class FakeBot:
+        def send_photo(self, chat_id, photo, caption=None):
+            calls.append(("photo", chat_id, getattr(photo, "name", str(photo))))
+            if len(calls) == 1:
+                raise ConnectionError("temporary")
+            return True
+
+        def send_message(self, *a, **k):
+            calls.append(("message",))
+            return True
+
+    pub = object.__new__(publishers.TelegramPublisher)
+    pub.bot = FakeBot()
+    pub.channel_id = "@chan"
+    ok = pub.publish({
+        "title": "Путин провёл совещание", "category": "политика",
+        "summary": "Короткая выжимка новости.", "image": "http://x/pic.jpg",
+    })
+    assert ok is True
+    assert [c[0] for c in calls] == ["photo", "photo"]
+    assert calls[0][2] == "image.jpg"
+
+
+def test_telegram_falls_back_to_text_on_photo_failure(monkeypatch):
+    import publishers
+    from telebot.apihelper import ApiTelegramException
+    calls = []
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
+    monkeypatch.setattr(publishers, "prepare_image", lambda src: None)
+
+    class FakeBot:
+        def send_photo(self, *a, **k):
+            calls.append("photo_url")
+            raise ApiTelegramException(
+                "sendPhoto", None, {"error_code": 400, "description": "Bad Request"}
+            )
+
+        def send_message(self, *a, **k):
+            calls.append("message")
+            return True
+
+    pub = object.__new__(publishers.TelegramPublisher)
+    pub.bot = FakeBot()
+    pub.channel_id = "@chan"
+    ok = pub.publish({
+        "title": "Заголовок", "category": "общество",
+        "summary": "Выжимка новости.", "image": "http://x/pic.jpg",
+    })
+    assert ok is True
+    assert calls == ["photo_url", "message"]
+
+
+def test_vk_retries_wall_post(monkeypatch):
+    import publishers
+    monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
+    attempts = []
+
+    class FakeWall:
+        def post(self, **kw):
+            attempts.append(kw)
+            if len(attempts) == 1:
+                raise ConnectionError("net")
+            return {"post_id": 1}
+
+    class FakeVK:
+        wall = FakeWall()
+
+    pub = object.__new__(publishers.VKPublisher)
+    pub.vk = FakeVK()
+    pub.group_id = 123
+    ok = pub.publish({
+        "title": "Заголовок", "category": "общество", "summary": "Выжимка новости.",
+    })
+    assert ok is True
+    assert len(attempts) == 2
+    assert attempts[0]["owner_id"] == -123
+
+
+# --- Улучшенная выжимка ---
+
+def test_summarize_strips_links_and_boilerplate():
+    from summarize import summarize
+    text = ("ЦБ сохранил ключевую ставку на прежнем уровне. "
+            "Подписывайтесь на наш канал в Telegram и читайте новости первыми. "
+            "Подробности на https://example.com/news сегодня. "
+            "Регулятор отметил замедление инфляции в стране.")
+    result = summarize(text, 300, title="ЦБ сохранил ключевую ставку")
+    assert "http" not in result and "example.com" not in result
+    assert "Подписывайтесь" not in result
+    assert result.endswith(".")
+
+
+def test_summarize_avoids_duplicate_sentences():
+    from summarize import summarize
+    a = "Центробанк сохранил ключевую ставку на прежнем уровне."
+    dup = "Ключевую ставку Центробанк сохранил на прежнем уровне."
+    b = "Аналитики ожидали такого решения регулятора по итогам заседания."
+    result = summarize(f"{a} {dup} {b}", len(a) + len(b) + 5, title="ЦБ сохранил ставку")
+    assert a in result
+    assert b in result
+    assert dup not in result
+
+
+def test_split_sentences_abbreviations():
+    from summarize import split_sentences
+    text = ("Цена выросла до 100 руб. Вчера об этом сообщили в министерстве. "
+            "А. С. Пушкин родился в Москве и написал много произведений.")
+    parts = split_sentences(text)
+    assert any("100 руб. Вчера" in p for p in parts)
+    assert any(p.startswith("А. С. Пушкин") for p in parts)

@@ -13,7 +13,9 @@ GitHub Actions + cron-job.org. Без сервера.
 - 1 новость за запуск, самые свежие вперёд, дедупликация по ссылкам и заголовкам
 - Тихий час 00:00–07:00 МСК
 - Алерты владельцу в Telegram, мониторинг «молчащих» лент
-- История в кэше Actions, тесты + ruff в CI
+- Повторы при временных ошибках Telegram/VK (429/5xx/сеть), фото скачивается и сжимается перед отправкой
+- Выжимка: TF-IDF + позиция + совпадение с заголовком, без дублей предложений, ссылок и рекламных хвостов
+- История хранится в ветке `state` репозитория (не в кэше Actions), тесты + ruff в CI
 
 ## Секреты (Settings → Secrets and variables → Actions)
 | Секрет | Описание |
@@ -29,3 +31,9 @@ GitHub Actions + cron-job.org. Без сервера.
 `https://api.github.com/repos/Dimi3ry/newsbot/actions/workflows/news.yml/dispatches`
 Body: `{"ref":"main","inputs":{"force":"false"}}`
 Ручной запуск: Actions → News Bot → Run workflow.
+
+## История
+`news_history.json` хранится в отдельной ветке `state` (её создаёт и обновляет сам workflow
+через `GITHUB_TOKEN`). Кэш Actions больше не используется, поэтому история не вытесняется.
+Для сохранения истории в Settings → Actions → General → Workflow permissions должно быть
+разрешено **Read and write permissions** (в workflow уже указано `permissions: contents: write`).

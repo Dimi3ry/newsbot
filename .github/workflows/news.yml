@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   run:
@@ -29,14 +29,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Restore history
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            news_history.json
-            fonts/
-          key: news-history-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: news-history-
+      - name: Restore history from state branch
+        run: |
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git show FETCH_HEAD:news_history.json > news_history.json || rm -f news_history.json
+            echo "История загружена из ветки state"
+          else
+            echo "Ветка state ещё не создана — начинаем с чистого листа"
+          fi
 
       - name: Run bot
         env:
@@ -47,11 +47,33 @@ jobs:
           VK_GROUP_ID: ${{ secrets.VK_GROUP_ID }}
         run: python bot.py ${{ (inputs.force == true || inputs.force == 'true') && '--force' || '' }}
 
-      - name: Save history
+      - name: Save history to state branch
         if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            news_history.json
-            fonts/
-          key: news-history-${{ github.run_id }}-${{ github.run_attempt }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ ! -f news_history.json ]; then
+            echo "::warning::news_history.json не найден — сохранять нечего"
+            exit 0
+          fi
+          tmp=$(mktemp -d)
+          cd "$tmp"
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git checkout -q FETCH_HEAD
+            git checkout -q -B state
+          else
+            git checkout -q --orphan state
+          fi
+          cp "$GITHUB_WORKSPACE/news_history.json" news_history.json
+          git add news_history.json
+          if git diff --cached --quiet; then
+            echo "История не изменилась"
+            exit 0
+          fi
+          git commit -q -m "Update news history [skip ci]"
+          git push -q origin state

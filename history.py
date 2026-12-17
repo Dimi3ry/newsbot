@@ -19,8 +19,11 @@ def load_history(path: str) -> dict:
 
 
 def save_history(history: dict, path: str) -> None:
-    with open(path, "w", encoding="utf-8") as f:
+    """Атомарная запись: сначала во временный файл, потом замена."""
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)
 
 
 def add_item(history: dict, item: dict, limit: int = 500,

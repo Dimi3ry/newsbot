@@ -5,13 +5,127 @@ import time
 import requests
 import telebot
 import vk_api
+from PIL import Image
+from telebot.apihelper import ApiTelegramException
+from vk_api.exceptions import ApiError
 from vk_api.upload import VkUpload
 
-from config import BRAND_NAME, POST_TEXT_LIMIT
+from config import (
+    BRAND_NAME,
+    IMAGE_DOWNLOAD_TIMEOUT,
+    IMAGE_MAX_BYTES,
+    IMAGE_MAX_SIDE,
+    POST_TEXT_LIMIT,
+    PUBLISH_RETRIES,
+    RETRY_BASE_DELAY,
+)
 from news import CATEGORY_EMOJI
 from summarize import summarize
 
 logger = logging.getLogger(__name__)
+
+IMAGE_HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+}
+
+
+class _NamedBytesIO(io.BytesIO):
+    """BytesIO с именем файла: requests/VK используют его в multipart-запросе."""
+
+    name = "image.jpg"
+
+
+def is_transient_error(exc: Exception) -> bool:
+    """Временная ли ошибка: лимит запросов, 5xx или сетевой сбой."""
+    if isinstance(exc, ApiTelegramException):
+        return exc.error_code == 429 or exc.error_code >= 500
+    if isinstance(exc, ApiError):
+        code = getattr(exc, "code", None)
+        return code in (6, 10) or (isinstance(code, int) and code >= 500)
+    return isinstance(exc, (requests.RequestException, ConnectionError, TimeoutError, OSError))
+
+
+def _retry_after(exc: Exception) -> float | None:
+    """Сколько секунд просит подождать сервер (если указал)."""
+    if isinstance(exc, ApiTelegramException):
+        data = getattr(exc, "result_json", None) or {}
+        params = (data.get("parameters") or {}) if isinstance(data, dict) else {}
+        value = params.get("retry_after")
+        if value is not None:
+            try:
+                return max(float(value), 0.0)
+            except (TypeError, ValueError):
+                return None
+    if isinstance(exc, ApiError) and getattr(exc, "code", None) == 6:
+        return 1.0
+    return None
+
+
+def call_with_retries(func, *args, attempts: int | None = None, **kwargs):
+    """Вызывает func с повторами при временных ошибках и экспоненциальной паузой."""
+    total = max(int(attempts if attempts is not None else PUBLISH_RETRIES), 1)
+    for attempt in range(total):
+        try:
+            return func(*args, **kwargs)
+        except Exception as e:
+            if attempt >= total - 1 or not is_transient_error(e):
+                raise
+            delay = _retry_after(e)
+            if delay is None:
+                delay = RETRY_BASE_DELAY * (2 ** attempt)
+            delay = min(delay, 60.0)
+            logger.warning("Временная ошибка (%s), повтор %d/%d через %.1f с",
+                           e, attempt + 2, total, delay)
+            time.sleep(delay)
+    raise RuntimeError("call_with_retries: unreachable")
+
+
+def _read_image_bytes(source: str) -> bytes | None:
+    try:
+        if str(source).startswith(("http://", "https://")):
+            resp = call_with_retries(
+                lambda: requests.get(source, timeout=IMAGE_DOWNLOAD_TIMEOUT,
+                                     headers=IMAGE_HEADERS),
+                attempts=2,
+            )
+            resp.raise_for_status()
+            data = resp.content
+        else:
+            with open(source, "rb") as f:
+                data = f.read()
+    except Exception as e:
+        logger.warning("Картинка не скачалась (%s): %s", str(source)[:120], e)
+        return None
+    if not data or len(data) > IMAGE_MAX_BYTES:
+        logger.warning("Картинка пустая или слишком большая (%d байт): %s",
+                       len(data), str(source)[:120])
+        return None
+    return data
+
+
+def prepare_image(source: str) -> tuple[bytes, str] | None:
+    """Читает картинку и приводит к JPEG, пригодному для Telegram и VK."""
+    data = _read_image_bytes(source)
+    if not data:
+        return None
+    try:
+        with Image.open(io.BytesIO(data)) as img:
+            img.seek(0)
+            if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
+                rgba = img.convert("RGBA")
+                background = Image.new("RGB", rgba.size, (255, 255, 255))
+                background.paste(rgba, mask=rgba.split()[-1])
+                img = background
+            else:
+                img = img.convert("RGB")
+            img.thumbnail((IMAGE_MAX_SIDE, IMAGE_MAX_SIDE))
+            out = io.BytesIO()
+            img.save(out, format="JPEG", quality=88, optimize=True)
+            return out.getvalue(), "image.jpg"
+    except Exception as e:
+        logger.warning("Картинка не распознана (%s): %s", str(source)[:120], e)
+        return None
 
 
 def build_header(category: str = "общество") -> str:
@@ -62,22 +176,42 @@ class TelegramPublisher:
         self.bot = telebot.TeleBot(token)
         self.channel_id = channel_id
 
+    def _send_photo(self, image: str, text: str) -> bool:
+        prepared = prepare_image(image)
+        if prepared:
+            data, _filename = prepared
+            try:
+                call_with_retries(
+                    lambda: self.bot.send_photo(
+                        self.channel_id, _NamedBytesIO(data), caption=text
+                    )
+                )
+                return True
+            except Exception as e:
+                logger.warning("TG: фото файлом не отправилось (%s)", e)
+        # Запасной вариант — пусть Telegram сам сходит по URL.
+        if str(image).startswith(("http://", "https://")):
+            try:
+                call_with_retries(
+                    lambda: self.bot.send_photo(self.channel_id, image, caption=text)
+                )
+                return True
+            except Exception as e:
+                logger.warning("TG: фото по URL не отправилось (%s)", e)
+        return False
+
     def publish(self, item: dict) -> bool:
         text = compose_post(item)
         # 1) Фото + текст в подписи = одно сообщение
-        if item.get("image"):
-            try:
-                if str(item["image"]).startswith(("http://", "https://")):
-                    self.bot.send_photo(self.channel_id, item["image"], caption=text)
-                else:
-                    with open(item["image"], "rb") as photo:
-                        self.bot.send_photo(self.channel_id, photo, caption=text)
-                return True
-            except Exception as e:
-                logger.warning("TG: фото не отправилось (%s), шлю текстом", e)
+        if item.get("image") and self._send_photo(item["image"], text):
+            return True
         # 2) Запасной вариант: одно текстовое сообщение
         try:
-            self.bot.send_message(self.channel_id, text, disable_web_page_preview=True)
+            call_with_retries(
+                lambda: self.bot.send_message(
+                    self.channel_id, text, disable_web_page_preview=True
+                )
+            )
             return True
         except Exception as e:
             logger.error("Telegram: %s", e)
@@ -94,15 +228,16 @@ class VKPublisher:
         self.group_id = int(group_id)
 
     def _upload_image(self, image: str) -> str | None:
+        prepared = prepare_image(image)
+        if not prepared:
+            return None
+        data, _filename = prepared
         try:
-            if str(image).startswith(("http://", "https://")):
-                resp = requests.get(image, timeout=15)
-                resp.raise_for_status()
-                data = resp.content
-            else:
-                with open(image, "rb") as f:
-                    data = f.read()
-            photo = self.upload.photo_wall([io.BytesIO(data)], group_id=self.group_id)[0]
+            photo = call_with_retries(
+                lambda: self.upload.photo_wall(
+                    [_NamedBytesIO(data)], group_id=self.group_id
+                )[0]
+            )
             return f"photo{photo['owner_id']}_{photo['id']}"
         except Exception as e:
             logger.warning("VK: картинка не загрузилась (%s), пост без фото", e)
@@ -119,7 +254,7 @@ class VKPublisher:
                 attachment = self._upload_image(item["image"])
                 if attachment:
                     kwargs["attachments"] = attachment
-            self.vk.wall.post(**kwargs)
+            call_with_retries(lambda: self.vk.wall.post(**kwargs))
             return True
         except Exception as e:
             logger.error("VK: %s", e)
