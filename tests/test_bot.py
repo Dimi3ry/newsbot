@@ -724,6 +724,17 @@ def test_card_themes_differ_by_category():
     assert card_theme("неизвестная") == (card_theme("общество"))
 
 
+def test_card_brand_style_and_watermark_text():
+    pytest.importorskip("PIL")
+    import config
+    from cards import make_background
+    assert "chesno_news" in config.CARD_WATERMARK
+    assert "chestno" not in config.CARD_WATERMARK
+    img = make_background(320, 180)
+    r, g, b = img.getpixel((160, 90))
+    assert b > r and b > g
+
+
 def test_card_watermark_changes_image():
     pytest.importorskip("PIL")
     from PIL import Image
