@@ -490,7 +490,8 @@ def test_telegram_sends_photo_file_with_retry(monkeypatch):
     import publishers
     calls = []
     monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
-    monkeypatch.setattr(publishers, "prepare_image", lambda src: (b"jpegdata", "image.jpg"))
+    monkeypatch.setattr(publishers, "prepare_image",
+                        lambda src, platform=None: (b"jpegdata", "image.jpg"))
 
     class FakeBot:
         def send_photo(self, chat_id, photo, caption=None):
@@ -520,7 +521,7 @@ def test_telegram_falls_back_to_text_on_photo_failure(monkeypatch):
     from telebot.apihelper import ApiTelegramException
     calls = []
     monkeypatch.setattr(publishers.time, "sleep", lambda s: None)
-    monkeypatch.setattr(publishers, "prepare_image", lambda src: None)
+    monkeypatch.setattr(publishers, "prepare_image", lambda src, platform=None: None)
 
     class FakeBot:
         def send_photo(self, *a, **k):
@@ -602,3 +603,180 @@ def test_split_sentences_abbreviations():
     parts = split_sentences(text)
     assert any("100 руб. Вчера" in p for p in parts)
     assert any(p.startswith("А. С. Пушкин") for p in parts)
+
+
+# --- Выбор новости по важности ---
+
+def test_importance_prefers_important_over_fresh_trivial():
+    from news import importance_score, rank_items
+    now = 1_800_000_000.0
+    important = {
+        "title": "Путин провёл совещание по санкциям и ключевой ставке",
+        "description": "", "category": "политика", "source": "ТАСС",
+        "published": now - 3 * 3600,
+    }
+    trivial = {
+        "title": "В парке открыли новую скамейку",
+        "description": "", "category": "общество", "source": "Lenta.ru",
+        "published": now - 60,
+    }
+    assert importance_score(important, now) > importance_score(trivial, now)
+    ranked = rank_items([trivial, important], now=now)
+    assert ranked[0] is important
+
+
+def test_importance_freshness_decays():
+    from news import importance_score
+    now = 1_800_000_000.0
+    fresh = {"title": "Новость о переговорах", "description": "", "category": "политика",
+             "source": "ТАСС", "published": now - 600}
+    old = dict(fresh, published=now - 24 * 3600)
+    assert importance_score(fresh, now) > importance_score(old, now)
+
+
+def test_importance_numbers_bonus():
+    from news import importance_score
+    now = 1_800_000_000.0
+    with_num = {"title": "Ставка выросла до 21 процента", "description": "",
+                "category": "экономика", "source": "ТАСС", "published": now}
+    without = {"title": "Ставка выросла, сообщили в ведомстве", "description": "",
+               "category": "экономика", "source": "ТАСС", "published": now}
+    assert importance_score(with_num, now) > importance_score(without, now)
+
+
+# --- Дедупликация событий ---
+
+def test_duplicate_same_event_different_wording():
+    history = [{"link": "http://a", "title": "ЦБ повысил ключевую ставку до 21 процента"}]
+    item = {"link": "http://b", "title": "Банк России повысил ключевую ставку до 21%"}
+    assert find_duplicate(item, history, threshold=0.85, event_threshold=0.65) is not None
+
+
+def test_not_duplicate_different_events():
+    history = [{"link": "http://a", "title": "ЦБ повысил ключевую ставку до 21 процента"}]
+    item = {"link": "http://b", "title": "В Казани открыли новый парк"}
+    assert find_duplicate(item, history, threshold=0.85, event_threshold=0.65) is None
+
+
+def test_title_similarity_synonyms():
+    from news import normalize_title, title_similarity
+    assert normalize_title("ЦБ повысил ставку!") == "цб повысил ставку"
+    sim = title_similarity(
+        "ЦБ повысил ключевую ставку до 21 процента",
+        "Банк России повысил ключевую ставку до 21%",
+    )
+    assert sim >= 0.65
+
+
+# --- Алерт об отсутствии публикаций ---
+
+def test_no_post_alert_flow():
+    from datetime import datetime, timedelta, timezone
+
+    from history import update_no_post_alert
+    history = {"items": []}
+    t0 = datetime(2026, 12, 18, 7, 0, tzinfo=timezone.utc)
+    assert update_no_post_alert(history, t0, 6) is False
+    assert update_no_post_alert(history, t0 + timedelta(hours=5), 6) is False
+    assert update_no_post_alert(history, t0 + timedelta(hours=6), 6) is True
+    assert update_no_post_alert(history, t0 + timedelta(hours=7), 6) is False
+    assert update_no_post_alert(history, t0 + timedelta(hours=12), 6) is True
+
+    add_item(history, {"title": "t", "link": "l", "category": "общество", "source": "s"})
+    history["items"][-1]["posted_at"] = (t0 + timedelta(hours=12, minutes=30)).isoformat()
+    assert update_no_post_alert(history, t0 + timedelta(hours=15), 6) is False
+    assert update_no_post_alert(history, t0 + timedelta(hours=18, minutes=30), 6) is True
+
+
+def test_no_post_alert_disabled():
+    from datetime import datetime, timezone
+
+    from history import update_no_post_alert
+    history = {"items": []}
+    assert update_no_post_alert(history, datetime.now(timezone.utc), 0) is False
+
+
+# --- Картинки под площадки ---
+
+def test_prepare_image_platform_profiles(tmp_path):
+    pytest.importorskip("PIL")
+    from PIL import Image
+
+    from publishers import prepare_image
+    src = tmp_path / "wide.png"
+    Image.new("RGB", (4000, 1000), (10, 20, 30)).save(src)
+    tg = prepare_image(str(src), platform="telegram")
+    vk = prepare_image(str(src), platform="vk")
+    assert tg is not None and vk is not None
+    with Image.open(io.BytesIO(tg[0])) as im:
+        assert max(im.size) <= 1280
+        assert abs(im.width / im.height - 4.0) < 0.05
+    with Image.open(io.BytesIO(vk[0])) as im:
+        assert max(im.size) <= 1280
+        assert abs(im.width / im.height - 16 / 9) < 0.05
+
+
+# --- Карточки: темы и водяной знак ---
+
+def test_card_themes_differ_by_category():
+    from cards import card_theme
+    assert card_theme("экономика") != card_theme("спорт")
+    assert card_theme("неизвестная") == (card_theme("общество"))
+
+
+def test_card_watermark_changes_image():
+    pytest.importorskip("PIL")
+    from PIL import Image
+
+    from cards import _add_watermark, ensure_font
+    try:
+        font = ensure_font()
+    except Exception:
+        pytest.skip("нет шрифта")
+    img = Image.new("RGB", (640, 360), (10, 10, 10))
+    _add_watermark(img, font)
+    assert img.getextrema() != ((10, 10), (10, 10), (10, 10))
+
+
+def test_run_news_publishes_most_important(tmp_path, monkeypatch):
+    import time as _time
+
+    import bot
+    import config
+    now = _time.time()
+    items = [
+        {
+            "source": "Lenta.ru", "title": "В парке открыли новую скамейку",
+            "description": "Подробное описание городской новости. " * 10,
+            "link": "https://example.com/trivial", "image": None,
+            "category": "общество", "published": now,
+        },
+        {
+            "source": "ТАСС", "title": "Путин провёл совещание по санкциям",
+            "description": "Подробное описание новости про политику России. " * 10,
+            "link": "https://example.com/important", "image": None,
+            "category": "политика", "published": now - 3600,
+        },
+    ]
+    hist_path = str(tmp_path / "history.json")
+    monkeypatch.setattr(config, "HISTORY_FILE", hist_path)
+    monkeypatch.setattr(config, "FULLTEXT_ENABLED", False)
+    monkeypatch.setattr(config, "MIN_SUMMARY_CHARS", 20)
+    monkeypatch.setattr(bot, "fetch_news", lambda *a, **k: ([dict(x) for x in items], {}))
+    monkeypatch.setattr(bot, "make_card", lambda *a, **k: "card.png")
+    monkeypatch.setattr(bot, "notify_owner", lambda text: None)
+    monkeypatch.setattr(_time, "sleep", lambda s: None)
+
+    class FakePublisher:
+        name = "telegram"
+
+        def __init__(self):
+            self.published = []
+
+        def publish(self, it):
+            self.published.append(it["title"])
+            return True
+
+    pub = FakePublisher()
+    bot.run_news([pub], force=True)
+    assert pub.published == ["Путин провёл совещание по санкциям"]

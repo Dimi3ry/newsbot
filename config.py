@@ -36,6 +36,13 @@ QUIET_END = 7
 FEED_FAIL_THRESHOLD = 6
 FEED_TIMEOUT = 15
 
+# Алерт, если публикаций не было N часов подряд (в активные часы)
+NO_POST_ALERT_HOURS = 6
+
+# Выбор новости: вес важности и свежести
+IMPORTANCE_FRESHNESS_HOURS = 12   # за сколько часов новость теряет половину веса свежести
+EVENT_DEDUP_THRESHOLD = 0.65      # порог «одно событие разными словами»
+
 # Полный текст новости (скачивается, затем выжимается)
 FULLTEXT_ENABLED = True
 FULLTEXT_TIMEOUT = 15
@@ -52,13 +59,30 @@ PUBLISH_RETRIES = 3            # всего попыток на операцию
 RETRY_BASE_DELAY = 2.0         # базовая пауза перед повтором, сек (растёт экспоненциально)
 IMAGE_DOWNLOAD_TIMEOUT = 15
 IMAGE_MAX_BYTES = 15 * 1024 * 1024
-IMAGE_MAX_SIDE = 1920          # максимальная сторона фото после сжатия
+IMAGE_MAX_SIDE = 1920          # максимальная сторона фото после сжатия (запасной профиль)
+
+# Профили картинок под площадки: сторона и кроп (ширина, высота) или None
+IMAGE_PROFILES = {
+    "telegram": {"max_side": 1280, "aspect": None},
+    "vk": {"max_side": 1280, "aspect": (16, 9)},
+}
 
 # Фирменные карточки (когда в новости нет фото)
 CARD_W, CARD_H = 1280, 720
 CARD_BG = "#12294A"
 CARD_FG = "#FFFFFF"
 CARD_ACCENT = "#D93A3A"
+# Цветовые схемы по категориям: (фон, акцент)
+CARD_THEMES = {
+    "политика": ("#12294A", "#D93A3A"),
+    "экономика": ("#0F3B2E", "#E0A43A"),
+    "спорт": ("#1B2A5E", "#2FA36B"),
+    "технологии": ("#22143F", "#7A5CF0"),
+    "происшествия": ("#3A1515", "#F0642D"),
+    "общество": ("#16324F", "#3A8FD9"),
+}
+CARD_WATERMARK = "@chestno_news"   # водяной знак на карточке
+CARD_WATERMARK_ALPHA = 34          # прозрачность водяного знака (0-255)
 CARDS_DIR = "cards"
 FONTS_DIR = "fonts"
 FONT_URL = "https://github.com/google/fonts/raw/main/ofl/ptserif/PT_Serif-Web-Bold.ttf"

@@ -48,6 +48,7 @@ jobs:
         run: python bot.py ${{ (inputs.force == true || inputs.force == 'true') && '--force' || '' }}
 
       - name: Save history to state branch
+        id: save_history
         if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -77,3 +78,19 @@ jobs:
           fi
           git commit -q -m "Update news history [skip ci]"
           git push -q origin state
+
+      - name: Alert owner if history save failed
+        if: failure() && steps.save_history.outcome == 'failure'
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$BOT_TOKEN" ] || [ -z "$OWNER_CHAT_ID" ]; then
+            echo "::warning::BOT_TOKEN/OWNER_CHAT_ID не заданы — алерт не отправлен"
+            exit 0
+          fi
+          curl -sS --max-time 15 -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${OWNER_CHAT_ID}" \
+            --data-urlencode "text=⚠️ ЧЕСТНО | НОВОСТИ: не удалось сохранить историю в ветку state. Проверьте права workflow (Read and write) и лог: ${RUN_URL}" \
+            > /dev/null

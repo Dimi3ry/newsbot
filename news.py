@@ -2,6 +2,7 @@ import calendar
 import html
 import logging
 import re
+import time
 from difflib import SequenceMatcher
 
 import feedparser
@@ -216,24 +217,171 @@ def extract_image(entry) -> str | None:
     return match.group(1) if match else None
 
 
+_TITLE_WORD = re.compile(r"[а-яёa-z0-9]+")
+_TITLE_STOP = {
+    "в", "во", "на", "с", "со", "и", "а", "но", "по", "из", "от", "до", "для",
+    "за", "о", "об", "при", "про", "под", "над", "к", "у", "не", "что", "как",
+    "это", "этого", "после", "уже", "еще", "ещё", "или", "ли", "бы", "же",
+    "россии", "россия", "российский", "российская", "российские", "рф",
+    "года", "году", "год", "будет", "могут", "может", "стало", "стали",
+    "сообщил", "сообщила", "сообщает", "заявил", "заявила", "рассказал",
+}
+# Синонимы для сравнения событий из разных лент.
+_TITLE_SYNONYMS = {
+    "цб": "цб", "центробанк": "цб", "центральный": "цб",
+    "поднял": "повыс", "повысил": "повыс", "повысила": "повыс", "увеличил": "повыс",
+    "увеличила": "повыс", "вырос": "повыс", "выросла": "повыс", "рост": "повыс",
+    "снизил": "сниз", "снизила": "сниз", "понизил": "сниз", "уменьшил": "сниз",
+    "упал": "сниз", "упала": "сниз", "снижение": "сниз", "сократил": "сниз",
+    "погиб": "погиб", "погибли": "погиб", "погибшего": "погиб",
+    "пострадал": "пострад", "пострадали": "пострад", "ранен": "пострад",
+    "ранены": "пострад", "травмы": "пострад",
+    "атака": "атак", "атаки": "атак", "обстрел": "атак", "обстреляли": "атак",
+    "удар": "атак", "ударили": "атак",
+    "доллар": "доллар", "доллара": "доллар", "долларов": "доллар",
+    "рубль": "рубл", "рубля": "рубл", "рублей": "рубл",
+    "санкции": "санкц", "санкций": "санкц", "санкция": "санкц",
+    "путин": "путин", "владимир": "путин",
+}
+
+
+def _canonical_tokens(title: str) -> set[str]:
+    text = (title or "").lower().replace("ё", "е")
+    tokens = set()
+    for w in _TITLE_WORD.findall(text):
+        if w in _TITLE_STOP or len(w) < 2 and not w.isdigit():
+            continue
+        w = _TITLE_SYNONYMS.get(w, w)
+        if w.isalpha() and len(w) > 6:
+            w = w[:6]
+        tokens.add(w)
+    return tokens
+
+
+def normalize_title(title: str) -> str:
+    """Заголовок без пунктуации и стоп-слов, в нижнем регистре."""
+    text = (title or "").lower().replace("ё", "е")
+    words = [w for w in _TITLE_WORD.findall(text) if w not in _TITLE_STOP]
+    return " ".join(words)
+
+
+def title_similarity(a: str, b: str) -> float:
+    """Похожесть заголовков: строковая близость + пересечение значимых слов."""
+    na, nb = normalize_title(a), normalize_title(b)
+    if not na or not nb:
+        return 0.0
+    seq = SequenceMatcher(None, na, nb).ratio()
+    ta, tb = _canonical_tokens(a), _canonical_tokens(b)
+    if not ta or not tb:
+        return seq
+    inter = ta & tb
+    jaccard = len(inter) / len(ta | tb)
+    if len(inter) >= 2:
+        containment = 0.9 * len(inter) / min(len(ta), len(tb))
+    elif len(inter) == 1 and min(len(ta), len(tb)) <= 2:
+        containment = 0.9 * len(inter) / min(len(ta), len(tb))
+    else:
+        containment = 0.0
+    return max(seq, jaccard, containment)
+
+
 def find_duplicate(item: dict, history_items: list, threshold: float = 0.85,
-                   check_last: int = 100) -> dict | None:
-    """Возвращает запись из истории, совпавшую с новостью, либо None."""
+                   check_last: int = 100, event_threshold: float | None = None) -> dict | None:
+    """Возвращает запись из истории, совпавшую с новостью, либо None.
+
+    threshold — порог для почти одинаковых заголовков,
+    event_threshold — более мягкий порог для одного события разными словами
+    (по умолчанию равен threshold, чтобы не ломать старые вызовы).
+    """
     link = item["link"]
     for old in history_items:
         if old.get("link") == link:
             return old
-    title = item["title"].lower()
+    event_threshold = threshold if event_threshold is None else event_threshold
+    title = item["title"]
     for old in history_items[-check_last:]:
-        ratio = SequenceMatcher(None, title, old.get("title", "").lower()).ratio()
+        old_title = old.get("title", "")
+        ratio = SequenceMatcher(None, title.lower(), old_title.lower()).ratio()
         if ratio >= threshold:
+            return old
+        if title_similarity(title, old_title) >= event_threshold:
             return old
     return None
 
 
 def is_duplicate(item: dict, history_items: list, threshold: float = 0.85,
-                 check_last: int = 100) -> bool:
-    return find_duplicate(item, history_items, threshold, check_last) is not None
+                 check_last: int = 100, event_threshold: float | None = None) -> bool:
+    return find_duplicate(item, history_items, threshold, check_last,
+                          event_threshold) is not None
+
+
+# Ключевые слова высокой важности: (шаблон, вес)
+_IMPORTANCE_KEYWORDS = [
+    (re.compile(p), w) for p, w in (
+        (_p("путин"), 0.6), (_p("санкц"), 0.5), (_p("мобилизац"), 0.6),
+        (_p(r"ключев\w+ ставк"), 0.5), (_w("цб"), 0.5),
+        (_p("закон"), 0.35), (_p("погиб"), 0.5), (_p("взрыв"), 0.5),
+        (_p("пожар"), 0.3), (_p("теракт"), 0.7), (_p(r"чп(?![а-яёa-z])"), 0.35),
+        (_p("переговор"), 0.35), (_p("днр"), 0.35), (_p("лнр"), 0.35),
+        (_p("херсон"), 0.3), (_p("курск"), 0.3), (_p("белгород"), 0.3),
+        (_p("выбор"), 0.3), (_p("инфляц"), 0.35), (_p("бюджет"), 0.3),
+        (_p("авиакатастроф"), 0.6), (_p("крушен"), 0.5), (_p("наводнен"), 0.5),
+        (_p("землетрясен"), 0.5), (_p("эвакуац"), 0.4), (_p("отставк"), 0.4),
+        (_p("назначен"), 0.3),
+        (_p(r"суд(?:а|у|ом|е|ы|ов|ам|ами|ах|ебн\w*)(?![а-яё])"), 0.25),
+        (_p("приговор"), 0.35),
+        (_p("рекорд"), 0.25), (_p("прогноз"), 0.2), (_p("ставк"), 0.3),
+    )
+]
+_IMPORTANCE_CATEGORY = {
+    "происшествия": 0.35, "политика": 0.3, "экономика": 0.25,
+    "общество": 0.1, "технологии": 0.05, "спорт": -0.1,
+}
+_IMPORTANCE_SOURCE = {
+    "ТАСС": 0.15, "РИА Новости": 0.12, "Интерфакс": 0.12, "РБК": 0.15,
+    "Коммерсантъ": 0.12, "Lenta.ru": 0.05,
+}
+
+
+def importance_score(item: dict, now: float | None = None,
+                     half_life_hours: float = 12.0) -> float:
+    """Оценка важности новости: смысл + источник + категория + свежесть.
+
+    Свежесть — убывающая добавка, а не множитель: важное событие чуть старше
+    всё ещё выигрывает у мелкой заметки, только что пришедшей в ленту.
+    """
+    title = item.get("title", "")
+    text = f"{title} {item.get('description', '')}".lower()
+    score = _IMPORTANCE_CATEGORY.get(item.get("category"), 0.1)
+    score += _IMPORTANCE_SOURCE.get(item.get("source", ""), 0.0)
+    for rx, weight in _IMPORTANCE_KEYWORDS:
+        if rx.search(text):
+            score += weight
+    # Факты и цифры в заголовке — признак конкретной новости, а не кликбейта.
+    if re.search(r"\d", title):
+        score += 0.15
+    score += min(len(title) / 400.0, 0.1)
+    if now is None:
+        now = time.time()
+    published = float(item.get("published") or 0.0)
+    if published > 0:
+        age_hours = max((now - published) / 3600.0, 0.0)
+        half_life = half_life_hours or 1.0
+        freshness = 0.5 ** (age_hours / half_life) if half_life > 0 else 0.0
+    else:
+        freshness = 0.25  # без даты — считаем умеренно свежей
+    return round(score + 1.5 * freshness, 4)
+
+
+def rank_items(items: list, now: float | None = None,
+               half_life_hours: float = 12.0) -> list:
+    """Сортирует новости по важности (с учётом свежести)."""
+    return sorted(
+        items,
+        key=lambda it: (importance_score(it, now, half_life_hours),
+                        it.get("published", 0.0)),
+        reverse=True,
+    )
 
 
 def is_quiet_time(hour: int, start: int, end: int) -> bool:

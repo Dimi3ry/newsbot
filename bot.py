@@ -9,8 +9,12 @@ import config
 from alerts import notify_owner
 from cards import make_card
 from fulltext import fetch_full_text
-from history import add_item, load_history, save_history, update_feed_health
-from news import fetch_news, find_duplicate, is_quiet_time, is_russia_related
+from history import (
+    add_item, load_history, save_history, update_feed_health, update_no_post_alert,
+)
+from news import (
+    fetch_news, find_duplicate, is_quiet_time, is_russia_related, rank_items,
+)
 from publishers import TelegramPublisher, VKPublisher, post_budget, publish_to_all
 from summarize import summarize
 
@@ -38,11 +42,16 @@ def run_news(publishers: list, force: bool = False) -> None:
     items, stats = fetch_news(config.RSS_FEEDS, per_feed=config.FETCH_PER_FEED,
                               timeout=config.FEED_TIMEOUT)
     broken, recovered = update_feed_health(history, stats, config.FEED_FAIL_THRESHOLD)
+    # Важные новости вперёд, свежесть учитывается как убывающая добавка.
+    items = rank_items(items, half_life_hours=config.IMPORTANCE_FRESHNESS_HOURS)
     posted, failures, skipped = 0, [], 0
 
     try:
-        for item in items:  # самые свежие вперёд
-            match = find_duplicate(item, history["items"], config.FUZZY_THRESHOLD)
+        for item in items:
+            match = find_duplicate(
+                item, history["items"], config.FUZZY_THRESHOLD,
+                event_threshold=config.EVENT_DEDUP_THRESHOLD,
+            )
             targets = publishers
             if match is not None:
                 done = match.get("published_to")
@@ -117,6 +126,11 @@ def run_news(publishers: list, force: bool = False) -> None:
                      + "\n".join(names.get(u, u) for u in recovered))
     if failures:
         notify_owner("Ошибки публикации:\n" + "\n".join(failures[:10]))
+    hours = getattr(config, "NO_POST_ALERT_HOURS", 0)
+    if update_no_post_alert(history, now.astimezone(config.MSK), hours):
+        notify_owner(
+            f"Публикаций не было уже {hours:g} ч. Проверьте ленты, секреты и логи Actions."
+        )
 
 
 def main() -> None:

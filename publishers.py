@@ -15,6 +15,7 @@ from config import (
     IMAGE_DOWNLOAD_TIMEOUT,
     IMAGE_MAX_BYTES,
     IMAGE_MAX_SIDE,
+    IMAGE_PROFILES,
     POST_TEXT_LIMIT,
     PUBLISH_RETRIES,
     RETRY_BASE_DELAY,
@@ -104,11 +105,33 @@ def _read_image_bytes(source: str) -> bytes | None:
     return data
 
 
-def prepare_image(source: str) -> tuple[bytes, str] | None:
-    """Читает картинку и приводит к JPEG, пригодному для Telegram и VK."""
+def _crop_to_aspect(img: Image.Image, aspect: tuple[int, int]) -> Image.Image:
+    """Центрированный кроп под соотношение сторон (ширина, высота)."""
+    aw, ah = aspect
+    if not aw or not ah:
+        return img
+    target = aw / ah
+    w, h = img.size
+    current = w / h
+    if abs(current - target) < 0.01:
+        return img
+    if current > target:
+        new_w = max(int(round(h * target)), 1)
+        left = (w - new_w) // 2
+        return img.crop((left, 0, left + new_w, h))
+    new_h = max(int(round(w / target)), 1)
+    top = (h - new_h) // 2
+    return img.crop((0, top, w, top + new_h))
+
+
+def prepare_image(source: str, platform: str | None = None) -> tuple[bytes, str] | None:
+    """Читает картинку и приводит к JPEG нужного размера/кропа под площадку."""
     data = _read_image_bytes(source)
     if not data:
         return None
+    profile = IMAGE_PROFILES.get(platform, {}) if platform else {}
+    max_side = int(profile.get("max_side", IMAGE_MAX_SIDE))
+    aspect = profile.get("aspect")
     try:
         with Image.open(io.BytesIO(data)) as img:
             img.seek(0)
@@ -119,7 +142,9 @@ def prepare_image(source: str) -> tuple[bytes, str] | None:
                 img = background
             else:
                 img = img.convert("RGB")
-            img.thumbnail((IMAGE_MAX_SIDE, IMAGE_MAX_SIDE))
+            if aspect:
+                img = _crop_to_aspect(img, tuple(aspect))
+            img.thumbnail((max_side, max_side))
             out = io.BytesIO()
             img.save(out, format="JPEG", quality=88, optimize=True)
             return out.getvalue(), "image.jpg"
@@ -177,7 +202,7 @@ class TelegramPublisher:
         self.channel_id = channel_id
 
     def _send_photo(self, image: str, text: str) -> bool:
-        prepared = prepare_image(image)
+        prepared = prepare_image(image, platform="telegram")
         if prepared:
             data, _filename = prepared
             try:
@@ -228,7 +253,7 @@ class VKPublisher:
         self.group_id = int(group_id)
 
     def _upload_image(self, image: str) -> str | None:
-        prepared = prepare_image(image)
+        prepared = prepare_image(image, platform="vk")
         if not prepared:
             return None
         data, _filename = prepared
