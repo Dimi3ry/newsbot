@@ -186,32 +186,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "ЦБ: годовая инфляция снизилась до 7,8%",
+      "link": "https://www.kommersant.ru/doc/9202740",
+      "category": "экономика",
+      "posted_at": "2026-12-18T12:02:03.098718+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:31:04.585559+00:00"
+      "last_ok": "2026-12-18T12:01:51.610021+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:31:04.585570+00:00"
+      "last_ok": "2026-12-18T12:01:51.610034+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:31:04.585573+00:00"
+      "last_ok": "2026-12-18T12:01:51.610036+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-18T11:31:04.585576+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:31:04.585578+00:00"
+      "last_ok": "2026-12-18T12:01:51.610039+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:31:04.585580+00:00"
+      "last_ok": "2026-12-18T12:01:51.610040+00:00"
     }
   }
 }
