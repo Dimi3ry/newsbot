@@ -175,32 +175,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "ЦБ прогнозирует возвращение инфляции в России к целевым 4% в 2027 году",
+      "link": "https://www.interfax.ru/business/1137489",
+      "category": "экономика",
+      "posted_at": "2026-12-18T11:31:11.901440+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914861+00:00"
+      "last_ok": "2026-12-18T11:31:04.585559+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914875+00:00"
+      "last_ok": "2026-12-18T11:31:04.585570+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914877+00:00"
+      "last_ok": "2026-12-18T11:31:04.585573+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914879+00:00"
+      "last_ok": "2026-12-18T11:31:04.585576+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914881+00:00"
+      "last_ok": "2026-12-18T11:31:04.585578+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T11:01:12.914882+00:00"
+      "last_ok": "2026-12-18T11:31:04.585580+00:00"
     }
   }
 }
