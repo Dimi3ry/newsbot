@@ -153,32 +153,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Банк России сохранил ключевую ставку в 14% третий раз подряд",
+      "link": "https://www.rbc.ru/politics/10/12/2026/6b1aacc7514928ea0af34e56",
+      "category": "экономика",
+      "posted_at": "2026-12-18T10:31:27.487770+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119379+00:00"
+      "last_ok": "2026-12-18T10:31:07.696985+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119394+00:00"
+      "last_ok": "2026-12-18T10:31:07.696996+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119397+00:00"
+      "last_ok": "2026-12-18T10:31:07.696999+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119399+00:00"
+      "last_ok": "2026-12-18T10:31:07.697002+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119401+00:00"
+      "last_ok": "2026-12-18T10:31:07.697004+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:01:16.119403+00:00"
+      "last_ok": "2026-12-18T10:31:07.697006+00:00"
     }
   }
 }
