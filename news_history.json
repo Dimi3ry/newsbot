@@ -362,32 +362,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Банк России и ФНС создадут механизм выявления теневых доходов бизнеса",
+      "link": "https://www.kommersant.ru/doc/9203090",
+      "category": "экономика",
+      "posted_at": "2026-12-18T20:02:05.769921+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T19:31:18.667153+00:00"
+      "last_ok": "2026-12-18T20:01:56.806395+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T19:31:18.667164+00:00"
+      "last_ok": "2026-12-18T20:01:56.806406+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T19:31:18.667167+00:00"
+      "last_ok": "2026-12-18T20:01:56.806408+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-18T19:31:18.667170+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T19:31:18.667172+00:00"
+      "last_ok": "2026-12-18T20:01:56.806411+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T19:31:18.667174+00:00"
+      "last_ok": "2026-12-18T20:01:56.806412+00:00"
     }
   }
 }
