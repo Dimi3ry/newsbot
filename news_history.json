@@ -230,32 +230,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Набиуллина предупредила о риске сохранения ставки весь 2027 год",
+      "link": "https://www.interfax.ru/business/1137533",
+      "category": "экономика",
+      "posted_at": "2026-12-18T14:01:32.497997+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496718+00:00"
+      "last_ok": "2026-12-18T14:01:23.324002+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496731+00:00"
+      "last_ok": "2026-12-18T14:01:23.324020+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496734+00:00"
+      "last_ok": "2026-12-18T14:01:23.324024+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496736+00:00"
+      "last_ok": "2026-12-18T14:01:23.324027+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496738+00:00"
+      "last_ok": "2026-12-18T14:01:23.324029+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T13:31:04.496739+00:00"
+      "last_ok": "2026-12-18T14:01:23.324031+00:00"
     }
   }
 }
