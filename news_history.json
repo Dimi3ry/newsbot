@@ -252,32 +252,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В ЛНР экс-сотрудника таможни приговорили к 16 годам колонии за госизмену",
+      "link": "https://ria.ru/20261218/lnr-2139588660.html",
+      "category": "общество",
+      "posted_at": "2026-12-18T15:01:36.720346+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382966+00:00"
+      "last_ok": "2026-12-18T15:01:22.544982+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382976+00:00"
+      "last_ok": "2026-12-18T15:01:22.544993+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382979+00:00"
+      "last_ok": "2026-12-18T15:01:22.544996+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382981+00:00"
+      "last_ok": "2026-12-18T15:01:22.544998+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382982+00:00"
+      "last_ok": "2026-12-18T15:01:22.545000+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T14:31:06.382983+00:00"
+      "last_ok": "2026-12-18T15:01:22.545002+00:00"
     }
   }
 }
