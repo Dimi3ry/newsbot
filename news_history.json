@@ -43,32 +43,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Москве осуждены лжебанкиры, заработавшие 15 млн руб. на финансовых операциях",
+      "link": "https://www.interfax.ru/russia/1136403",
+      "category": "общество",
+      "posted_at": "2026-12-18T05:31:11.396331+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778671+00:00"
+      "last_ok": "2026-12-18T05:31:03.675869+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778682+00:00"
+      "last_ok": "2026-12-18T05:31:03.675881+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778685+00:00"
+      "last_ok": "2026-12-18T05:31:03.675885+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778687+00:00"
+      "last_ok": "2026-12-18T05:31:03.675887+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778689+00:00"
+      "last_ok": "2026-12-18T05:31:03.675889+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T05:01:18.778690+00:00"
+      "last_ok": "2026-12-18T05:31:03.675891+00:00"
     }
   }
 }
