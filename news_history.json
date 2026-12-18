@@ -395,32 +395,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Решение Путина увеличить штатную численность ВС России объяснили",
+      "link": "https://lenta.ru/news/2026/12/18/reshenie-putina-uvelichit-shtatnuyu-chislennost-vs-rossii-ob-yasnili/",
+      "category": "политика",
+      "posted_at": "2026-12-18T20:31:17.140977+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:13:16.583659+00:00"
+      "last_ok": "2026-12-18T20:31:07.531021+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:13:16.583670+00:00"
+      "last_ok": "2026-12-18T20:31:07.531052+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:13:16.583672+00:00"
+      "last_ok": "2026-12-18T20:31:07.531055+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T20:12:01.683778+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T20:31:07.531058+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:13:16.583675+00:00"
+      "last_ok": "2026-12-18T20:31:07.531060+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:13:16.583677+00:00"
+      "last_ok": "2026-12-18T20:31:07.531062+00:00"
     }
   }
 }
