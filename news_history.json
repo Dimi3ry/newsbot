@@ -307,32 +307,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Рубль в пятницу почти не изменился к юаню после заседания ЦБ РФ по ставке",
+      "link": "https://www.interfax.ru/business/1137595",
+      "category": "экономика",
+      "posted_at": "2026-12-18T17:31:41.485234+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T17:01:25.894464+00:00"
+      "last_ok": "2026-12-18T17:31:32.320217+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T17:01:25.894476+00:00"
+      "last_ok": "2026-12-18T17:31:32.320228+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T17:01:25.894479+00:00"
+      "last_ok": "2026-12-18T17:31:32.320230+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-18T17:01:25.894482+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T17:01:25.894484+00:00"
+      "last_ok": "2026-12-18T17:31:32.320233+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T17:01:25.894485+00:00"
+      "last_ok": "2026-12-18T17:31:32.320235+00:00"
     }
   }
 }
