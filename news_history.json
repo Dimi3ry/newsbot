@@ -164,32 +164,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "ЦБ оценит целесообразность повышения ключевой ставки в ближайшее время",
+      "link": "https://www.rbc.ru/rbcfreenews/6b250d92d8f010c1f4873aa4",
+      "category": "экономика",
+      "posted_at": "2026-12-18T11:01:26.383312+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.696985+00:00"
+      "last_ok": "2026-12-18T11:01:12.914861+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.696996+00:00"
+      "last_ok": "2026-12-18T11:01:12.914875+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.696999+00:00"
+      "last_ok": "2026-12-18T11:01:12.914877+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.697002+00:00"
+      "last_ok": "2026-12-18T11:01:12.914879+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.697004+00:00"
+      "last_ok": "2026-12-18T11:01:12.914881+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T10:31:07.697006+00:00"
+      "last_ok": "2026-12-18T11:01:12.914882+00:00"
     }
   }
 }
