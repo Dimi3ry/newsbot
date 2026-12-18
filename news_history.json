@@ -340,32 +340,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Главный экономист «Эксперт РА» назвал сценарий роста ставки ЦБ до 16%",
+      "link": "https://www.rbc.ru/finances/18/12/2026/6b254b2df3e43ba3589fdd3d",
+      "category": "экономика",
+      "posted_at": "2026-12-18T19:01:28.766076+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T18:31:57.060706+00:00"
+      "last_ok": "2026-12-18T19:01:20.320870+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T18:31:57.060719+00:00"
+      "last_ok": "2026-12-18T19:01:20.320883+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T18:31:57.060721+00:00"
+      "last_ok": "2026-12-18T19:01:20.320887+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T18:01:40.117696+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T19:01:20.320890+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T18:31:57.060725+00:00"
+      "last_ok": "2026-12-18T19:01:20.320892+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T18:31:57.060726+00:00"
+      "last_ok": "2026-12-18T19:01:20.320894+00:00"
     }
   }
 }
