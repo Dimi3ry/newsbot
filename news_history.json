@@ -98,32 +98,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В подконтрольном ВСУ Запорожье прогремел взрыв",
+      "link": "https://ria.ru/20261218/vzryv-2139393194.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-18T08:01:32.555506+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T07:31:37.016454+00:00"
+      "last_ok": "2026-12-18T08:01:20.687598+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T07:31:37.016466+00:00"
+      "last_ok": "2026-12-18T08:01:20.687610+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T07:31:37.016468+00:00"
+      "last_ok": "2026-12-18T08:01:20.687613+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T07:01:16.235291+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T08:01:20.687615+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T07:31:37.016471+00:00"
+      "last_ok": "2026-12-18T08:01:20.687618+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T07:31:37.016472+00:00"
+      "last_ok": "2026-12-18T08:01:20.687619+00:00"
     }
   }
 }
