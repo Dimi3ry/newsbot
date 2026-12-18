@@ -373,32 +373,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Путин пошутил, что лучшие в мире скрипки Страдивари — «секонд-хенд»",
+      "link": "https://www.rbc.ru/politics/18/12/2026/6b2565cacedf230b1f159bf5",
+      "category": "политика",
+      "posted_at": "2026-12-18T20:12:13.580647+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:01:56.806395+00:00"
+      "last_ok": "2026-12-18T20:12:01.683762+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:01:56.806406+00:00"
+      "last_ok": "2026-12-18T20:12:01.683774+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:01:56.806408+00:00"
+      "last_ok": "2026-12-18T20:12:01.683776+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T19:31:18.667170+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T20:12:01.683778+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:01:56.806411+00:00"
+      "last_ok": "2026-12-18T20:12:01.683779+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:01:56.806412+00:00"
+      "last_ok": "2026-12-18T20:12:01.683780+00:00"
     }
   }
 }
