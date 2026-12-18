@@ -109,32 +109,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Супруги из Владивостока осуждены за инсценировку почти 30 ДТП ради страховок",
+      "link": "https://www.interfax.ru/russia/1136435",
+      "category": "происшествия",
+      "posted_at": "2026-12-18T08:31:17.126901+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687598+00:00"
+      "last_ok": "2026-12-18T08:31:08.265246+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687610+00:00"
+      "last_ok": "2026-12-18T08:31:08.265260+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687613+00:00"
+      "last_ok": "2026-12-18T08:31:08.265263+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687615+00:00"
+      "last_ok": "2026-12-18T08:31:08.265265+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687618+00:00"
+      "last_ok": "2026-12-18T08:31:08.265267+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T08:01:20.687619+00:00"
+      "last_ok": "2026-12-18T08:31:08.265268+00:00"
     }
   }
 }
