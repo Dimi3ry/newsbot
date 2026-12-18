@@ -32,32 +32,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Автобус с 43 пассажирами попал в ДТП в Тюменской области, один человек погиб",
+      "link": "https://www.interfax.ru/russia/1136401",
+      "category": "происшествия",
+      "posted_at": "2026-12-18T05:01:31.597493+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810482+00:00"
+      "last_ok": "2026-12-18T05:01:18.778671+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810497+00:00"
+      "last_ok": "2026-12-18T05:01:18.778682+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810501+00:00"
+      "last_ok": "2026-12-18T05:01:18.778685+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810504+00:00"
+      "last_ok": "2026-12-18T05:01:18.778687+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810507+00:00"
+      "last_ok": "2026-12-18T05:01:18.778689+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T04:31:05.810508+00:00"
+      "last_ok": "2026-12-18T05:01:18.778690+00:00"
     }
   }
 }
