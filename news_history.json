@@ -142,32 +142,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Росреестр назвал, когда капитализация России превысит квадриллион рублей",
+      "link": "https://www.rbc.ru/finances/11/09/2026/6aa299809a79473322967ee0",
+      "category": "политика",
+      "posted_at": "2026-12-18T10:01:28.246613+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T09:31:43.625744+00:00"
+      "last_ok": "2026-12-18T10:01:16.119379+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T09:31:43.625778+00:00"
+      "last_ok": "2026-12-18T10:01:16.119394+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T09:01:30.950888+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T10:01:16.119397+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-18T09:01:30.950891+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-18T10:01:16.119399+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T09:31:43.625784+00:00"
+      "last_ok": "2026-12-18T10:01:16.119401+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T09:31:43.625786+00:00"
+      "last_ok": "2026-12-18T10:01:16.119403+00:00"
     }
   }
 }
