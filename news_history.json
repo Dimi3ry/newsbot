@@ -263,32 +263,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Лидеры СНГ 21 декабря проведут в Петербурге традиционную неформальную встречу",
+      "link": "https://www.interfax.ru/russia/1137583",
+      "category": "политика",
+      "posted_at": "2026-12-18T15:31:22.080524+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T15:01:22.544982+00:00"
+      "last_ok": "2026-12-18T15:31:14.969784+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-18T15:01:22.544993+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T15:01:22.544996+00:00"
+      "last_ok": "2026-12-18T15:31:14.969798+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T15:01:22.544998+00:00"
+      "last_ok": "2026-12-18T15:31:14.969800+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T15:01:22.545000+00:00"
+      "last_ok": "2026-12-18T15:31:14.969802+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T15:01:22.545002+00:00"
+      "last_ok": "2026-12-18T15:31:14.969803+00:00"
     }
   }
 }
