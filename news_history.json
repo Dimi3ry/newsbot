@@ -296,32 +296,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Жесткие заявления главы ЦБ обвалили индекс Московской биржи",
+      "link": "https://www.kommersant.ru/doc/9203043",
+      "category": "экономика",
+      "posted_at": "2026-12-18T17:01:34.576852+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192763+00:00"
+      "last_ok": "2026-12-18T17:01:25.894464+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192774+00:00"
+      "last_ok": "2026-12-18T17:01:25.894476+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192776+00:00"
+      "last_ok": "2026-12-18T17:01:25.894479+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192778+00:00"
+      "last_ok": "2026-12-18T17:01:25.894482+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192779+00:00"
+      "last_ok": "2026-12-18T17:01:25.894484+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T16:31:31.192781+00:00"
+      "last_ok": "2026-12-18T17:01:25.894485+00:00"
     }
   }
 }
