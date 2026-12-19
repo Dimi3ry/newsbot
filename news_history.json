@@ -703,32 +703,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Брянской области при атаках ВСУ погибли два человека",
+      "link": "https://ria.ru/20261219/ataki-2139783575.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T17:31:15.194790+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532263+00:00"
+      "last_ok": "2026-12-19T17:31:06.583118+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532278+00:00"
+      "last_ok": "2026-12-19T17:31:06.583132+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532281+00:00"
+      "last_ok": "2026-12-19T17:31:06.583134+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532284+00:00"
+      "last_ok": "2026-12-19T17:31:06.583136+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532286+00:00"
+      "last_ok": "2026-12-19T17:31:06.583138+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T17:01:22.532288+00:00"
+      "last_ok": "2026-12-19T17:31:06.583140+00:00"
     }
   }
 }
