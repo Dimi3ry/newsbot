@@ -758,32 +758,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Times включила в подборку фото 2026 года снимок с саммита АТЭС с Путиным",
+      "link": "https://ria.ru/20261219/foto-2139795794.html",
+      "category": "политика",
+      "posted_at": "2026-12-19T20:01:25.472976+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614176+00:00"
+      "last_ok": "2026-12-19T20:01:15.017912+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614189+00:00"
+      "last_ok": "2026-12-19T20:01:15.017924+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614192+00:00"
+      "last_ok": "2026-12-19T20:01:15.017927+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614195+00:00"
+      "last_ok": "2026-12-19T20:01:15.017929+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614197+00:00"
+      "last_ok": "2026-12-19T20:01:15.017932+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T19:31:08.614199+00:00"
+      "last_ok": "2026-12-19T20:01:15.017933+00:00"
     }
   }
 }
