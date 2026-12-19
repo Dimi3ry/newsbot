@@ -615,32 +615,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Детский омбудсмен сообщила, что в результате пожара в Butler погибших нет",
+      "link": "https://www.rbc.ru/society/19/12/2026/6b2680b8469a0811dad3d14e",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T13:31:19.568822+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164795+00:00"
+      "last_ok": "2026-12-19T13:31:08.879976+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164811+00:00"
+      "last_ok": "2026-12-19T13:31:08.879991+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164814+00:00"
+      "last_ok": "2026-12-19T13:31:08.879994+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164816+00:00"
+      "last_ok": "2026-12-19T13:31:08.879997+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164818+00:00"
+      "last_ok": "2026-12-19T13:31:08.879999+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:01:16.164820+00:00"
+      "last_ok": "2026-12-19T13:31:08.880001+00:00"
     }
   }
 }
