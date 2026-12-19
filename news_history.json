@@ -406,32 +406,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "На Камчатке за сутки зафиксировали четыре землетрясения",
+      "link": "https://ria.ru/20261219/kamchatka-2139666106.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T04:01:28.652554+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531021+00:00"
+      "last_ok": "2026-12-19T04:01:16.032817+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531052+00:00"
+      "last_ok": "2026-12-19T04:01:16.032829+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531055+00:00"
+      "last_ok": "2026-12-19T04:01:16.032831+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531058+00:00"
+      "last_ok": "2026-12-19T04:01:16.032833+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531060+00:00"
+      "last_ok": "2026-12-19T04:01:16.032835+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-18T20:31:07.531062+00:00"
+      "last_ok": "2026-12-19T04:01:16.032836+00:00"
     }
   }
 }
