@@ -593,32 +593,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "В Волгограде семь военнослужащих погибли при пожаре в госпитале",
+      "link": "https://www.rbc.ru/rbcfreenews/684774409a79477287debbd3",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T12:31:25.689093+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937849+00:00"
+      "last_ok": "2026-12-19T12:31:12.698237+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937864+00:00"
+      "last_ok": "2026-12-19T12:31:12.698255+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937867+00:00"
+      "last_ok": "2026-12-19T12:31:12.698258+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937869+00:00"
+      "last_ok": "2026-12-19T12:31:12.698260+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937871+00:00"
+      "last_ok": "2026-12-19T12:31:12.698262+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:01:11.937872+00:00"
+      "last_ok": "2026-12-19T12:31:12.698263+00:00"
     }
   }
 }
