@@ -659,32 +659,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Замглавы МИД России и Ирана обсудили морскую блокаду со стороны США",
+      "link": "https://www.rbc.ru/politics/15/07/2026/6a56cd4d9a79476e0a5234ad",
+      "category": "политика",
+      "posted_at": "2026-12-19T15:31:19.361792+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289578+00:00"
+      "last_ok": "2026-12-19T15:31:05.402056+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289593+00:00"
+      "last_ok": "2026-12-19T15:31:05.402074+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289597+00:00"
+      "last_ok": "2026-12-19T15:31:05.402078+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289599+00:00"
+      "last_ok": "2026-12-19T15:31:05.402080+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289602+00:00"
+      "last_ok": "2026-12-19T15:31:05.402082+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T15:01:19.289604+00:00"
+      "last_ok": "2026-12-19T15:31:05.402084+00:00"
     }
   }
 }
