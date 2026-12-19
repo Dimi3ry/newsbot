@@ -681,32 +681,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Умер аналитик Григорий Кваша, заявивший, что СВО закончится в 2025 году",
+      "link": "https://ria.ru/20261219/kvasha-2139773975.html",
+      "category": "политика",
+      "posted_at": "2026-12-19T16:31:16.092711+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328178+00:00"
+      "last_ok": "2026-12-19T16:31:05.010301+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328193+00:00"
+      "last_ok": "2026-12-19T16:31:05.010315+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328196+00:00"
+      "last_ok": "2026-12-19T16:31:05.010317+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328198+00:00"
+      "last_ok": "2026-12-19T16:31:05.010320+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328199+00:00"
+      "last_ok": "2026-12-19T16:31:05.010321+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T16:01:22.328201+00:00"
+      "last_ok": "2026-12-19T16:31:05.010323+00:00"
     }
   }
 }
