@@ -769,32 +769,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Два человека погибли, шестеро пострадали в Запорожской области после украинских ударов",
+      "link": "https://www.interfax.ru/russia/1137717",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T20:31:20.164345+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017912+00:00"
+      "last_ok": "2026-12-19T20:31:11.073721+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017924+00:00"
+      "last_ok": "2026-12-19T20:31:11.073731+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017927+00:00"
+      "last_ok": "2026-12-19T20:31:11.073734+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017929+00:00"
+      "last_ok": "2026-12-19T20:31:11.073736+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017932+00:00"
+      "last_ok": "2026-12-19T20:31:11.073739+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:01:15.017933+00:00"
+      "last_ok": "2026-12-19T20:31:11.073740+00:00"
     }
   }
 }
