@@ -461,32 +461,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Посол РФ в КНР назвал беседу Путина, Си Цзиньпина и Трампа откровенной",
+      "link": "https://tass.ru/politika/28434663",
+      "category": "политика",
+      "posted_at": "2026-12-19T06:31:52.400205+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:01:13.709196+00:00"
+      "last_ok": "2026-12-19T06:31:43.825659+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:01:13.709209+00:00"
+      "last_ok": "2026-12-19T06:31:43.825673+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:01:13.709212+00:00"
+      "last_ok": "2026-12-19T06:31:43.825676+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-19T06:01:13.709214+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:01:13.709216+00:00"
+      "last_ok": "2026-12-19T06:31:43.825678+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:01:13.709217+00:00"
+      "last_ok": "2026-12-19T06:31:43.825680+00:00"
     }
   }
 }
