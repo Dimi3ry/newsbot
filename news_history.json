@@ -417,32 +417,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин 22 декабря примет участие в заседании ВЕЭС в Петербурге",
+      "link": "https://www.kommersant.ru/doc/9203449",
+      "category": "политика",
+      "posted_at": "2026-12-19T04:31:23.817920+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032817+00:00"
+      "last_ok": "2026-12-19T04:31:10.899848+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032829+00:00"
+      "last_ok": "2026-12-19T04:31:10.899861+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032831+00:00"
+      "last_ok": "2026-12-19T04:31:10.899864+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032833+00:00"
+      "last_ok": "2026-12-19T04:31:10.899866+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032835+00:00"
+      "last_ok": "2026-12-19T04:31:10.899868+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T04:01:16.032836+00:00"
+      "last_ok": "2026-12-19T04:31:10.899870+00:00"
     }
   }
 }
