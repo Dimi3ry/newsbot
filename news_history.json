@@ -538,32 +538,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин поздравил бойцов 36-го и 88-го полков с присвоением почетного наименования",
+      "link": "https://tass.ru/armiya-i-opk/28434965",
+      "category": "политика",
+      "posted_at": "2026-12-19T10:01:36.480588+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994258+00:00"
+      "last_ok": "2026-12-19T10:01:20.022715+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994292+00:00"
+      "last_ok": "2026-12-19T10:01:20.022732+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994298+00:00"
+      "last_ok": "2026-12-19T10:01:20.022735+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994303+00:00"
+      "last_ok": "2026-12-19T10:01:20.022738+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994308+00:00"
+      "last_ok": "2026-12-19T10:01:20.022740+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T09:31:22.994310+00:00"
+      "last_ok": "2026-12-19T10:01:20.022742+00:00"
     }
   }
 }
