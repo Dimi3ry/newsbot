@@ -472,32 +472,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Визит Путина на саммит АТЭС имел огромное значение, заявил посол",
+      "link": "https://ria.ru/20261219/putin-2139680943.html",
+      "category": "политика",
+      "posted_at": "2026-12-19T07:01:27.550313+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:31:43.825659+00:00"
+      "last_ok": "2026-12-19T07:01:16.712740+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:31:43.825673+00:00"
+      "last_ok": "2026-12-19T07:01:16.712753+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:31:43.825676+00:00"
+      "last_ok": "2026-12-19T07:01:16.712755+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-19T06:01:13.709214+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-19T07:01:16.712758+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:31:43.825678+00:00"
+      "last_ok": "2026-12-19T07:01:16.712759+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T06:31:43.825680+00:00"
+      "last_ok": "2026-12-19T07:01:16.712761+00:00"
     }
   }
 }
