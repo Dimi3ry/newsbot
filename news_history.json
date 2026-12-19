@@ -637,32 +637,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "СК возбудил дело после гибели семи военных при пожаре в Волгограде",
+      "link": "https://www.rbc.ru/society/26/01/2026/6976ea739a794773a371618d",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T14:31:14.561402+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028553+00:00"
+      "last_ok": "2026-12-19T14:31:04.747257+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028566+00:00"
+      "last_ok": "2026-12-19T14:31:04.747268+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028569+00:00"
+      "last_ok": "2026-12-19T14:31:04.747272+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028571+00:00"
+      "last_ok": "2026-12-19T14:31:04.747274+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028573+00:00"
+      "last_ok": "2026-12-19T14:31:04.747276+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T14:01:15.028574+00:00"
+      "last_ok": "2026-12-19T14:31:04.747278+00:00"
     }
   }
 }
