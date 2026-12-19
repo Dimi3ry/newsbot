@@ -439,32 +439,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Экс-командующий ВМС Германии допустил войну с Россией в 2027 году при эскалации",
+      "link": "https://www.kommersant.ru/doc/9203445",
+      "category": "общество",
+      "posted_at": "2026-12-19T05:31:21.334198+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361155+00:00"
+      "last_ok": "2026-12-19T05:31:11.079626+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361170+00:00"
+      "last_ok": "2026-12-19T05:31:11.079638+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361173+00:00"
+      "last_ok": "2026-12-19T05:31:11.079641+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361175+00:00"
+      "last_ok": "2026-12-19T05:31:11.079643+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361177+00:00"
+      "last_ok": "2026-12-19T05:31:11.079645+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T05:01:20.361179+00:00"
+      "last_ok": "2026-12-19T05:31:11.079646+00:00"
     }
   }
 }
