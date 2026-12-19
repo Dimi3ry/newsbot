@@ -516,32 +516,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Столкновение двух автомобилей в Башкирии привело к гибели четырех человек",
+      "link": "https://www.kommersant.ru/doc/9203523",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T09:01:21.793332+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433002+00:00"
+      "last_ok": "2026-12-19T09:01:12.203444+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433018+00:00"
+      "last_ok": "2026-12-19T09:01:12.203457+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433020+00:00"
+      "last_ok": "2026-12-19T09:01:12.203460+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433022+00:00"
+      "last_ok": "2026-12-19T09:01:12.203461+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433024+00:00"
+      "last_ok": "2026-12-19T09:01:12.203463+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T08:31:08.433025+00:00"
+      "last_ok": "2026-12-19T09:01:12.203464+00:00"
     }
   }
 }
