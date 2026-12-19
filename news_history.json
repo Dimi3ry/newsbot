@@ -604,32 +604,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "МЧС не подтвердило сообщения о погибшем при пожаре в ресторане Butler",
+      "link": "https://www.kommersant.ru/doc/9203605",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T13:01:26.116261+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698237+00:00"
+      "last_ok": "2026-12-19T13:01:16.164795+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698255+00:00"
+      "last_ok": "2026-12-19T13:01:16.164811+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698258+00:00"
+      "last_ok": "2026-12-19T13:01:16.164814+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698260+00:00"
+      "last_ok": "2026-12-19T13:01:16.164816+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698262+00:00"
+      "last_ok": "2026-12-19T13:01:16.164818+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T12:31:12.698263+00:00"
+      "last_ok": "2026-12-19T13:01:16.164820+00:00"
     }
   }
 }
