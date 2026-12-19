@@ -736,32 +736,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "ТАСС: в ДНР ликвидировали командира взвода БПЛА 152-го разведбата ВСУ",
+      "link": "https://tass.ru/armiya-i-opk/28435721",
+      "category": "политика",
+      "posted_at": "2026-12-19T19:01:32.098669+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159004+00:00"
+      "last_ok": "2026-12-19T19:01:21.214035+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159020+00:00"
+      "last_ok": "2026-12-19T19:01:21.214047+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159023+00:00"
+      "last_ok": "2026-12-19T19:01:21.214050+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159025+00:00"
+      "last_ok": "2026-12-19T19:01:21.214053+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159026+00:00"
+      "last_ok": "2026-12-19T19:01:21.214055+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:31:03.159028+00:00"
+      "last_ok": "2026-12-19T19:01:21.214057+00:00"
     }
   }
 }
