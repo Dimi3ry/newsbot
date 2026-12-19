@@ -725,32 +725,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Донецке при атаке БПЛА погиб мужчина",
+      "link": "https://ria.ru/20261219/bpla-2139788270.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T18:31:18.356394+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516510+00:00"
+      "last_ok": "2026-12-19T18:31:03.159004+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516525+00:00"
+      "last_ok": "2026-12-19T18:31:03.159020+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516528+00:00"
+      "last_ok": "2026-12-19T18:31:03.159023+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516530+00:00"
+      "last_ok": "2026-12-19T18:31:03.159025+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516531+00:00"
+      "last_ok": "2026-12-19T18:31:03.159026+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T18:01:14.516532+00:00"
+      "last_ok": "2026-12-19T18:31:03.159028+00:00"
     }
   }
 }
