@@ -494,32 +494,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Четыре человека погибли в ДТП с большегрузом на трассе М-5 в Башкирии",
+      "link": "https://www.interfax.ru/russia/1137664",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T08:01:26.938503+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T07:31:50.102592+00:00"
+      "last_ok": "2026-12-19T08:01:19.793404+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T07:31:50.102608+00:00"
+      "last_ok": "2026-12-19T08:01:19.793415+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-19T07:01:16.712755+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-19T08:01:19.793418+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-19T07:01:16.712758+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-19T08:01:19.793421+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T07:31:50.102612+00:00"
+      "last_ok": "2026-12-19T08:01:19.793423+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T07:31:50.102614+00:00"
+      "last_ok": "2026-12-19T08:01:19.793425+00:00"
     }
   }
 }
