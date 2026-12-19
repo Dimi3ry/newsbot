@@ -560,32 +560,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Стало известно о погибших при пожаре на территории российского военного госпиталя",
+      "link": "https://lenta.ru/news/2026/12/19/stalo-izvestno-o-pogibshih-pri-pozhare-na-territorii-voennogo-gospitalya-v-rossiyskom-gorode/",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T11:01:59.077100+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T10:31:06.158201+00:00"
+      "last_ok": "2026-12-19T11:01:49.175288+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T10:31:06.158251+00:00"
+      "last_ok": "2026-12-19T11:01:49.175304+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T10:31:06.158255+00:00"
+      "last_ok": "2026-12-19T11:01:49.175306+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-19T10:31:06.158257+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T10:31:06.158259+00:00"
+      "last_ok": "2026-12-19T11:01:49.175309+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T10:31:06.158261+00:00"
+      "last_ok": "2026-12-19T11:01:49.175311+00:00"
     }
   }
 }
