@@ -626,32 +626,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Дело о халатности возбуждено по факту гибели семерых военнослужащих в Волгограде",
+      "link": "https://www.interfax.ru/russia/1137696",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T14:01:22.703034+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.879976+00:00"
+      "last_ok": "2026-12-19T14:01:15.028553+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.879991+00:00"
+      "last_ok": "2026-12-19T14:01:15.028566+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.879994+00:00"
+      "last_ok": "2026-12-19T14:01:15.028569+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.879997+00:00"
+      "last_ok": "2026-12-19T14:01:15.028571+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.879999+00:00"
+      "last_ok": "2026-12-19T14:01:15.028573+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T13:31:08.880001+00:00"
+      "last_ok": "2026-12-19T14:01:15.028574+00:00"
     }
   }
 }
