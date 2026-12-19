@@ -582,32 +582,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В ЛНР сообщили о трех погибших и восьми пострадавших за сутки",
+      "link": "https://www.kommersant.ru/doc/9203587",
+      "category": "происшествия",
+      "posted_at": "2026-12-19T12:01:19.837570+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942637+00:00"
+      "last_ok": "2026-12-19T12:01:11.937849+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942655+00:00"
+      "last_ok": "2026-12-19T12:01:11.937864+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942658+00:00"
+      "last_ok": "2026-12-19T12:01:11.937867+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942661+00:00"
+      "last_ok": "2026-12-19T12:01:11.937869+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942663+00:00"
+      "last_ok": "2026-12-19T12:01:11.937871+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T11:31:02.942665+00:00"
+      "last_ok": "2026-12-19T12:01:11.937872+00:00"
     }
   }
 }
