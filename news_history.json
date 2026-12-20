@@ -1077,32 +1077,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "МВД Франции подтвердило данные о предотвращении теракта против левых политиков",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436925",
+      "category": "политика",
+      "posted_at": "2026-12-20T17:31:16.351359+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711444+00:00"
+      "last_ok": "2026-12-20T17:31:03.700946+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711461+00:00"
+      "last_ok": "2026-12-20T17:31:03.700957+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711464+00:00"
+      "last_ok": "2026-12-20T17:31:03.700960+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711467+00:00"
+      "last_ok": "2026-12-20T17:31:03.700961+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711470+00:00"
+      "last_ok": "2026-12-20T17:31:03.700963+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:01:24.711472+00:00"
+      "last_ok": "2026-12-20T17:31:03.700964+00:00"
     }
   }
 }
