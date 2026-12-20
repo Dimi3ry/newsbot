@@ -890,32 +890,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин на следующей неделе встретится с лидерами СНГ и поучаствует в саммите ЕАЭС",
+      "link": "https://www.kommersant.ru/doc/9203841",
+      "category": "политика",
+      "posted_at": "2026-12-20T09:01:32.596996+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:31:43.933740+00:00"
+      "last_ok": "2026-12-20T09:01:23.839310+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:31:43.933753+00:00"
+      "last_ok": "2026-12-20T09:01:23.839322+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-20T08:01:57.963851+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-20T09:01:23.839325+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 3,
-      "last_ok": "2026-12-20T07:01:10.493358+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-20T09:01:23.839328+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:31:43.933757+00:00"
+      "last_ok": "2026-12-20T09:01:23.839330+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:31:43.933759+00:00"
+      "last_ok": "2026-12-20T09:01:23.839332+00:00"
     }
   }
 }
