@@ -846,32 +846,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Пензе при пожаре в многоэтажке погиб человек",
+      "link": "https://ria.ru/20261220/penza-2139827889.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T07:01:18.058486+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786787+00:00"
+      "last_ok": "2026-12-20T07:01:10.493345+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786801+00:00"
+      "last_ok": "2026-12-20T07:01:10.493354+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786804+00:00"
+      "last_ok": "2026-12-20T07:01:10.493356+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786806+00:00"
+      "last_ok": "2026-12-20T07:01:10.493358+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786809+00:00"
+      "last_ok": "2026-12-20T07:01:10.493360+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:31:06.786810+00:00"
+      "last_ok": "2026-12-20T07:01:10.493361+00:00"
     }
   }
 }
