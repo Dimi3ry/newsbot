@@ -1088,32 +1088,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "После смертельного взрыва на российском химзаводе прошли задержания",
+      "link": "https://lenta.ru/news/2026/12/20/posle-smertelnogo-vzryva-na-rossiyskom-himzavode-proshli-zaderzhaniya/",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T18:02:12.235464+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:31:03.700946+00:00"
+      "last_ok": "2026-12-20T18:01:45.972718+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:31:03.700957+00:00"
+      "last_ok": "2026-12-20T18:01:45.972731+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:31:03.700960+00:00"
+      "last_ok": "2026-12-20T18:01:45.972733+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-20T17:31:03.700961+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:31:03.700963+00:00"
+      "last_ok": "2026-12-20T18:01:45.972736+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T17:31:03.700964+00:00"
+      "last_ok": "2026-12-20T18:01:45.972737+00:00"
     }
   }
 }
