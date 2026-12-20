@@ -934,32 +934,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Посол РФ в Киргизии передал блокаднице Ленинграда поздравление от Путина",
+      "link": "https://tass.ru/obschestvo/28436515",
+      "category": "политика",
+      "posted_at": "2026-12-20T11:01:34.086472+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737839+00:00"
+      "last_ok": "2026-12-20T11:01:25.926649+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737851+00:00"
+      "last_ok": "2026-12-20T11:01:25.926694+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737854+00:00"
+      "last_ok": "2026-12-20T11:01:25.926699+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737857+00:00"
+      "last_ok": "2026-12-20T11:01:25.926704+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737859+00:00"
+      "last_ok": "2026-12-20T11:01:25.926709+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T10:31:11.737860+00:00"
+      "last_ok": "2026-12-20T11:01:25.926711+00:00"
     }
   }
 }
