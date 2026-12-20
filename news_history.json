@@ -956,32 +956,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "В Риме отменили выступление хора Сретенского монастыря",
+      "link": "https://www.rbc.ru/rbcfreenews/696115339a794798c4b90df1",
+      "category": "политика",
+      "posted_at": "2026-12-20T12:01:37.747008+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138233+00:00"
+      "last_ok": "2026-12-20T12:01:26.955219+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138245+00:00"
+      "last_ok": "2026-12-20T12:01:26.955230+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138248+00:00"
+      "last_ok": "2026-12-20T12:01:26.955233+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138250+00:00"
+      "last_ok": "2026-12-20T12:01:26.955236+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138252+00:00"
+      "last_ok": "2026-12-20T12:01:26.955238+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T11:31:07.138253+00:00"
+      "last_ok": "2026-12-20T12:01:26.955240+00:00"
     }
   }
 }
