@@ -780,32 +780,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "На Украине возбудили 115 дел о нарушениях при мобилизации в 2026 году",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436003",
+      "category": "общество",
+      "posted_at": "2026-12-20T04:01:28.667569+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073721+00:00"
+      "last_ok": "2026-12-20T04:01:19.856368+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073731+00:00"
+      "last_ok": "2026-12-20T04:01:19.856379+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073734+00:00"
+      "last_ok": "2026-12-20T04:01:19.856382+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073736+00:00"
+      "last_ok": "2026-12-20T04:01:19.856384+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073739+00:00"
+      "last_ok": "2026-12-20T04:01:19.856387+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-19T20:31:11.073740+00:00"
+      "last_ok": "2026-12-20T04:01:19.856389+00:00"
     }
   }
 }
