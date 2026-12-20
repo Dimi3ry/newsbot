@@ -1132,32 +1132,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Маленький ребенок погиб при пожаре в российском регионе",
+      "link": "https://lenta.ru/news/2026/12/21/malenkiy-rebenok-pogib-pri-pozhare-v-rossiyskom-regione/",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T20:01:37.699749+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292872+00:00"
+      "last_ok": "2026-12-20T20:01:20.647620+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292882+00:00"
+      "last_ok": "2026-12-20T20:01:20.647636+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292885+00:00"
+      "last_ok": "2026-12-20T20:01:20.647639+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292886+00:00"
+      "last_ok": "2026-12-20T20:01:20.647642+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292888+00:00"
+      "last_ok": "2026-12-20T20:01:20.647644+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:31:15.292889+00:00"
+      "last_ok": "2026-12-20T20:01:20.647646+00:00"
     }
   }
 }
