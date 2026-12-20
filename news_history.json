@@ -857,32 +857,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В МИФИ рассказали о состоянии кролика, которого показывали Путину",
+      "link": "https://ria.ru/20261220/krolik-2139828055.html",
+      "category": "политика",
+      "posted_at": "2026-12-20T07:31:40.079248+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T07:01:10.493345+00:00"
+      "last_ok": "2026-12-20T07:31:31.453495+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T07:01:10.493354+00:00"
+      "last_ok": "2026-12-20T07:31:31.453507+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T07:01:10.493356+00:00"
+      "last_ok": "2026-12-20T07:31:31.453509+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-20T07:01:10.493358+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T07:01:10.493360+00:00"
+      "last_ok": "2026-12-20T07:31:31.453512+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T07:01:10.493361+00:00"
+      "last_ok": "2026-12-20T07:31:31.453513+00:00"
     }
   }
 }
