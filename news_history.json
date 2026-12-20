@@ -1121,32 +1121,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Организатора праздника в Butler задержали по делу об оказании небезопасных услуг",
+      "link": "https://www.kommersant.ru/doc/9204095",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T19:31:28.509474+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313047+00:00"
+      "last_ok": "2026-12-20T19:31:15.292872+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313062+00:00"
+      "last_ok": "2026-12-20T19:31:15.292882+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313065+00:00"
+      "last_ok": "2026-12-20T19:31:15.292885+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313068+00:00"
+      "last_ok": "2026-12-20T19:31:15.292886+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313070+00:00"
+      "last_ok": "2026-12-20T19:31:15.292888+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T19:01:19.313072+00:00"
+      "last_ok": "2026-12-20T19:31:15.292889+00:00"
     }
   }
 }
