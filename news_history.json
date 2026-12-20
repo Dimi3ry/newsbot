@@ -802,32 +802,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Сын Оливера Стоуна хотел бы снять фильм о Путине",
+      "link": "https://ria.ru/20261220/film-2139816976.html",
+      "category": "политика",
+      "posted_at": "2026-12-20T05:01:22.857359+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724442+00:00"
+      "last_ok": "2026-12-20T05:01:11.050359+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724454+00:00"
+      "last_ok": "2026-12-20T05:01:11.050369+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724456+00:00"
+      "last_ok": "2026-12-20T05:01:11.050372+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724458+00:00"
+      "last_ok": "2026-12-20T05:01:11.050374+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724460+00:00"
+      "last_ok": "2026-12-20T05:01:11.050375+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T04:31:10.724461+00:00"
+      "last_ok": "2026-12-20T05:01:11.050376+00:00"
     }
   }
 }
