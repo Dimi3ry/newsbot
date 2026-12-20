@@ -824,32 +824,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Американская разведка подозревает Россию в причастности к взрыву на оборонном заводе в Сербии. США начали проверку. Что известно?",
+      "link": "https://lenta.ru/news/2026/12/20/long-amerikanskaya-razvedka-podozrevaet-rossiyu-v-prichastnosti-k-vzryvu-na-oboronnom-zavode-v-serbii-ssha-nachali-proverku-chto-izvestno/",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T06:01:31.158615+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385017+00:00"
+      "last_ok": "2026-12-20T06:01:18.393576+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385028+00:00"
+      "last_ok": "2026-12-20T06:01:18.393587+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385031+00:00"
+      "last_ok": "2026-12-20T06:01:18.393589+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385034+00:00"
+      "last_ok": "2026-12-20T06:01:18.393591+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385036+00:00"
+      "last_ok": "2026-12-20T06:01:18.393593+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T05:31:11.385037+00:00"
+      "last_ok": "2026-12-20T06:01:18.393594+00:00"
     }
   }
 }
