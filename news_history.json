@@ -835,32 +835,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Толчки от землетрясения в Турции ощущались в нескольких областях Армении",
+      "link": "https://tass.ru/proisshestviya/28436209",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T06:31:15.423114+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393576+00:00"
+      "last_ok": "2026-12-20T06:31:06.786787+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393587+00:00"
+      "last_ok": "2026-12-20T06:31:06.786801+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393589+00:00"
+      "last_ok": "2026-12-20T06:31:06.786804+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393591+00:00"
+      "last_ok": "2026-12-20T06:31:06.786806+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393593+00:00"
+      "last_ok": "2026-12-20T06:31:06.786809+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T06:01:18.393594+00:00"
+      "last_ok": "2026-12-20T06:31:06.786810+00:00"
     }
   }
 }
