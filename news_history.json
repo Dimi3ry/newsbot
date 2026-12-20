@@ -1066,32 +1066,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Мирзиёев примет участие в неформальном саммите СНГ и заседании Высшего Евразийского экономического совета в Петербурге",
+      "link": "https://www.interfax.ru/world/1137811",
+      "category": "политика",
+      "posted_at": "2026-12-20T17:01:32.912226+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457407+00:00"
+      "last_ok": "2026-12-20T17:01:24.711444+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457420+00:00"
+      "last_ok": "2026-12-20T17:01:24.711461+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457423+00:00"
+      "last_ok": "2026-12-20T17:01:24.711464+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457426+00:00"
+      "last_ok": "2026-12-20T17:01:24.711467+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457428+00:00"
+      "last_ok": "2026-12-20T17:01:24.711470+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T16:31:10.457429+00:00"
+      "last_ok": "2026-12-20T17:01:24.711472+00:00"
     }
   }
 }
