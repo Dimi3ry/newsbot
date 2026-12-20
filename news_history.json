@@ -1033,32 +1033,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Один ребенок погиб и двое пострадали на пожаре в Тверской области",
+      "link": "https://www.interfax.ru/russia/1137803",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T15:31:15.813322+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396803+00:00"
+      "last_ok": "2026-12-20T15:31:08.065816+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396814+00:00"
+      "last_ok": "2026-12-20T15:31:08.065827+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396816+00:00"
+      "last_ok": "2026-12-20T15:31:08.065831+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396818+00:00"
+      "last_ok": "2026-12-20T15:31:08.065833+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396819+00:00"
+      "last_ok": "2026-12-20T15:31:08.065836+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:01:20.396821+00:00"
+      "last_ok": "2026-12-20T15:31:08.065838+00:00"
     }
   }
 }
