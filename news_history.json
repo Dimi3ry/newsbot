@@ -1044,32 +1044,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Эксперт Абиру: отношения Японии и РФ находятся на стадии \"антикризисного управления\"",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436829",
+      "category": "политика",
+      "posted_at": "2026-12-20T16:01:21.079635+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065816+00:00"
+      "last_ok": "2026-12-20T16:01:12.905302+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065827+00:00"
+      "last_ok": "2026-12-20T16:01:12.905312+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065831+00:00"
+      "last_ok": "2026-12-20T16:01:12.905315+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065833+00:00"
+      "last_ok": "2026-12-20T16:01:12.905316+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065836+00:00"
+      "last_ok": "2026-12-20T16:01:12.905318+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T15:31:08.065838+00:00"
+      "last_ok": "2026-12-20T16:01:12.905319+00:00"
     }
   }
 }
