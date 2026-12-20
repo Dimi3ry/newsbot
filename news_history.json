@@ -879,32 +879,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "СКР возбудил дело о теракте после атаки на автобус в Запорожской области",
+      "link": "https://www.kommersant.ru/doc/9203832",
+      "category": "происшествия",
+      "posted_at": "2026-12-20T08:31:54.924408+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:01:57.963833+00:00"
+      "last_ok": "2026-12-20T08:31:43.933740+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:01:57.963849+00:00"
+      "last_ok": "2026-12-20T08:31:43.933753+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-20T08:01:57.963851+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 2,
+      "fail_count": 3,
       "last_ok": "2026-12-20T07:01:10.493358+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:01:57.963854+00:00"
+      "last_ok": "2026-12-20T08:31:43.933757+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T08:01:57.963855+00:00"
+      "last_ok": "2026-12-20T08:31:43.933759+00:00"
     }
   }
 }
