@@ -1209,32 +1209,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Индексы МосБиржи и РТС открыли основную сессию снижением на 0,3%",
+      "link": "https://www.interfax.ru/business/1137880",
+      "category": "экономика",
+      "posted_at": "2026-12-21T06:31:53.278641+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:01:21.830056+00:00"
+      "last_ok": "2026-12-21T06:31:44.043912+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:01:21.830067+00:00"
+      "last_ok": "2026-12-21T06:31:44.043924+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:01:21.830070+00:00"
+      "last_ok": "2026-12-21T06:31:44.043926+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-21T06:01:21.830072+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:01:21.830074+00:00"
+      "last_ok": "2026-12-21T06:31:44.043929+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:01:21.830075+00:00"
+      "last_ok": "2026-12-21T06:31:44.043930+00:00"
     }
   }
 }
