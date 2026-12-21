@@ -1165,32 +1165,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Землетрясение магнитудой 4,2 произошло на Алтае",
+      "link": "https://www.interfax.ru/russia/1137851",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T04:31:15.331600+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864033+00:00"
+      "last_ok": "2026-12-21T04:31:06.610580+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864043+00:00"
+      "last_ok": "2026-12-21T04:31:06.610591+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864045+00:00"
+      "last_ok": "2026-12-21T04:31:06.610594+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864047+00:00"
+      "last_ok": "2026-12-21T04:31:06.610597+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864049+00:00"
+      "last_ok": "2026-12-21T04:31:06.610599+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:01:16.864050+00:00"
+      "last_ok": "2026-12-21T04:31:06.610601+00:00"
     }
   }
 }
