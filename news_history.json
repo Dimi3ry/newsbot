@@ -1462,32 +1462,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин спрогнозировал товарооборот России и СНГ более чем в $120 млрд в 2026 году",
+      "link": "https://www.kommersant.ru/doc/9205197",
+      "category": "политика",
+      "posted_at": "2026-12-21T18:01:48.336084+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902250+00:00"
+      "last_ok": "2026-12-21T18:01:33.464108+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902262+00:00"
+      "last_ok": "2026-12-21T18:01:33.464135+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902264+00:00"
+      "last_ok": "2026-12-21T18:01:33.464138+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902266+00:00"
+      "last_ok": "2026-12-21T18:01:33.464141+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902268+00:00"
+      "last_ok": "2026-12-21T18:01:33.464143+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T17:31:09.902269+00:00"
+      "last_ok": "2026-12-21T18:01:33.464144+00:00"
     }
   }
 }
