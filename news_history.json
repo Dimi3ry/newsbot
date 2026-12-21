@@ -1330,32 +1330,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Жителя Пермского края осудили за изготовление взрывчатки для теракта",
+      "link": "https://ria.ru/20261221/sud-2140079187.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T12:01:38.731624+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249636+00:00"
+      "last_ok": "2026-12-21T12:01:22.698475+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249646+00:00"
+      "last_ok": "2026-12-21T12:01:22.698488+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249649+00:00"
+      "last_ok": "2026-12-21T12:01:22.698490+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249651+00:00"
+      "last_ok": "2026-12-21T12:01:22.698492+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249653+00:00"
+      "last_ok": "2026-12-21T12:01:22.698494+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T11:31:13.249655+00:00"
+      "last_ok": "2026-12-21T12:01:22.698495+00:00"
     }
   }
 }
