@@ -1396,32 +1396,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "ТАСС: Винницкая область потеряла рекордные 40 военнослужащих за неделю",
+      "link": "https://tass.ru/armiya-i-opk/28439717",
+      "category": "общество",
+      "posted_at": "2026-12-21T15:01:35.266732+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886548+00:00"
+      "last_ok": "2026-12-21T15:01:27.341672+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886559+00:00"
+      "last_ok": "2026-12-21T15:01:27.341686+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886561+00:00"
+      "last_ok": "2026-12-21T15:01:27.341690+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886563+00:00"
+      "last_ok": "2026-12-21T15:01:27.341692+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886565+00:00"
+      "last_ok": "2026-12-21T15:01:27.341695+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:31:11.886566+00:00"
+      "last_ok": "2026-12-21T15:01:27.341697+00:00"
     }
   }
 }
