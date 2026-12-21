@@ -1484,32 +1484,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Застройщикам предоставят отсрочку по выплате неустоек дольщикам до 2029 года",
+      "link": "https://www.interfax.ru/russia/1138019",
+      "category": "общество",
+      "posted_at": "2026-12-21T19:01:27.441814+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825031+00:00"
+      "last_ok": "2026-12-21T19:01:19.597639+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825042+00:00"
+      "last_ok": "2026-12-21T19:01:19.597651+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825045+00:00"
+      "last_ok": "2026-12-21T19:01:19.597653+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825047+00:00"
+      "last_ok": "2026-12-21T19:01:19.597655+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825049+00:00"
+      "last_ok": "2026-12-21T19:01:19.597657+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T18:31:12.825050+00:00"
+      "last_ok": "2026-12-21T19:01:19.597658+00:00"
     }
   }
 }
