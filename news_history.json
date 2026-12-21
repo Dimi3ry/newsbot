@@ -1220,32 +1220,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Суд арестовал подозреваемого в покушении на теракт в Ростовской области",
+      "link": "https://ria.ru/20261221/sud-2139966782.html",
+      "category": "общество",
+      "posted_at": "2026-12-21T07:01:41.359115+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:31:44.043912+00:00"
+      "last_ok": "2026-12-21T07:01:24.974941+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:31:44.043924+00:00"
+      "last_ok": "2026-12-21T07:01:24.974951+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:31:44.043926+00:00"
+      "last_ok": "2026-12-21T07:01:24.974955+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-21T06:01:21.830072+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-21T07:01:24.974957+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:31:44.043929+00:00"
+      "last_ok": "2026-12-21T07:01:24.974959+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T06:31:44.043930+00:00"
+      "last_ok": "2026-12-21T07:01:24.974961+00:00"
     }
   }
 }
