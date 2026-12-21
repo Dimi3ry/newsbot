@@ -1363,32 +1363,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "ЦБ РФ перенесет начало действия измененной ключевой ставки на среду",
+      "link": "https://www.interfax.ru/business/1137983",
+      "category": "экономика",
+      "posted_at": "2026-12-21T13:31:44.943212+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:01:21.739432+00:00"
+      "last_ok": "2026-12-21T13:31:34.671510+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:01:21.739446+00:00"
+      "last_ok": "2026-12-21T13:31:34.671522+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:01:21.739449+00:00"
+      "last_ok": "2026-12-21T13:31:34.671524+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-21T13:01:21.739451+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:01:21.739453+00:00"
+      "last_ok": "2026-12-21T13:31:34.671527+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:01:21.739455+00:00"
+      "last_ok": "2026-12-21T13:31:34.671528+00:00"
     }
   }
 }
