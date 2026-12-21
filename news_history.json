@@ -1352,32 +1352,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "ЦБ сблизит график периодов усреднения с решениями по ключевой ставке",
+      "link": "https://ria.ru/20261221/stavka-2140099762.html",
+      "category": "экономика",
+      "posted_at": "2026-12-21T13:01:30.994566+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775013+00:00"
+      "last_ok": "2026-12-21T13:01:21.739432+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775023+00:00"
+      "last_ok": "2026-12-21T13:01:21.739446+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775027+00:00"
+      "last_ok": "2026-12-21T13:01:21.739449+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775029+00:00"
+      "last_ok": "2026-12-21T13:01:21.739451+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775032+00:00"
+      "last_ok": "2026-12-21T13:01:21.739453+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T12:31:17.775033+00:00"
+      "last_ok": "2026-12-21T13:01:21.739455+00:00"
     }
   }
 }
