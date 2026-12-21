@@ -1506,32 +1506,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин допустил применение технологий \"Курчатовского института\" при строительстве АЭС в странах СНГ",
+      "link": "https://www.interfax.ru/russia/1138024",
+      "category": "политика",
+      "posted_at": "2026-12-21T20:02:18.767416+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T19:31:14.354108+00:00"
+      "last_ok": "2026-12-21T20:02:08.261934+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T19:31:14.354124+00:00"
+      "last_ok": "2026-12-21T20:02:08.261947+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T19:31:14.354127+00:00"
+      "last_ok": "2026-12-21T20:02:08.261949+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-21T19:31:14.354129+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T19:31:14.354132+00:00"
+      "last_ok": "2026-12-21T20:02:08.261952+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T19:31:14.354134+00:00"
+      "last_ok": "2026-12-21T20:02:08.261954+00:00"
     }
   }
 }
