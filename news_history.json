@@ -1231,32 +1231,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Итоги года с Алексеем Заботкиным на РБК: задайте вопрос зампреду ЦБ",
+      "link": "https://www.rbc.ru/finances/03/07/2026/6a477ccb9a794763b241e171",
+      "category": "экономика",
+      "posted_at": "2026-12-21T07:31:25.734612+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974941+00:00"
+      "last_ok": "2026-12-21T07:31:13.243423+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974951+00:00"
+      "last_ok": "2026-12-21T07:31:13.243435+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974955+00:00"
+      "last_ok": "2026-12-21T07:31:13.243438+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974957+00:00"
+      "last_ok": "2026-12-21T07:31:13.243440+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974959+00:00"
+      "last_ok": "2026-12-21T07:31:13.243442+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:01:24.974961+00:00"
+      "last_ok": "2026-12-21T07:31:13.243444+00:00"
     }
   }
 }
