@@ -1374,32 +1374,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Аналитики РСХБ допустили рост ключевой ставки до 17% в 2027 году",
+      "link": "https://www.rbc.ru/quote/21/12/2026/6b2920184029c219c28c214d",
+      "category": "экономика",
+      "posted_at": "2026-12-21T14:01:40.722546+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:31:34.671510+00:00"
+      "last_ok": "2026-12-21T14:01:28.286050+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:31:34.671522+00:00"
+      "last_ok": "2026-12-21T14:01:28.286063+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:31:34.671524+00:00"
+      "last_ok": "2026-12-21T14:01:28.286066+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-21T13:01:21.739451+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-21T14:01:28.286068+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:31:34.671527+00:00"
+      "last_ok": "2026-12-21T14:01:28.286070+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T13:31:34.671528+00:00"
+      "last_ok": "2026-12-21T14:01:28.286072+00:00"
     }
   }
 }
