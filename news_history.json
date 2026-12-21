@@ -1242,31 +1242,42 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Во Владимирской области четыре человека погибли в ДТП с грузовиками",
+      "link": "https://ria.ru/20261221/dtp-2139976966.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T08:01:48.151397+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:31:13.243423+00:00"
+      "last_ok": "2026-12-21T08:01:32.337780+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:31:13.243435+00:00"
+      "last_ok": "2026-12-21T08:01:32.337803+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:31:13.243438+00:00"
+      "last_ok": "2026-12-21T08:01:32.337810+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:31:13.243440+00:00"
+      "last_ok": "2026-12-21T08:01:32.337816+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T07:31:13.243442+00:00"
+      "last_ok": "2026-12-21T08:01:32.337822+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-21T07:31:13.243444+00:00"
     }
   }
