@@ -1385,32 +1385,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Рестораны и магазины могут обязать держать не менее 20% российских вин с 1 марта, квоту могут поднять до 70%",
+      "link": "https://www.interfax.ru/business/1137991",
+      "category": "политика",
+      "posted_at": "2026-12-21T14:31:20.747530+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286050+00:00"
+      "last_ok": "2026-12-21T14:31:11.886548+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286063+00:00"
+      "last_ok": "2026-12-21T14:31:11.886559+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286066+00:00"
+      "last_ok": "2026-12-21T14:31:11.886561+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286068+00:00"
+      "last_ok": "2026-12-21T14:31:11.886563+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286070+00:00"
+      "last_ok": "2026-12-21T14:31:11.886565+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T14:01:28.286072+00:00"
+      "last_ok": "2026-12-21T14:31:11.886566+00:00"
     }
   }
 }
