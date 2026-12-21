@@ -1308,32 +1308,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин включил Окладникову в совет по обеспечению нужд ВС России",
+      "link": "https://ria.ru/20261221/putin-2140045103.html",
+      "category": "политика",
+      "posted_at": "2026-12-21T11:01:30.567208+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060356+00:00"
+      "last_ok": "2026-12-21T11:01:19.489706+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060368+00:00"
+      "last_ok": "2026-12-21T11:01:19.489718+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060371+00:00"
+      "last_ok": "2026-12-21T11:01:19.489720+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060373+00:00"
+      "last_ok": "2026-12-21T11:01:19.489722+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060376+00:00"
+      "last_ok": "2026-12-21T11:01:19.489723+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:31:06.060378+00:00"
+      "last_ok": "2026-12-21T11:01:19.489725+00:00"
     }
   }
 }
