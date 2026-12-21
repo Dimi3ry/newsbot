@@ -1286,32 +1286,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Сотни жертв в Непале. Путину показали микродрон. Новая схема продажи Ozon",
+      "link": "https://www.rbc.ru/tv/21/12/2026/6b2508113e3a1e126ddec2d2",
+      "category": "политика",
+      "posted_at": "2026-12-21T10:01:44.785287+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381054+00:00"
+      "last_ok": "2026-12-21T10:01:24.661393+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381065+00:00"
+      "last_ok": "2026-12-21T10:01:24.661404+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381068+00:00"
+      "last_ok": "2026-12-21T10:01:24.661407+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381070+00:00"
+      "last_ok": "2026-12-21T10:01:24.661409+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381072+00:00"
+      "last_ok": "2026-12-21T10:01:24.661411+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T09:31:13.381074+00:00"
+      "last_ok": "2026-12-21T10:01:24.661413+00:00"
     }
   }
 }
