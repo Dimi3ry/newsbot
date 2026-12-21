@@ -1154,32 +1154,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Главные новости к утру 21 декабря // Минобороны РФ: ВСУ попытались атаковать Москву баллистическими ракетами",
+      "link": "https://www.kommersant.ru/doc/9204191",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T04:01:25.886707+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742975+00:00"
+      "last_ok": "2026-12-21T04:01:16.864033+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742988+00:00"
+      "last_ok": "2026-12-21T04:01:16.864043+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742991+00:00"
+      "last_ok": "2026-12-21T04:01:16.864045+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742993+00:00"
+      "last_ok": "2026-12-21T04:01:16.864047+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742995+00:00"
+      "last_ok": "2026-12-21T04:01:16.864049+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-20T20:31:06.742996+00:00"
+      "last_ok": "2026-12-21T04:01:16.864050+00:00"
     }
   }
 }
