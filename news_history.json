@@ -1297,32 +1297,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "МИД РФ ответил на предложение Зеленского о встрече в нейтральной стране",
+      "link": "https://www.kommersant.ru/doc/9204604",
+      "category": "политика",
+      "posted_at": "2026-12-21T10:31:13.345392+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661393+00:00"
+      "last_ok": "2026-12-21T10:31:06.060356+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661404+00:00"
+      "last_ok": "2026-12-21T10:31:06.060368+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661407+00:00"
+      "last_ok": "2026-12-21T10:31:06.060371+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661409+00:00"
+      "last_ok": "2026-12-21T10:31:06.060373+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661411+00:00"
+      "last_ok": "2026-12-21T10:31:06.060376+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T10:01:24.661413+00:00"
+      "last_ok": "2026-12-21T10:31:06.060378+00:00"
     }
   }
 }
