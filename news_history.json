@@ -1264,32 +1264,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Пожар в Южно-Сахалинске разросся до 1,2 тысячи квадратов",
+      "link": "https://ria.ru/20261221/pozhar-2140009040.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T09:01:34.515925+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584054+00:00"
+      "last_ok": "2026-12-21T09:01:25.802045+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584068+00:00"
+      "last_ok": "2026-12-21T09:01:25.802056+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584070+00:00"
+      "last_ok": "2026-12-21T09:01:25.802059+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584072+00:00"
+      "last_ok": "2026-12-21T09:01:25.802061+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584074+00:00"
+      "last_ok": "2026-12-21T09:01:25.802063+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T08:31:41.584075+00:00"
+      "last_ok": "2026-12-21T09:01:25.802065+00:00"
     }
   }
 }
