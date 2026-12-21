@@ -1176,32 +1176,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Паттайе россиянка погибла при падении 27-го этажа",
+      "link": "https://ria.ru/20261221/pattaya-2139947348.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-21T05:01:32.915265+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610580+00:00"
+      "last_ok": "2026-12-21T05:01:22.242398+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610591+00:00"
+      "last_ok": "2026-12-21T05:01:22.242410+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610594+00:00"
+      "last_ok": "2026-12-21T05:01:22.242413+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610597+00:00"
+      "last_ok": "2026-12-21T05:01:22.242416+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610599+00:00"
+      "last_ok": "2026-12-21T05:01:22.242419+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T04:31:06.610601+00:00"
+      "last_ok": "2026-12-21T05:01:22.242420+00:00"
     }
   }
 }
