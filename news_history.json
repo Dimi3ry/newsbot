@@ -1198,32 +1198,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Ключевая ставка ЦБ, рынок акций и российская валюта: дайджест",
+      "link": "https://www.rbc.ru/quote/18/12/2026/6b28ab658cc2750277f80d02",
+      "category": "экономика",
+      "posted_at": "2026-12-21T06:01:32.809936+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649227+00:00"
+      "last_ok": "2026-12-21T06:01:21.830056+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649237+00:00"
+      "last_ok": "2026-12-21T06:01:21.830067+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649240+00:00"
+      "last_ok": "2026-12-21T06:01:21.830070+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649243+00:00"
+      "last_ok": "2026-12-21T06:01:21.830072+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649245+00:00"
+      "last_ok": "2026-12-21T06:01:21.830074+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:31:12.649248+00:00"
+      "last_ok": "2026-12-21T06:01:21.830075+00:00"
     }
   }
 }
