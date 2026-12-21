@@ -1187,32 +1187,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Последствия сильного землетрясения ликвидируют на Южных Курилах",
+      "link": "https://www.interfax.ru/russia/1137868",
+      "category": "политика",
+      "posted_at": "2026-12-21T05:31:25.613631+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242398+00:00"
+      "last_ok": "2026-12-21T05:31:12.649227+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242410+00:00"
+      "last_ok": "2026-12-21T05:31:12.649237+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242413+00:00"
+      "last_ok": "2026-12-21T05:31:12.649240+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242416+00:00"
+      "last_ok": "2026-12-21T05:31:12.649243+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242419+00:00"
+      "last_ok": "2026-12-21T05:31:12.649245+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T05:01:22.242420+00:00"
+      "last_ok": "2026-12-21T05:31:12.649248+00:00"
     }
   }
 }
