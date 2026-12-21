@@ -1407,32 +1407,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин поддержал гендиректора аэропорта Перми, сбившегося во время доклада",
+      "link": "https://ria.ru/20261221/putin-2140163045.html",
+      "category": "политика",
+      "posted_at": "2026-12-21T15:31:23.558815+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341672+00:00"
+      "last_ok": "2026-12-21T15:31:15.079851+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341686+00:00"
+      "last_ok": "2026-12-21T15:31:15.079884+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341690+00:00"
+      "last_ok": "2026-12-21T15:31:15.079890+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341692+00:00"
+      "last_ok": "2026-12-21T15:31:15.079892+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341695+00:00"
+      "last_ok": "2026-12-21T15:31:15.079894+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T15:01:27.341697+00:00"
+      "last_ok": "2026-12-21T15:31:15.079896+00:00"
     }
   }
 }
