@@ -1550,32 +1550,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Таиланде двух человек приговорили к смертной казни за убийство россиян",
+      "link": "https://www.kommersant.ru/doc/9205369",
+      "category": "происшествия",
+      "posted_at": "2026-12-22T05:01:33.147494+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277651+00:00"
+      "last_ok": "2026-12-22T05:01:22.121566+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277666+00:00"
+      "last_ok": "2026-12-22T05:01:22.121581+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277670+00:00"
+      "last_ok": "2026-12-22T05:01:22.121584+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277673+00:00"
+      "last_ok": "2026-12-22T05:01:22.121586+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277675+00:00"
+      "last_ok": "2026-12-22T05:01:22.121588+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:31:11.277677+00:00"
+      "last_ok": "2026-12-22T05:01:22.121590+00:00"
     }
   }
 }
