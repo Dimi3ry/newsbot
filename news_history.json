@@ -1825,32 +1825,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Володин назвал цели национального развития ключевым приоритетом работы Госдумы",
+      "link": "https://www.interfax.ru/russia/1138285",
+      "category": "политика",
+      "posted_at": "2026-12-22T17:31:32.726663+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758200+00:00"
+      "last_ok": "2026-12-22T17:31:19.694547+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758213+00:00"
+      "last_ok": "2026-12-22T17:31:19.694559+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758216+00:00"
+      "last_ok": "2026-12-22T17:31:19.694562+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758219+00:00"
+      "last_ok": "2026-12-22T17:31:19.694565+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758221+00:00"
+      "last_ok": "2026-12-22T17:31:19.694567+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T17:01:21.758223+00:00"
+      "last_ok": "2026-12-22T17:31:19.694569+00:00"
     }
   }
 }
