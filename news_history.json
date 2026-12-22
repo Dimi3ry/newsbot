@@ -1528,32 +1528,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "WSJ рассказала, почему 20 тыс. санкций США теряют силу",
+      "link": "https://www.rbc.ru/rbcfreenews/6b24ef78b5f0b08a48a85a98",
+      "category": "общество",
+      "posted_at": "2026-12-22T04:01:24.572292+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885377+00:00"
+      "last_ok": "2026-12-22T04:01:15.851431+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885391+00:00"
+      "last_ok": "2026-12-22T04:01:15.851444+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885394+00:00"
+      "last_ok": "2026-12-22T04:01:15.851447+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885396+00:00"
+      "last_ok": "2026-12-22T04:01:15.851449+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885399+00:00"
+      "last_ok": "2026-12-22T04:01:15.851450+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-21T20:31:22.885400+00:00"
+      "last_ok": "2026-12-22T04:01:15.851451+00:00"
     }
   }
 }
