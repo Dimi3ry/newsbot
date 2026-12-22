@@ -1572,32 +1572,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Пострадавшим от взрыва газа в Верхней Салде выплатили почти 11 млн рублей",
+      "link": "https://www.interfax.ru/russia/1138064",
+      "category": "экономика",
+      "posted_at": "2026-12-22T06:01:31.077878+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587080+00:00"
+      "last_ok": "2026-12-22T06:01:21.784730+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587099+00:00"
+      "last_ok": "2026-12-22T06:01:21.784744+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587103+00:00"
+      "last_ok": "2026-12-22T06:01:21.784746+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587106+00:00"
+      "last_ok": "2026-12-22T06:01:21.784749+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587108+00:00"
+      "last_ok": "2026-12-22T06:01:21.784751+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T05:31:15.587110+00:00"
+      "last_ok": "2026-12-22T06:01:21.784753+00:00"
     }
   }
 }
