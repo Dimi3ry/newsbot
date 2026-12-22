@@ -1847,32 +1847,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Торговый оборот между Казахстаном и РФ в 2026 году составит $30 млрд",
+      "link": "https://www.interfax.ru/business/1138288",
+      "category": "политика",
+      "posted_at": "2026-12-22T18:31:39.798756+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427462+00:00"
+      "last_ok": "2026-12-22T18:31:26.726086+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427481+00:00"
+      "last_ok": "2026-12-22T18:31:26.726101+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427485+00:00"
+      "last_ok": "2026-12-22T18:31:26.726104+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427487+00:00"
+      "last_ok": "2026-12-22T18:31:26.726107+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427489+00:00"
+      "last_ok": "2026-12-22T18:31:26.726109+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:01:27.427491+00:00"
+      "last_ok": "2026-12-22T18:31:26.726110+00:00"
     }
   }
 }
