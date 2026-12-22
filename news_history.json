@@ -1858,32 +1858,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Токаев рассказал об уважении мировых лидеров к Путину",
+      "link": "https://lenta.ru/news/2026/12/23/tokaev-rasskazal-ob-uvazhenii-mirovyh-liderov-k-putinu/",
+      "category": "политика",
+      "posted_at": "2026-12-22T19:01:59.654759+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:31:26.726086+00:00"
+      "last_ok": "2026-12-22T19:01:46.940713+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:31:26.726101+00:00"
+      "last_ok": "2026-12-22T19:01:46.940729+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:31:26.726104+00:00"
+      "last_ok": "2026-12-22T19:01:46.940732+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-22T18:31:26.726107+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:31:26.726109+00:00"
+      "last_ok": "2026-12-22T19:01:46.940735+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T18:31:26.726110+00:00"
+      "last_ok": "2026-12-22T19:01:46.940737+00:00"
     }
   }
 }
