@@ -1583,32 +1583,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Мерц связал взрывы в Сербии с конфликтом на Украине",
+      "link": "https://www.rbc.ru/society/12/12/2026/6b1cdea1912bd44993f4d8b2",
+      "category": "происшествия",
+      "posted_at": "2026-12-22T06:31:23.989055+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784730+00:00"
+      "last_ok": "2026-12-22T06:31:15.502936+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784744+00:00"
+      "last_ok": "2026-12-22T06:31:15.502949+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784746+00:00"
+      "last_ok": "2026-12-22T06:31:15.502951+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784749+00:00"
+      "last_ok": "2026-12-22T06:31:15.502954+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784751+00:00"
+      "last_ok": "2026-12-22T06:31:15.502956+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T06:01:21.784753+00:00"
+      "last_ok": "2026-12-22T06:31:15.502957+00:00"
     }
   }
 }
