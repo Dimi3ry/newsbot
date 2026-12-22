@@ -1616,32 +1616,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Сбербанк повысил ставки по вкладу «Лучший %» на длинные сроки",
+      "link": "https://www.rbc.ru/quote/22/12/2026/6b2a2ada4effb36c951935c2",
+      "category": "экономика",
+      "posted_at": "2026-12-22T08:01:42.454152+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415256+00:00"
+      "last_ok": "2026-12-22T08:01:30.904252+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415269+00:00"
+      "last_ok": "2026-12-22T08:01:30.904269+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415272+00:00"
+      "last_ok": "2026-12-22T08:01:30.904273+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415274+00:00"
+      "last_ok": "2026-12-22T08:01:30.904275+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415276+00:00"
+      "last_ok": "2026-12-22T08:01:30.904277+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T07:31:10.415277+00:00"
+      "last_ok": "2026-12-22T08:01:30.904279+00:00"
     }
   }
 }
