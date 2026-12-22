@@ -1539,32 +1539,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Рынок акций РФ открылся снижением индексов МосБиржи и РТС на 0,5%",
+      "link": "https://www.interfax.ru/russia/1138061",
+      "category": "экономика",
+      "posted_at": "2026-12-22T04:31:23.200476+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851431+00:00"
+      "last_ok": "2026-12-22T04:31:11.277651+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851444+00:00"
+      "last_ok": "2026-12-22T04:31:11.277666+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851447+00:00"
+      "last_ok": "2026-12-22T04:31:11.277670+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851449+00:00"
+      "last_ok": "2026-12-22T04:31:11.277673+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851450+00:00"
+      "last_ok": "2026-12-22T04:31:11.277675+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T04:01:15.851451+00:00"
+      "last_ok": "2026-12-22T04:31:11.277677+00:00"
     }
   }
 }
