@@ -1638,32 +1638,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "ЛЭП, транспорт и дома повреждены при атаке дронов в Белгородской области",
+      "link": "https://www.interfax.ru/russia/1138110",
+      "category": "происшествия",
+      "posted_at": "2026-12-22T09:01:34.041808+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775600+00:00"
+      "last_ok": "2026-12-22T09:01:26.095475+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775614+00:00"
+      "last_ok": "2026-12-22T09:01:26.095491+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775617+00:00"
+      "last_ok": "2026-12-22T09:01:26.095495+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775619+00:00"
+      "last_ok": "2026-12-22T09:01:26.095497+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775621+00:00"
+      "last_ok": "2026-12-22T09:01:26.095500+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T08:31:11.775622+00:00"
+      "last_ok": "2026-12-22T09:01:26.095501+00:00"
     }
   }
 }
