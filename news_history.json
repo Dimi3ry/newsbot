@@ -1693,32 +1693,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Судебный департамент при Верховном суде займется материальным обеспечением судов // ГД одобрила законы о передаче части функций судов судебному департаменту при ВС",
+      "link": "https://www.kommersant.ru/doc/9205855",
+      "category": "политика",
+      "posted_at": "2026-12-22T11:31:21.363162+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846357+00:00"
+      "last_ok": "2026-12-22T11:31:11.714616+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846370+00:00"
+      "last_ok": "2026-12-22T11:31:11.714634+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846373+00:00"
+      "last_ok": "2026-12-22T11:31:11.714636+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846376+00:00"
+      "last_ok": "2026-12-22T11:31:11.714639+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846378+00:00"
+      "last_ok": "2026-12-22T11:31:11.714641+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T11:01:26.846380+00:00"
+      "last_ok": "2026-12-22T11:31:11.714643+00:00"
     }
   }
 }
