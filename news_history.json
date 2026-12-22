@@ -1781,32 +1781,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Песков рассказал о графике зарубежных визитов Путина в 2027 году",
+      "link": "https://ria.ru/20261222/peskov-2140478164.html",
+      "category": "политика",
+      "posted_at": "2026-12-22T15:31:34.147384+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304360+00:00"
+      "last_ok": "2026-12-22T15:31:22.811349+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304371+00:00"
+      "last_ok": "2026-12-22T15:31:22.811365+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304374+00:00"
+      "last_ok": "2026-12-22T15:31:22.811368+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304377+00:00"
+      "last_ok": "2026-12-22T15:31:22.811370+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304379+00:00"
+      "last_ok": "2026-12-22T15:31:22.811373+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T15:01:29.304380+00:00"
+      "last_ok": "2026-12-22T15:31:22.811375+00:00"
     }
   }
 }
