@@ -1715,32 +1715,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин наградил Старшинова и Якушева орденом \"За заслуги перед Отечеством\"",
+      "link": "https://ria.ru/20261222/putin-2140390103.html",
+      "category": "политика",
+      "posted_at": "2026-12-22T12:31:30.363842+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263593+00:00"
+      "last_ok": "2026-12-22T12:31:17.950550+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263607+00:00"
+      "last_ok": "2026-12-22T12:31:17.950563+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263610+00:00"
+      "last_ok": "2026-12-22T12:31:17.950565+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263612+00:00"
+      "last_ok": "2026-12-22T12:31:17.950567+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263614+00:00"
+      "last_ok": "2026-12-22T12:31:17.950569+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:01:29.263616+00:00"
+      "last_ok": "2026-12-22T12:31:17.950571+00:00"
     }
   }
 }
