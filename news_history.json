@@ -1726,32 +1726,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Токаев выразил признательность Путину за организацию саммита ЕАЭС в Петербурге",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28442981",
+      "category": "политика",
+      "posted_at": "2026-12-22T13:01:36.985126+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950550+00:00"
+      "last_ok": "2026-12-22T13:01:27.214325+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950563+00:00"
+      "last_ok": "2026-12-22T13:01:27.214341+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950565+00:00"
+      "last_ok": "2026-12-22T13:01:27.214345+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950567+00:00"
+      "last_ok": "2026-12-22T13:01:27.214348+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950569+00:00"
+      "last_ok": "2026-12-22T13:01:27.214350+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T12:31:17.950571+00:00"
+      "last_ok": "2026-12-22T13:01:27.214352+00:00"
     }
   }
 }
