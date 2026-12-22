@@ -1814,32 +1814,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "«Газпром» повысил прогноз EBITDA по итогам 2026 года до 4 трлн рублей",
+      "link": "https://www.kommersant.ru/doc/9206262",
+      "category": "экономика",
+      "posted_at": "2026-12-22T17:01:33.256937+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473127+00:00"
+      "last_ok": "2026-12-22T17:01:21.758200+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473141+00:00"
+      "last_ok": "2026-12-22T17:01:21.758213+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473144+00:00"
+      "last_ok": "2026-12-22T17:01:21.758216+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473146+00:00"
+      "last_ok": "2026-12-22T17:01:21.758219+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473149+00:00"
+      "last_ok": "2026-12-22T17:01:21.758221+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T16:31:20.473151+00:00"
+      "last_ok": "2026-12-22T17:01:21.758223+00:00"
     }
   }
 }
