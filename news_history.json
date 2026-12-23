@@ -2177,32 +2177,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "В ЛНР на погашение долгов по зарплате \"Донских углей\" выделили 2,4 млрд рублей",
+      "link": "https://tass.ru/ekonomika/28448109",
+      "category": "экономика",
+      "posted_at": "2026-12-23T16:31:20.168912+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306180+00:00"
+      "last_ok": "2026-12-23T16:31:10.048215+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306191+00:00"
+      "last_ok": "2026-12-23T16:31:10.048226+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306213+00:00"
+      "last_ok": "2026-12-23T16:31:10.048228+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306217+00:00"
+      "last_ok": "2026-12-23T16:31:10.048231+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306219+00:00"
+      "last_ok": "2026-12-23T16:31:10.048233+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:01:29.306221+00:00"
+      "last_ok": "2026-12-23T16:31:10.048234+00:00"
     }
   }
 }
