@@ -2045,32 +2045,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Госдума увеличила на 30 дней годовой лимит больничного по уходу за ребенком",
+      "link": "https://www.kommersant.ru/doc/9206952",
+      "category": "политика",
+      "posted_at": "2026-12-23T10:31:24.167219+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:02:00.612477+00:00"
+      "last_ok": "2026-12-23T10:31:15.910515+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:02:00.612492+00:00"
+      "last_ok": "2026-12-23T10:31:15.910528+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:02:00.612494+00:00"
+      "last_ok": "2026-12-23T10:31:15.910531+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-23T09:31:16.500905+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-23T10:31:15.910533+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:02:00.612498+00:00"
+      "last_ok": "2026-12-23T10:31:15.910535+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:02:00.612499+00:00"
+      "last_ok": "2026-12-23T10:31:15.910537+00:00"
     }
   }
 }
