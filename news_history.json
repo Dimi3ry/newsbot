@@ -1968,32 +1968,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Курской области за сутки сбили 227 БПЛА",
+      "link": "https://www.interfax.ru/russia/1138366",
+      "category": "политика",
+      "posted_at": "2026-12-23T07:01:37.425951+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868269+00:00"
+      "last_ok": "2026-12-23T07:01:28.962089+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868287+00:00"
+      "last_ok": "2026-12-23T07:01:28.962105+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868290+00:00"
+      "last_ok": "2026-12-23T07:01:28.962107+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868293+00:00"
+      "last_ok": "2026-12-23T07:01:28.962110+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868295+00:00"
+      "last_ok": "2026-12-23T07:01:28.962112+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:31:15.868297+00:00"
+      "last_ok": "2026-12-23T07:01:28.962113+00:00"
     }
   }
 }
