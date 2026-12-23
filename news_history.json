@@ -2023,32 +2023,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Взрыв на обратной стороне Солнца оценили как «исключительно мощный»",
+      "link": "https://www.rbc.ru/rbcfreenews/6a14065f9a79478cf1abf57a",
+      "category": "происшествия",
+      "posted_at": "2026-12-23T09:31:26.227764+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637913+00:00"
+      "last_ok": "2026-12-23T09:31:16.500884+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637947+00:00"
+      "last_ok": "2026-12-23T09:31:16.500898+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637953+00:00"
+      "last_ok": "2026-12-23T09:31:16.500901+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637958+00:00"
+      "last_ok": "2026-12-23T09:31:16.500905+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637963+00:00"
+      "last_ok": "2026-12-23T09:31:16.500908+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:01:26.637966+00:00"
+      "last_ok": "2026-12-23T09:31:16.500910+00:00"
     }
   }
 }
