@@ -2166,32 +2166,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин вручил Гинцбургу звезду Героя Труда России",
+      "link": "https://tass.ru/politika/28447975",
+      "category": "политика",
+      "posted_at": "2026-12-23T16:01:43.055897+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155206+00:00"
+      "last_ok": "2026-12-23T16:01:29.306180+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155220+00:00"
+      "last_ok": "2026-12-23T16:01:29.306191+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155222+00:00"
+      "last_ok": "2026-12-23T16:01:29.306213+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155225+00:00"
+      "last_ok": "2026-12-23T16:01:29.306217+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155227+00:00"
+      "last_ok": "2026-12-23T16:01:29.306219+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:31:17.155229+00:00"
+      "last_ok": "2026-12-23T16:01:29.306221+00:00"
     }
   }
 }
