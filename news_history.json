@@ -1957,32 +1957,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Курской области мужчина погиб при взрыве беспилотника",
+      "link": "https://www.kommersant.ru/doc/9206635",
+      "category": "происшествия",
+      "posted_at": "2026-12-23T06:31:25.528280+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549581+00:00"
+      "last_ok": "2026-12-23T06:31:15.868269+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549594+00:00"
+      "last_ok": "2026-12-23T06:31:15.868287+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549597+00:00"
+      "last_ok": "2026-12-23T06:31:15.868290+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549599+00:00"
+      "last_ok": "2026-12-23T06:31:15.868293+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549601+00:00"
+      "last_ok": "2026-12-23T06:31:15.868295+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T06:01:25.549602+00:00"
+      "last_ok": "2026-12-23T06:31:15.868297+00:00"
     }
   }
 }
