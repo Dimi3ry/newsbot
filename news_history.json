@@ -2155,32 +2155,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "ЦБ оставил официальный курс доллара на 24 декабря выше ₽82",
+      "link": "https://www.rbc.ru/quote/23/12/2026/6b2b898d7ecd3b12c748efcf",
+      "category": "экономика",
+      "posted_at": "2026-12-23T15:31:29.586571+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222064+00:00"
+      "last_ok": "2026-12-23T15:31:17.155206+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222077+00:00"
+      "last_ok": "2026-12-23T15:31:17.155220+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222079+00:00"
+      "last_ok": "2026-12-23T15:31:17.155222+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222082+00:00"
+      "last_ok": "2026-12-23T15:31:17.155225+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222084+00:00"
+      "last_ok": "2026-12-23T15:31:17.155227+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T15:01:27.222086+00:00"
+      "last_ok": "2026-12-23T15:31:17.155229+00:00"
     }
   }
 }
