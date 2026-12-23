@@ -1946,32 +1946,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "В ЦБ дали прогноз по мошенническим звонкам в 2027 году",
+      "link": "https://lenta.ru/news/2026/12/23/v-tsb-dali-prognoz-po-moshennicheskim-zvonkam-v-2027-godu/",
+      "category": "общество",
+      "posted_at": "2026-12-23T06:01:36.325941+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:31:46.516107+00:00"
+      "last_ok": "2026-12-23T06:01:25.549581+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:31:46.516119+00:00"
+      "last_ok": "2026-12-23T06:01:25.549594+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:31:46.516121+00:00"
+      "last_ok": "2026-12-23T06:01:25.549597+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-23T05:01:26.492850+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-23T06:01:25.549599+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:31:46.516124+00:00"
+      "last_ok": "2026-12-23T06:01:25.549601+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:31:46.516125+00:00"
+      "last_ok": "2026-12-23T06:01:25.549602+00:00"
     }
   }
 }
