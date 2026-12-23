@@ -2188,32 +2188,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин наградил Тамару Москвину орденом Почета",
+      "link": "https://ria.ru/20261223/putin-2140812380.html",
+      "category": "политика",
+      "posted_at": "2026-12-23T17:01:40.042596+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048215+00:00"
+      "last_ok": "2026-12-23T17:01:29.776208+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048226+00:00"
+      "last_ok": "2026-12-23T17:01:29.776220+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048228+00:00"
+      "last_ok": "2026-12-23T17:01:29.776223+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048231+00:00"
+      "last_ok": "2026-12-23T17:01:29.776225+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048233+00:00"
+      "last_ok": "2026-12-23T17:01:29.776228+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T16:31:10.048234+00:00"
+      "last_ok": "2026-12-23T17:01:29.776229+00:00"
     }
   }
 }
