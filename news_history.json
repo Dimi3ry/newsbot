@@ -2034,32 +2034,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Глава ДНР Денис Пушилин: вся Украина должна быть буферной зоной безопасности для России",
+      "link": "https://tass.ru/interviews/28445953",
+      "category": "общество",
+      "posted_at": "2026-12-23T10:02:09.023004+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:31:16.500884+00:00"
+      "last_ok": "2026-12-23T10:02:00.612477+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:31:16.500898+00:00"
+      "last_ok": "2026-12-23T10:02:00.612492+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:31:16.500901+00:00"
+      "last_ok": "2026-12-23T10:02:00.612494+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-23T09:31:16.500905+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:31:16.500908+00:00"
+      "last_ok": "2026-12-23T10:02:00.612498+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T09:31:16.500910+00:00"
+      "last_ok": "2026-12-23T10:02:00.612499+00:00"
     }
   }
 }
