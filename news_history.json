@@ -2100,32 +2100,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "ЦБ ждет эффект от повышения тарифов для инфляции в 2027 году на уровне 2026 года",
+      "link": "https://www.interfax.ru/business/1138492",
+      "category": "экономика",
+      "posted_at": "2026-12-23T13:01:36.019559+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T12:32:03.716907+00:00"
+      "last_ok": "2026-12-23T13:01:24.889723+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T12:32:03.716924+00:00"
+      "last_ok": "2026-12-23T13:01:24.889733+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T12:32:03.716927+00:00"
+      "last_ok": "2026-12-23T13:01:24.889736+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-23T12:01:37.151697+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-23T13:01:24.889739+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T12:32:03.716930+00:00"
+      "last_ok": "2026-12-23T13:01:24.889741+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
-      "fail_count": 1,
-      "last_ok": "2026-12-23T12:01:37.151701+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-23T13:01:24.889743+00:00"
     }
   }
 }
