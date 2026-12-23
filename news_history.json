@@ -2221,32 +2221,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "В Италии назвали важное отличие Путина от Зеленского",
+      "link": "https://lenta.ru/news/2026/12/23/v-italii-nazvali-vazhnoe-otlichie-putina-ot-zelenskogo/",
+      "category": "политика",
+      "posted_at": "2026-12-23T18:31:34.042904+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116677+00:00"
+      "last_ok": "2026-12-23T18:31:16.429759+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116691+00:00"
+      "last_ok": "2026-12-23T18:31:16.429773+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116694+00:00"
+      "last_ok": "2026-12-23T18:31:16.429776+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116696+00:00"
+      "last_ok": "2026-12-23T18:31:16.429779+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116699+00:00"
+      "last_ok": "2026-12-23T18:31:16.429781+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:01:29.116701+00:00"
+      "last_ok": "2026-12-23T18:31:16.429783+00:00"
     }
   }
 }
