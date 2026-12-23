@@ -2012,32 +2012,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Александр Куренков: ликвидация последствий стихии в Дагестане стала самой сложной операцией МЧС в 2026 году",
+      "link": "https://www.interfax.ru/russia/1138367",
+      "category": "происшествия",
+      "posted_at": "2026-12-23T09:01:36.905705+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960930+00:00"
+      "last_ok": "2026-12-23T09:01:26.637913+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960944+00:00"
+      "last_ok": "2026-12-23T09:01:26.637947+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960947+00:00"
+      "last_ok": "2026-12-23T09:01:26.637953+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960949+00:00"
+      "last_ok": "2026-12-23T09:01:26.637958+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960951+00:00"
+      "last_ok": "2026-12-23T09:01:26.637963+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:31:14.960953+00:00"
+      "last_ok": "2026-12-23T09:01:26.637966+00:00"
     }
   }
 }
