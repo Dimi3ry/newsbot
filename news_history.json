@@ -2056,32 +2056,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Херсонской области при ударе БПЛА погибла сотрудница администрации",
+      "link": "https://www.kommersant.ru/doc/9206986",
+      "category": "политика",
+      "posted_at": "2026-12-23T11:01:33.055399+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910515+00:00"
+      "last_ok": "2026-12-23T11:01:24.892708+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910528+00:00"
+      "last_ok": "2026-12-23T11:01:24.892719+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910531+00:00"
+      "last_ok": "2026-12-23T11:01:24.892722+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910533+00:00"
+      "last_ok": "2026-12-23T11:01:24.892725+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910535+00:00"
+      "last_ok": "2026-12-23T11:01:24.892727+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T10:31:15.910537+00:00"
+      "last_ok": "2026-12-23T11:01:24.892729+00:00"
     }
   }
 }
