@@ -1913,32 +1913,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Россияне видят авторитет в вопросах войны и мира в Путине, заявили во ВЦИОМ",
+      "link": "https://ria.ru/20261223/vtsiom-2140535754.html",
+      "category": "политика",
+      "posted_at": "2026-12-23T04:31:21.001339+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053948+00:00"
+      "last_ok": "2026-12-23T04:31:12.473242+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053960+00:00"
+      "last_ok": "2026-12-23T04:31:12.473264+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053963+00:00"
+      "last_ok": "2026-12-23T04:31:12.473268+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053966+00:00"
+      "last_ok": "2026-12-23T04:31:12.473270+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053968+00:00"
+      "last_ok": "2026-12-23T04:31:12.473272+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T04:01:21.053970+00:00"
+      "last_ok": "2026-12-23T04:31:12.473274+00:00"
     }
   }
 }
