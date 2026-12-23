@@ -2111,32 +2111,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Глава департамента ДКП ЦБ РФ: магической формулы для снижения ставки нет",
+      "link": "https://www.interfax.ru/interview/1138498",
+      "category": "экономика",
+      "posted_at": "2026-12-23T13:31:27.965085+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889723+00:00"
+      "last_ok": "2026-12-23T13:31:18.152493+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889733+00:00"
+      "last_ok": "2026-12-23T13:31:18.152510+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889736+00:00"
+      "last_ok": "2026-12-23T13:31:18.152513+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889739+00:00"
+      "last_ok": "2026-12-23T13:31:18.152515+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889741+00:00"
+      "last_ok": "2026-12-23T13:31:18.152518+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T13:01:24.889743+00:00"
+      "last_ok": "2026-12-23T13:31:18.152519+00:00"
     }
   }
 }
