@@ -1902,32 +1902,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "С 2022 года от атак Украины погибли 42 сотрудника МЧС России",
+      "link": "https://www.kommersant.ru/doc/9206497",
+      "category": "происшествия",
+      "posted_at": "2026-12-23T04:01:37.271113+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410300+00:00"
+      "last_ok": "2026-12-23T04:01:21.053948+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410313+00:00"
+      "last_ok": "2026-12-23T04:01:21.053960+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410316+00:00"
+      "last_ok": "2026-12-23T04:01:21.053963+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410318+00:00"
+      "last_ok": "2026-12-23T04:01:21.053966+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410320+00:00"
+      "last_ok": "2026-12-23T04:01:21.053968+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-22T20:31:13.410321+00:00"
+      "last_ok": "2026-12-23T04:01:21.053970+00:00"
     }
   }
 }
