@@ -1935,32 +1935,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "На Сахалине ликвидировали открытое горение в многоквартирном доме",
+      "link": "https://www.kommersant.ru/doc/9206524",
+      "category": "происшествия",
+      "posted_at": "2026-12-23T05:31:56.628531+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:01:26.492834+00:00"
+      "last_ok": "2026-12-23T05:31:46.516107+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:01:26.492846+00:00"
+      "last_ok": "2026-12-23T05:31:46.516119+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:01:26.492848+00:00"
+      "last_ok": "2026-12-23T05:31:46.516121+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-23T05:01:26.492850+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:01:26.492852+00:00"
+      "last_ok": "2026-12-23T05:31:46.516124+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T05:01:26.492853+00:00"
+      "last_ok": "2026-12-23T05:31:46.516125+00:00"
     }
   }
 }
