@@ -2001,32 +2001,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Акции «Магнита» обновили минимум за 17 лет",
+      "link": "https://www.rbc.ru/quote/14/12/2026/6b2b800e91597e42ae492f5d",
+      "category": "экономика",
+      "posted_at": "2026-12-23T08:31:28.027962+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155188+00:00"
+      "last_ok": "2026-12-23T08:31:14.960930+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155203+00:00"
+      "last_ok": "2026-12-23T08:31:14.960944+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155205+00:00"
+      "last_ok": "2026-12-23T08:31:14.960947+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155208+00:00"
+      "last_ok": "2026-12-23T08:31:14.960949+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155210+00:00"
+      "last_ok": "2026-12-23T08:31:14.960951+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T08:01:25.155212+00:00"
+      "last_ok": "2026-12-23T08:31:14.960953+00:00"
     }
   }
 }
