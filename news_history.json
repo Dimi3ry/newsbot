@@ -2232,32 +2232,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Путин начал предновогоднюю встречу с бизнесом",
+      "link": "https://www.rbc.ru/politics/21/12/2026/6b2957998ab6ab683fc072ac",
+      "category": "политика",
+      "posted_at": "2026-12-23T19:01:47.063818+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429759+00:00"
+      "last_ok": "2026-12-23T19:01:26.697687+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429773+00:00"
+      "last_ok": "2026-12-23T19:01:26.697700+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429776+00:00"
+      "last_ok": "2026-12-23T19:01:26.697703+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429779+00:00"
+      "last_ok": "2026-12-23T19:01:26.697705+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429781+00:00"
+      "last_ok": "2026-12-23T19:01:26.697708+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T18:31:16.429783+00:00"
+      "last_ok": "2026-12-23T19:01:26.697709+00:00"
     }
   }
 }
