@@ -2254,32 +2254,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Путин предложил бизнесу оценить изменения инвестиционного климата",
+      "link": "https://www.rbc.ru/business/23/12/2026/6b2bb111c5ae553e4ca29a70",
+      "category": "политика",
+      "posted_at": "2026-12-23T20:01:39.371456+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367779+00:00"
+      "last_ok": "2026-12-23T20:01:26.057548+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367794+00:00"
+      "last_ok": "2026-12-23T20:01:26.057564+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367796+00:00"
+      "last_ok": "2026-12-23T20:01:26.057567+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367799+00:00"
+      "last_ok": "2026-12-23T20:01:26.057569+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367801+00:00"
+      "last_ok": "2026-12-23T20:01:26.057572+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T19:31:18.367803+00:00"
+      "last_ok": "2026-12-23T20:01:26.057574+00:00"
     }
   }
 }
