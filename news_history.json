@@ -2144,32 +2144,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Военная операция на Украине. Главное",
+      "link": "https://www.rbc.ru/politics/12/02/2022/62072df69a7947ab96a44e24",
+      "category": "политика",
+      "posted_at": "2026-12-23T15:01:41.800398+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452209+00:00"
+      "last_ok": "2026-12-23T15:01:27.222064+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452222+00:00"
+      "last_ok": "2026-12-23T15:01:27.222077+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452225+00:00"
+      "last_ok": "2026-12-23T15:01:27.222079+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452226+00:00"
+      "last_ok": "2026-12-23T15:01:27.222082+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452228+00:00"
+      "last_ok": "2026-12-23T15:01:27.222084+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T14:31:23.452229+00:00"
+      "last_ok": "2026-12-23T15:01:27.222086+00:00"
     }
   }
 }
