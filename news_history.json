@@ -2562,32 +2562,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин: Россия не претендовала на территории ДНР и ЛНР в начале 2022 года",
+      "link": "https://ria.ru/20261224/rossija-2141122736.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T17:01:39.773170+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864336+00:00"
+      "last_ok": "2026-12-24T17:01:29.051160+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864349+00:00"
+      "last_ok": "2026-12-24T17:01:29.051173+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864352+00:00"
+      "last_ok": "2026-12-24T17:01:29.051176+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864355+00:00"
+      "last_ok": "2026-12-24T17:01:29.051178+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864357+00:00"
+      "last_ok": "2026-12-24T17:01:29.051181+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:31:15.864358+00:00"
+      "last_ok": "2026-12-24T17:01:29.051183+00:00"
     }
   }
 }
