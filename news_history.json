@@ -2408,32 +2408,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Россия и Украина обменялись телами погибших военнослужащих",
+      "link": "https://www.kommersant.ru/doc/9207865",
+      "category": "происшествия",
+      "posted_at": "2026-12-24T10:02:08.310522+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:31:08.775797+00:00"
+      "last_ok": "2026-12-24T10:01:57.534284+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:31:08.775810+00:00"
+      "last_ok": "2026-12-24T10:01:57.534295+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:31:08.775813+00:00"
+      "last_ok": "2026-12-24T10:01:57.534297+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T09:31:08.775816+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:31:08.775819+00:00"
+      "last_ok": "2026-12-24T10:01:57.534300+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:31:08.775821+00:00"
+      "last_ok": "2026-12-24T10:01:57.534301+00:00"
     }
   }
 }
