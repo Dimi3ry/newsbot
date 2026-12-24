@@ -2452,32 +2452,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Шохин раскрыл содержание встречи Путина с представителями бизнеса",
+      "link": "https://www.kommersant.ru/doc/9208074",
+      "category": "экономика",
+      "posted_at": "2026-12-24T12:01:32.536441+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T11:31:42.201607+00:00"
+      "last_ok": "2026-12-24T12:01:22.293470+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T11:31:42.201621+00:00"
+      "last_ok": "2026-12-24T12:01:22.293484+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T11:31:42.201623+00:00"
+      "last_ok": "2026-12-24T12:01:22.293486+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-24T11:01:24.539952+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-24T12:01:22.293489+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T11:31:42.201626+00:00"
+      "last_ok": "2026-12-24T12:01:22.293490+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T11:31:42.201628+00:00"
+      "last_ok": "2026-12-24T12:01:22.293492+00:00"
     }
   }
 }
