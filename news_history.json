@@ -2309,32 +2309,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "РСПП назвал главные события 2026 года для бизнеса",
+      "link": "https://www.rbc.ru/business/24/12/2026/6b2c92da627f4489a876d3ce",
+      "category": "экономика",
+      "posted_at": "2026-12-24T05:31:20.237796+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:01:53.973739+00:00"
+      "last_ok": "2026-12-24T05:31:11.021598+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:01:53.973753+00:00"
+      "last_ok": "2026-12-24T05:31:11.021611+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:01:53.973755+00:00"
+      "last_ok": "2026-12-24T05:31:11.021614+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-24T04:31:13.759098+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-24T05:31:11.021616+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:01:53.973758+00:00"
+      "last_ok": "2026-12-24T05:31:11.021618+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:01:53.973759+00:00"
+      "last_ok": "2026-12-24T05:31:11.021620+00:00"
     }
   }
 }
