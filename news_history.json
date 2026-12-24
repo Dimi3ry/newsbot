@@ -2639,32 +2639,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин заявил, что не отключался от G20, трансляцию прервали организаторы",
+      "link": "https://www.interfax.ru/russia/1138795",
+      "category": "политика",
+      "posted_at": "2026-12-24T20:31:26.639251+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848960+00:00"
+      "last_ok": "2026-12-24T20:31:17.485632+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848975+00:00"
+      "last_ok": "2026-12-24T20:31:17.485648+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848977+00:00"
+      "last_ok": "2026-12-24T20:31:17.485651+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848979+00:00"
+      "last_ok": "2026-12-24T20:31:17.485653+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848981+00:00"
+      "last_ok": "2026-12-24T20:31:17.485655+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:01:24.848982+00:00"
+      "last_ok": "2026-12-24T20:31:17.485657+00:00"
     }
   }
 }
