@@ -2298,32 +2298,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "ЦБ с 1 марта будет исключать неиспользуемые номера из базы дропов",
+      "link": "https://tass.ru/ekonomika/28449061",
+      "category": "экономика",
+      "posted_at": "2026-12-24T05:02:05.754650+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:31:13.759078+00:00"
+      "last_ok": "2026-12-24T05:01:53.973739+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:31:13.759092+00:00"
+      "last_ok": "2026-12-24T05:01:53.973753+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:31:13.759096+00:00"
+      "last_ok": "2026-12-24T05:01:53.973755+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T04:31:13.759098+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:31:13.759101+00:00"
+      "last_ok": "2026-12-24T05:01:53.973758+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:31:13.759103+00:00"
+      "last_ok": "2026-12-24T05:01:53.973759+00:00"
     }
   }
 }
