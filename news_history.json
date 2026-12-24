@@ -2342,32 +2342,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Новогоднее обращение Путина покажут на медиаэкранах в московском метро",
+      "link": "https://ria.ru/20261224/moskva-2140895698.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T07:02:06.238842+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:31:24.355751+00:00"
+      "last_ok": "2026-12-24T07:01:56.670603+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
-      "fail_count": 1,
-      "last_ok": "2026-12-24T06:01:22.250720+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-24T07:01:56.670618+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:31:24.355762+00:00"
+      "last_ok": "2026-12-24T07:01:56.670621+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T06:31:24.355765+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:31:24.355768+00:00"
+      "last_ok": "2026-12-24T07:01:56.670625+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:31:24.355770+00:00"
+      "last_ok": "2026-12-24T07:01:56.670626+00:00"
     }
   }
 }
