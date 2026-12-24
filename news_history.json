@@ -2628,32 +2628,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин назвал некорректной критику исполнительной власти США глобалистами",
+      "link": "https://www.interfax.ru/russia/1138789",
+      "category": "политика",
+      "posted_at": "2026-12-24T20:01:32.808588+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703031+00:00"
+      "last_ok": "2026-12-24T20:01:24.848960+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703043+00:00"
+      "last_ok": "2026-12-24T20:01:24.848975+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703046+00:00"
+      "last_ok": "2026-12-24T20:01:24.848977+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703049+00:00"
+      "last_ok": "2026-12-24T20:01:24.848979+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703051+00:00"
+      "last_ok": "2026-12-24T20:01:24.848981+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T19:31:14.703053+00:00"
+      "last_ok": "2026-12-24T20:01:24.848982+00:00"
     }
   }
 }
