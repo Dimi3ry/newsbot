@@ -2320,32 +2320,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Белгородской области один человек погиб из-за атак ВСУ за сутки",
+      "link": "https://ria.ru/20261224/belgorod-2140887333.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-24T06:01:32.677619+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021598+00:00"
+      "last_ok": "2026-12-24T06:01:22.250706+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021611+00:00"
+      "last_ok": "2026-12-24T06:01:22.250720+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021614+00:00"
+      "last_ok": "2026-12-24T06:01:22.250723+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021616+00:00"
+      "last_ok": "2026-12-24T06:01:22.250725+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021618+00:00"
+      "last_ok": "2026-12-24T06:01:22.250728+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T05:31:11.021620+00:00"
+      "last_ok": "2026-12-24T06:01:22.250730+00:00"
     }
   }
 }
