@@ -2287,32 +2287,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "РСПП назвал ключевые факторы, повлиявшие на российский бизнес в 2026 году",
+      "link": "https://www.interfax.ru/business/1138614",
+      "category": "экономика",
+      "posted_at": "2026-12-24T04:31:21.467202+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013544+00:00"
+      "last_ok": "2026-12-24T04:31:13.759078+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013555+00:00"
+      "last_ok": "2026-12-24T04:31:13.759092+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013557+00:00"
+      "last_ok": "2026-12-24T04:31:13.759096+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013559+00:00"
+      "last_ok": "2026-12-24T04:31:13.759098+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013560+00:00"
+      "last_ok": "2026-12-24T04:31:13.759101+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T04:01:21.013561+00:00"
+      "last_ok": "2026-12-24T04:31:13.759103+00:00"
     }
   }
 }
