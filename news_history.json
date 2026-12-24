@@ -2529,32 +2529,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Мама мальчика, чье желание исполнил Путин, передала президенту свою книгу",
+      "link": "https://ria.ru/20261224/putin-2141096946.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T15:31:28.330994+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709950+00:00"
+      "last_ok": "2026-12-24T15:31:14.010670+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709966+00:00"
+      "last_ok": "2026-12-24T15:31:14.010686+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709969+00:00"
+      "last_ok": "2026-12-24T15:31:14.010688+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709972+00:00"
+      "last_ok": "2026-12-24T15:31:14.010691+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709974+00:00"
+      "last_ok": "2026-12-24T15:31:14.010693+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:01:20.709975+00:00"
+      "last_ok": "2026-12-24T15:31:14.010694+00:00"
     }
   }
 }
