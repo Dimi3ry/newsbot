@@ -2496,32 +2496,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "\"Газпром\" досрочно выполнит поручение подключить 1,6 млн домовладений по программе газификации",
+      "link": "https://www.interfax.ru/russia/1138754",
+      "category": "политика",
+      "posted_at": "2026-12-24T14:01:28.763424+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891273+00:00"
+      "last_ok": "2026-12-24T14:01:20.858250+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891291+00:00"
+      "last_ok": "2026-12-24T14:01:20.858267+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891294+00:00"
+      "last_ok": "2026-12-24T14:01:20.858270+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891297+00:00"
+      "last_ok": "2026-12-24T14:01:20.858273+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891299+00:00"
+      "last_ok": "2026-12-24T14:01:20.858275+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:31:17.891301+00:00"
+      "last_ok": "2026-12-24T14:01:20.858277+00:00"
     }
   }
 }
