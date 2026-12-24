@@ -2463,32 +2463,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "РФ запретила въезд 146 представителям евроинститутов в ответ на новые санкции ЕС",
+      "link": "https://www.interfax.ru/russia/1138722",
+      "category": "политика",
+      "posted_at": "2026-12-24T12:31:57.967068+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:01:22.293470+00:00"
+      "last_ok": "2026-12-24T12:31:45.666735+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:01:22.293484+00:00"
+      "last_ok": "2026-12-24T12:31:45.666752+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:01:22.293486+00:00"
+      "last_ok": "2026-12-24T12:31:45.666754+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T12:01:22.293489+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:01:22.293490+00:00"
+      "last_ok": "2026-12-24T12:31:45.666758+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:01:22.293492+00:00"
+      "last_ok": "2026-12-24T12:31:45.666760+00:00"
     }
   }
 }
