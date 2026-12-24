@@ -2364,32 +2364,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Около 1 тыс. пожаров произошло в РФ 1 января 2026 года",
+      "link": "https://www.interfax.ru/russia/1138648",
+      "category": "происшествия",
+      "posted_at": "2026-12-24T08:01:33.014451+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665606+00:00"
+      "last_ok": "2026-12-24T08:01:24.777351+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665623+00:00"
+      "last_ok": "2026-12-24T08:01:24.777367+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665625+00:00"
+      "last_ok": "2026-12-24T08:01:24.777370+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665628+00:00"
+      "last_ok": "2026-12-24T08:01:24.777373+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665629+00:00"
+      "last_ok": "2026-12-24T08:01:24.777375+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T07:31:22.665631+00:00"
+      "last_ok": "2026-12-24T08:01:24.777377+00:00"
     }
   }
 }
