@@ -2551,32 +2551,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Путин сделал заявление о переговорах с Украиной весной 2022 года",
+      "link": "https://lenta.ru/news/2026/12/24/putin-sdelal-zayavlenie-o-peregovorah-s-ukrainoy-vesnoy-2022-goda/",
+      "category": "политика",
+      "posted_at": "2026-12-24T16:31:29.081206+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841603+00:00"
+      "last_ok": "2026-12-24T16:31:15.864336+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841621+00:00"
+      "last_ok": "2026-12-24T16:31:15.864349+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841624+00:00"
+      "last_ok": "2026-12-24T16:31:15.864352+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841627+00:00"
+      "last_ok": "2026-12-24T16:31:15.864355+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841630+00:00"
+      "last_ok": "2026-12-24T16:31:15.864357+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T16:01:28.841632+00:00"
+      "last_ok": "2026-12-24T16:31:15.864358+00:00"
     }
   }
 }
