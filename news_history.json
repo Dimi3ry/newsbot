@@ -2397,32 +2397,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин присвоил женщине из Ивановской области звание \"Мать-героиня\"",
+      "link": "https://ria.ru/20261224/geroinya-2140946244.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T09:31:17.403875+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986796+00:00"
+      "last_ok": "2026-12-24T09:31:08.775797+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986806+00:00"
+      "last_ok": "2026-12-24T09:31:08.775810+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986809+00:00"
+      "last_ok": "2026-12-24T09:31:08.775813+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986830+00:00"
+      "last_ok": "2026-12-24T09:31:08.775816+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986832+00:00"
+      "last_ok": "2026-12-24T09:31:08.775819+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T09:01:25.986835+00:00"
+      "last_ok": "2026-12-24T09:31:08.775821+00:00"
     }
   }
 }
