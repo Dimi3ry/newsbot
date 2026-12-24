@@ -2606,32 +2606,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин надеется, что удастся выстраивать отношения с критиками стиля поведения РФ",
+      "link": "https://www.interfax.ru/russia/1138790",
+      "category": "политика",
+      "posted_at": "2026-12-24T19:02:09.932743+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:31:16.242262+00:00"
+      "last_ok": "2026-12-24T19:01:58.294184+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:31:16.242280+00:00"
+      "last_ok": "2026-12-24T19:01:58.294194+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:31:16.242283+00:00"
+      "last_ok": "2026-12-24T19:01:58.294196+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T18:31:16.242286+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:31:16.242287+00:00"
+      "last_ok": "2026-12-24T19:01:58.294198+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:31:16.242289+00:00"
+      "last_ok": "2026-12-24T19:01:58.294200+00:00"
     }
   }
 }
