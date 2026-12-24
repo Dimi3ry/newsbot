@@ -2276,32 +2276,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Подземный толчок магнитудой 3,4 зарегистрирован у границы с РФ в Монголии",
+      "link": "https://www.interfax.ru/russia/1138612",
+      "category": "происшествия",
+      "posted_at": "2026-12-24T04:01:29.821327+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092055+00:00"
+      "last_ok": "2026-12-24T04:01:21.013544+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092068+00:00"
+      "last_ok": "2026-12-24T04:01:21.013555+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092071+00:00"
+      "last_ok": "2026-12-24T04:01:21.013557+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092074+00:00"
+      "last_ok": "2026-12-24T04:01:21.013559+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092076+00:00"
+      "last_ok": "2026-12-24T04:01:21.013560+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-23T20:31:26.092078+00:00"
+      "last_ok": "2026-12-24T04:01:21.013561+00:00"
     }
   }
 }
