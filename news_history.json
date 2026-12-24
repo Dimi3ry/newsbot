@@ -2573,32 +2573,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин заявил, что под контролем Украины в ДНР находится уже меньше 8% территории",
+      "link": "https://www.interfax.ru/russia/1138794",
+      "category": "политика",
+      "posted_at": "2026-12-24T17:31:15.416217+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051160+00:00"
+      "last_ok": "2026-12-24T17:31:07.774772+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051173+00:00"
+      "last_ok": "2026-12-24T17:31:07.774782+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051176+00:00"
+      "last_ok": "2026-12-24T17:31:07.774784+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051178+00:00"
+      "last_ok": "2026-12-24T17:31:07.774786+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051181+00:00"
+      "last_ok": "2026-12-24T17:31:07.774787+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T17:01:29.051183+00:00"
+      "last_ok": "2026-12-24T17:31:07.774788+00:00"
     }
   }
 }
