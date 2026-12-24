@@ -2331,32 +2331,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин поздравил президента Азербайджана Алиева с 65-летием",
+      "link": "https://ria.ru/20261224/putin--2140888570.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T06:31:32.653373+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:01:22.250706+00:00"
+      "last_ok": "2026-12-24T06:31:24.355751+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-24T06:01:22.250720+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:01:22.250723+00:00"
+      "last_ok": "2026-12-24T06:31:24.355762+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:01:22.250725+00:00"
+      "last_ok": "2026-12-24T06:31:24.355765+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:01:22.250728+00:00"
+      "last_ok": "2026-12-24T06:31:24.355768+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T06:01:22.250730+00:00"
+      "last_ok": "2026-12-24T06:31:24.355770+00:00"
     }
   }
 }
