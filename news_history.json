@@ -2474,32 +2474,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин попросил Госдуму обратить внимание на проект о патриотическом воспитании",
+      "link": "https://www.kommersant.ru/doc/9208143",
+      "category": "политика",
+      "posted_at": "2026-12-24T13:01:35.844840+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:31:45.666735+00:00"
+      "last_ok": "2026-12-24T13:01:26.704230+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:31:45.666752+00:00"
+      "last_ok": "2026-12-24T13:01:26.704245+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:31:45.666754+00:00"
+      "last_ok": "2026-12-24T13:01:26.704247+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-24T12:01:22.293489+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-24T13:01:26.704249+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:31:45.666758+00:00"
+      "last_ok": "2026-12-24T13:01:26.704251+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T12:31:45.666760+00:00"
+      "last_ok": "2026-12-24T13:01:26.704253+00:00"
     }
   }
 }
