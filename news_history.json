@@ -2485,32 +2485,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Шохин: бизнес предложил Путину расширить полномочия бизнес-омбудсмена",
+      "link": "https://www.kommersant.ru/doc/9208157",
+      "category": "политика",
+      "posted_at": "2026-12-24T13:31:29.561720+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704230+00:00"
+      "last_ok": "2026-12-24T13:31:17.891273+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704245+00:00"
+      "last_ok": "2026-12-24T13:31:17.891291+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704247+00:00"
+      "last_ok": "2026-12-24T13:31:17.891294+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704249+00:00"
+      "last_ok": "2026-12-24T13:31:17.891297+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704251+00:00"
+      "last_ok": "2026-12-24T13:31:17.891299+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T13:01:26.704253+00:00"
+      "last_ok": "2026-12-24T13:31:17.891301+00:00"
     }
   }
 }
