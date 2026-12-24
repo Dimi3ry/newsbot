@@ -2595,32 +2595,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин заявил, что не отключал связь после выступления на G20",
+      "link": "https://www.kommersant.ru/doc/9208459",
+      "category": "политика",
+      "posted_at": "2026-12-24T18:31:24.939912+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582095+00:00"
+      "last_ok": "2026-12-24T18:31:16.242262+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582126+00:00"
+      "last_ok": "2026-12-24T18:31:16.242280+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582130+00:00"
+      "last_ok": "2026-12-24T18:31:16.242283+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582132+00:00"
+      "last_ok": "2026-12-24T18:31:16.242286+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582135+00:00"
+      "last_ok": "2026-12-24T18:31:16.242287+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T18:01:24.582137+00:00"
+      "last_ok": "2026-12-24T18:31:16.242289+00:00"
     }
   }
 }
