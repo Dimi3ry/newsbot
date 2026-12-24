@@ -2518,32 +2518,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин поговорил с 11-летним мальчиком, мечтавшим побывать на детском радио",
+      "link": "https://ria.ru/20261224/putin-2141086625.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T15:01:29.762432+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577442+00:00"
+      "last_ok": "2026-12-24T15:01:20.709950+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577461+00:00"
+      "last_ok": "2026-12-24T15:01:20.709966+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577464+00:00"
+      "last_ok": "2026-12-24T15:01:20.709969+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577466+00:00"
+      "last_ok": "2026-12-24T15:01:20.709972+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577468+00:00"
+      "last_ok": "2026-12-24T15:01:20.709974+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T14:31:12.577470+00:00"
+      "last_ok": "2026-12-24T15:01:20.709975+00:00"
     }
   }
 }
