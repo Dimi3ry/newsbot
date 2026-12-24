@@ -2540,32 +2540,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин заявил, что считает неуместным обсуждение Украины на саммите G20",
+      "link": "https://ria.ru/20261224/putin-2141108240.html",
+      "category": "политика",
+      "posted_at": "2026-12-24T16:01:43.286249+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010670+00:00"
+      "last_ok": "2026-12-24T16:01:28.841603+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010686+00:00"
+      "last_ok": "2026-12-24T16:01:28.841621+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010688+00:00"
+      "last_ok": "2026-12-24T16:01:28.841624+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010691+00:00"
+      "last_ok": "2026-12-24T16:01:28.841627+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010693+00:00"
+      "last_ok": "2026-12-24T16:01:28.841630+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T15:31:14.010694+00:00"
+      "last_ok": "2026-12-24T16:01:28.841632+00:00"
     }
   }
 }
