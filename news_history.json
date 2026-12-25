@@ -2727,32 +2727,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Трое детей погибли при пожаре в Самаре",
+      "link": "https://www.interfax.ru/russia/1138851",
+      "category": "происшествия",
+      "posted_at": "2026-12-25T07:31:44.404230+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:01:19.223732+00:00"
+      "last_ok": "2026-12-25T07:31:35.954870+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:01:19.223746+00:00"
+      "last_ok": "2026-12-25T07:31:35.954882+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:01:19.223749+00:00"
+      "last_ok": "2026-12-25T07:31:35.954884+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-25T07:01:19.223751+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:01:19.223753+00:00"
+      "last_ok": "2026-12-25T07:31:35.954887+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:01:19.223755+00:00"
+      "last_ok": "2026-12-25T07:31:35.954888+00:00"
     }
   }
 }
