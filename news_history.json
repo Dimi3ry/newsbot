@@ -2903,32 +2903,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Прямой вклад цен на топливо в инфляцию оценен в 0,8 п.п., косвенные эффекты - во столько же",
+      "link": "https://www.interfax.ru/business/1138978",
+      "category": "экономика",
+      "posted_at": "2026-12-25T15:31:15.990170+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860797+00:00"
+      "last_ok": "2026-12-25T15:31:05.759395+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860810+00:00"
+      "last_ok": "2026-12-25T15:31:05.759405+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860814+00:00"
+      "last_ok": "2026-12-25T15:31:05.759408+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860817+00:00"
+      "last_ok": "2026-12-25T15:31:05.759410+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860819+00:00"
+      "last_ok": "2026-12-25T15:31:05.759412+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:01:23.860821+00:00"
+      "last_ok": "2026-12-25T15:31:05.759413+00:00"
     }
   }
 }
