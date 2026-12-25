@@ -2815,32 +2815,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Москве прошла панихида по Доктору Лизе и погибшим с ней в авиакатастрофе",
+      "link": "https://tass.ru/obschestvo/28454063",
+      "category": "политика",
+      "posted_at": "2026-12-25T11:31:21.498449+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619618+00:00"
+      "last_ok": "2026-12-25T11:31:12.988651+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619627+00:00"
+      "last_ok": "2026-12-25T11:31:12.988663+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619630+00:00"
+      "last_ok": "2026-12-25T11:31:12.988665+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619632+00:00"
+      "last_ok": "2026-12-25T11:31:12.988668+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619635+00:00"
+      "last_ok": "2026-12-25T11:31:12.988670+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T11:01:25.619637+00:00"
+      "last_ok": "2026-12-25T11:31:12.988671+00:00"
     }
   }
 }
