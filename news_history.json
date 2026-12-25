@@ -2738,32 +2738,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "ЦБ ограничил работу инвестиционной платформы JetLend",
+      "link": "https://www.rbc.ru/quote/25/12/2026/6b2e16f0724d014a63d4e526",
+      "category": "экономика",
+      "posted_at": "2026-12-25T08:01:33.084324+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:31:35.954870+00:00"
+      "last_ok": "2026-12-25T08:01:20.945784+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:31:35.954882+00:00"
+      "last_ok": "2026-12-25T08:01:20.945829+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:31:35.954884+00:00"
+      "last_ok": "2026-12-25T08:01:20.945833+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-25T07:01:19.223751+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-25T08:01:20.945836+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:31:35.954887+00:00"
+      "last_ok": "2026-12-25T08:01:20.945839+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T07:31:35.954888+00:00"
+      "last_ok": "2026-12-25T08:01:20.945841+00:00"
     }
   }
 }
