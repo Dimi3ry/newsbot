@@ -2837,32 +2837,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин заявил, что дефицит бюджета РФ в 2026 году будет ниже плана",
+      "link": "https://www.interfax.ru/business/1138945",
+      "category": "политика",
+      "posted_at": "2026-12-25T12:31:21.042093+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121181+00:00"
+      "last_ok": "2026-12-25T12:31:12.560480+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121190+00:00"
+      "last_ok": "2026-12-25T12:31:12.560493+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121192+00:00"
+      "last_ok": "2026-12-25T12:31:12.560496+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121194+00:00"
+      "last_ok": "2026-12-25T12:31:12.560498+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121196+00:00"
+      "last_ok": "2026-12-25T12:31:12.560500+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T12:01:21.121197+00:00"
+      "last_ok": "2026-12-25T12:31:12.560502+00:00"
     }
   }
 }
