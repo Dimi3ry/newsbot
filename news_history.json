@@ -2914,32 +2914,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "ЦБ в феврале оценит необходимость ужесточения денежно-кредитной политики",
+      "link": "https://www.kommersant.ru/doc/9224412",
+      "category": "экономика",
+      "posted_at": "2026-12-25T16:01:42.335647+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759395+00:00"
+      "last_ok": "2026-12-25T16:01:33.642854+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759405+00:00"
+      "last_ok": "2026-12-25T16:01:33.642866+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759408+00:00"
+      "last_ok": "2026-12-25T16:01:33.642869+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759410+00:00"
+      "last_ok": "2026-12-25T16:01:33.642872+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759412+00:00"
+      "last_ok": "2026-12-25T16:01:33.642874+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T15:31:05.759413+00:00"
+      "last_ok": "2026-12-25T16:01:33.642876+00:00"
     }
   }
 }
