@@ -2793,32 +2793,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Банк «Дом.РФ» повысил ставки по вкладу «Мой дом» на длинные сроки",
+      "link": "https://www.rbc.ru/quote/25/12/2026/6b2e3baa77738a65a92da490",
+      "category": "экономика",
+      "posted_at": "2026-12-25T10:31:15.477830+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244698+00:00"
+      "last_ok": "2026-12-25T10:31:05.484807+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244711+00:00"
+      "last_ok": "2026-12-25T10:31:05.484817+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244713+00:00"
+      "last_ok": "2026-12-25T10:31:05.484819+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244715+00:00"
+      "last_ok": "2026-12-25T10:31:05.484821+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244716+00:00"
+      "last_ok": "2026-12-25T10:31:05.484822+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:01:17.244717+00:00"
+      "last_ok": "2026-12-25T10:31:05.484823+00:00"
     }
   }
 }
