@@ -2760,32 +2760,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Опубликован рейтинг Путина среди россиян",
+      "link": "https://lenta.ru/news/2026/12/25/opublikovan-reyting-putina-sredi-rossiyan/",
+      "category": "политика",
+      "posted_at": "2026-12-25T09:02:19.145617+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T08:32:06.074805+00:00"
+      "last_ok": "2026-12-25T09:02:05.149907+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T08:32:06.074818+00:00"
+      "last_ok": "2026-12-25T09:02:05.149920+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T08:32:06.074821+00:00"
+      "last_ok": "2026-12-25T09:02:05.149922+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
+      "fail_count": 2,
       "last_ok": "2026-12-25T08:01:20.945836+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T08:32:06.074824+00:00"
+      "last_ok": "2026-12-25T09:02:05.149925+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T08:32:06.074825+00:00"
+      "last_ok": "2026-12-25T09:02:05.149927+00:00"
     }
   }
 }
