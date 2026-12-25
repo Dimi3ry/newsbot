@@ -2694,32 +2694,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "СК возбудил дело после взрыва газа на сыроварне в Адыгее",
+      "link": "https://www.interfax.ru/russia/1138837",
+      "category": "происшествия",
+      "posted_at": "2026-12-25T06:01:39.011263+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984340+00:00"
+      "last_ok": "2026-12-25T06:01:22.503651+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984357+00:00"
+      "last_ok": "2026-12-25T06:01:22.503661+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984360+00:00"
+      "last_ok": "2026-12-25T06:01:22.503664+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984363+00:00"
+      "last_ok": "2026-12-25T06:01:22.503667+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984365+00:00"
+      "last_ok": "2026-12-25T06:01:22.503669+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T05:31:12.984367+00:00"
+      "last_ok": "2026-12-25T06:01:22.503671+00:00"
     }
   }
 }
