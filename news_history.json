@@ -2870,32 +2870,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Кирове вынесли приговор массажистке, по вине которой погибли двое детей",
+      "link": "https://ria.ru/20261225/kirov-2141353349.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-25T14:01:29.650464+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672632+00:00"
+      "last_ok": "2026-12-25T14:01:19.417681+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672643+00:00"
+      "last_ok": "2026-12-25T14:01:19.417694+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672646+00:00"
+      "last_ok": "2026-12-25T14:01:19.417697+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672648+00:00"
+      "last_ok": "2026-12-25T14:01:19.417699+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672650+00:00"
+      "last_ok": "2026-12-25T14:01:19.417701+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T13:31:17.672652+00:00"
+      "last_ok": "2026-12-25T14:01:19.417702+00:00"
     }
   }
 }
