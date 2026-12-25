@@ -2672,32 +2672,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Губернатор приехал в Дудинку на четвертый день коммунальной аварии и после разноса Путина",
+      "link": "https://lenta.ru/news/2026/12/25/gubernator-priehal-v-dudinku-na-chetvertyy-den-kommunalnoy-avarii-i-posle-raznosa-putina/",
+      "category": "политика",
+      "posted_at": "2026-12-25T05:01:39.726270+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:31:38.625642+00:00"
+      "last_ok": "2026-12-25T05:01:28.259328+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:31:38.625654+00:00"
+      "last_ok": "2026-12-25T05:01:28.259342+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:31:38.625656+00:00"
+      "last_ok": "2026-12-25T05:01:28.259345+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-25T04:01:20.899101+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-25T05:01:28.259347+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:31:38.625659+00:00"
+      "last_ok": "2026-12-25T05:01:28.259349+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:31:38.625660+00:00"
+      "last_ok": "2026-12-25T05:01:28.259351+00:00"
     }
   }
 }
