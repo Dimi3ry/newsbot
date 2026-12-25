@@ -2892,32 +2892,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "В ЦБ оценили вклад атак на инфраструктуру в инфляцию",
+      "link": "https://www.rbc.ru/economics/18/12/2026/6b25293a64009f3fe30563e9",
+      "category": "экономика",
+      "posted_at": "2026-12-25T15:01:35.474216+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048738+00:00"
+      "last_ok": "2026-12-25T15:01:23.860797+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048747+00:00"
+      "last_ok": "2026-12-25T15:01:23.860810+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048750+00:00"
+      "last_ok": "2026-12-25T15:01:23.860814+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048752+00:00"
+      "last_ok": "2026-12-25T15:01:23.860817+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048755+00:00"
+      "last_ok": "2026-12-25T15:01:23.860819+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T14:31:10.048757+00:00"
+      "last_ok": "2026-12-25T15:01:23.860821+00:00"
     }
   }
 }
