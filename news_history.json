@@ -2804,32 +2804,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Август 2026: Путин посетил Курилы, атаки на Ozon, глава ЦРУ в Москве",
+      "link": "https://www.rbc.ru/tv/25/12/2026/6b2e0d5e643e9b1a836458ad",
+      "category": "политика",
+      "posted_at": "2026-12-25T11:01:34.812705+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484807+00:00"
+      "last_ok": "2026-12-25T11:01:25.619618+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484817+00:00"
+      "last_ok": "2026-12-25T11:01:25.619627+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484819+00:00"
+      "last_ok": "2026-12-25T11:01:25.619630+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484821+00:00"
+      "last_ok": "2026-12-25T11:01:25.619632+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484822+00:00"
+      "last_ok": "2026-12-25T11:01:25.619635+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T10:31:05.484823+00:00"
+      "last_ok": "2026-12-25T11:01:25.619637+00:00"
     }
   }
 }
