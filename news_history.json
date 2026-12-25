@@ -2969,32 +2969,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Свищев: отмена правила подтверждения разряда мотивирует заниматься спортом",
+      "link": "https://tass.ru/sport/28455197",
+      "category": "политика",
+      "posted_at": "2026-12-25T18:31:17.158354+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864687+00:00"
+      "last_ok": "2026-12-25T18:31:07.641885+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864700+00:00"
+      "last_ok": "2026-12-25T18:31:07.641894+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864703+00:00"
+      "last_ok": "2026-12-25T18:31:07.641897+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864706+00:00"
+      "last_ok": "2026-12-25T18:31:07.641899+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864708+00:00"
+      "last_ok": "2026-12-25T18:31:07.641900+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T18:01:22.864709+00:00"
+      "last_ok": "2026-12-25T18:31:07.641901+00:00"
     }
   }
 }
