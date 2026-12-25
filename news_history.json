@@ -2705,32 +2705,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Эксперт Полищук рассказала, чего ждать от курса рубля в выходные",
+      "link": "https://tass.ru/ekonomika/28452781",
+      "category": "экономика",
+      "posted_at": "2026-12-25T06:31:21.450394+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503651+00:00"
+      "last_ok": "2026-12-25T06:31:13.398939+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503661+00:00"
+      "last_ok": "2026-12-25T06:31:13.398951+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503664+00:00"
+      "last_ok": "2026-12-25T06:31:13.398954+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503667+00:00"
+      "last_ok": "2026-12-25T06:31:13.398956+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503669+00:00"
+      "last_ok": "2026-12-25T06:31:13.398958+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T06:01:22.503671+00:00"
+      "last_ok": "2026-12-25T06:31:13.398959+00:00"
     }
   }
 }
