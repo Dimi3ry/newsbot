@@ -2661,32 +2661,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "«Узнаем в ближайшие 24 часа». Трамп прокомментировал слухи о причастности России к взрывам на оборонном заводе в Сербии",
+      "link": "https://lenta.ru/news/2026/12/25/long-uznaem-v-blizhayshie-24-chasa-tramp-prokommentiroval-sluhi-o-prichastnosti-rossii-k-vzryvam-na-oboronnom-zavode-v-serbii/",
+      "category": "происшествия",
+      "posted_at": "2026-12-25T04:32:04.659803+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:01:20.899083+00:00"
+      "last_ok": "2026-12-25T04:31:38.625642+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:01:20.899095+00:00"
+      "last_ok": "2026-12-25T04:31:38.625654+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:01:20.899098+00:00"
+      "last_ok": "2026-12-25T04:31:38.625656+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-25T04:01:20.899101+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:01:20.899104+00:00"
+      "last_ok": "2026-12-25T04:31:38.625659+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T04:01:20.899105+00:00"
+      "last_ok": "2026-12-25T04:31:38.625660+00:00"
     }
   }
 }
