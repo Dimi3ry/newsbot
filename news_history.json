@@ -2991,32 +2991,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "«Чтобы ваши ожидания совпадали с нашими». Зампред ЦБ об инфляции и курсе",
+      "link": "https://www.rbc.ru/economics/25/11/2026/6b06d8b1a28333695a31762f",
+      "category": "экономика",
+      "posted_at": "2026-12-25T19:31:21.209961+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791377+00:00"
+      "last_ok": "2026-12-25T19:31:11.267656+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791388+00:00"
+      "last_ok": "2026-12-25T19:31:11.267667+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791390+00:00"
+      "last_ok": "2026-12-25T19:31:11.267669+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791393+00:00"
+      "last_ok": "2026-12-25T19:31:11.267672+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791394+00:00"
+      "last_ok": "2026-12-25T19:31:11.267674+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T19:01:20.791395+00:00"
+      "last_ok": "2026-12-25T19:31:11.267675+00:00"
     }
   }
 }
