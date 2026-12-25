@@ -2650,32 +2650,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Ученые зафиксировали серию слабых землетрясений внутри вулкана на Камчатке",
+      "link": "https://lenta.ru/news/2026/12/25/uchenye-zafiksirovali-seriyu-slabyh-zemletryaseniy-vnutri-vulkana-na-kamchatke/",
+      "category": "происшествия",
+      "posted_at": "2026-12-25T04:01:32.582717+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485632+00:00"
+      "last_ok": "2026-12-25T04:01:20.899083+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485648+00:00"
+      "last_ok": "2026-12-25T04:01:20.899095+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485651+00:00"
+      "last_ok": "2026-12-25T04:01:20.899098+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485653+00:00"
+      "last_ok": "2026-12-25T04:01:20.899101+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485655+00:00"
+      "last_ok": "2026-12-25T04:01:20.899104+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-24T20:31:17.485657+00:00"
+      "last_ok": "2026-12-25T04:01:20.899105+00:00"
     }
   }
 }
