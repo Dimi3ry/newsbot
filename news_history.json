@@ -2958,32 +2958,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Мазепин готов вложить свои средства в инфраструктуру для проведения ЧМ и ЧЕ",
+      "link": "https://tass.ru/sport/28455145",
+      "category": "политика",
+      "posted_at": "2026-12-25T18:01:36.955360+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018921+00:00"
+      "last_ok": "2026-12-25T18:01:22.864687+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018932+00:00"
+      "last_ok": "2026-12-25T18:01:22.864700+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018935+00:00"
+      "last_ok": "2026-12-25T18:01:22.864703+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018938+00:00"
+      "last_ok": "2026-12-25T18:01:22.864706+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018940+00:00"
+      "last_ok": "2026-12-25T18:01:22.864708+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T17:31:15.018942+00:00"
+      "last_ok": "2026-12-25T18:01:22.864709+00:00"
     }
   }
 }
