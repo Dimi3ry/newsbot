@@ -3288,32 +3288,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "МИД России назвал условие для возвращения к стратегическому диалогу с США",
+      "link": "https://www.kommersant.ru/doc/9225017",
+      "category": "политика",
+      "posted_at": "2026-12-26T16:01:28.557851+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T15:31:30.066737+00:00"
+      "last_ok": "2026-12-26T16:01:19.635320+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T15:31:30.066752+00:00"
+      "last_ok": "2026-12-26T16:01:19.635332+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T15:31:30.066753+00:00"
+      "last_ok": "2026-12-26T16:01:19.635335+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-26T15:01:18.700403+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-26T16:01:19.635338+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T15:31:30.066756+00:00"
+      "last_ok": "2026-12-26T16:01:19.635340+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T15:31:30.066758+00:00"
+      "last_ok": "2026-12-26T16:01:19.635343+00:00"
     }
   }
 }
