@@ -3299,32 +3299,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Донецке мирный житель пострадал при подрыве на взрывоопасном предмете",
+      "link": "https://ria.ru/20261226/muzhchina-2141549505.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T16:31:20.021992+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635320+00:00"
+      "last_ok": "2026-12-26T16:31:11.173550+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635332+00:00"
+      "last_ok": "2026-12-26T16:31:11.173571+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635335+00:00"
+      "last_ok": "2026-12-26T16:31:11.173574+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635338+00:00"
+      "last_ok": "2026-12-26T16:31:11.173577+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635340+00:00"
+      "last_ok": "2026-12-26T16:31:11.173579+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T16:01:19.635343+00:00"
+      "last_ok": "2026-12-26T16:31:11.173581+00:00"
     }
   }
 }
