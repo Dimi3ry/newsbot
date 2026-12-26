@@ -3112,32 +3112,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Сочи иномарка столкнулась с вахтовым автобусом, один человек погиб",
+      "link": "https://ria.ru/20261226/dtp-2141470364.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T08:01:34.751403+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T07:31:46.252412+00:00"
+      "last_ok": "2026-12-26T08:01:26.320737+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T07:31:46.252426+00:00"
+      "last_ok": "2026-12-26T08:01:26.320749+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-26T07:01:17.792649+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-26T08:01:26.320752+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-26T07:01:17.792651+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-26T08:01:26.320755+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T07:31:46.252430+00:00"
+      "last_ok": "2026-12-26T08:01:26.320757+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T07:31:46.252432+00:00"
+      "last_ok": "2026-12-26T08:01:26.320759+00:00"
     }
   }
 }
