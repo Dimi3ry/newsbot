@@ -3046,32 +3046,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Сильное землетрясение произошло в Индонезии",
+      "link": "https://www.interfax.ru/world/1139019",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T05:01:45.506648+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034820+00:00"
+      "last_ok": "2026-12-26T05:01:26.427403+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034833+00:00"
+      "last_ok": "2026-12-26T05:01:26.427415+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034835+00:00"
+      "last_ok": "2026-12-26T05:01:26.427418+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034837+00:00"
+      "last_ok": "2026-12-26T05:01:26.427420+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034839+00:00"
+      "last_ok": "2026-12-26T05:01:26.427423+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:31:12.034840+00:00"
+      "last_ok": "2026-12-26T05:01:26.427424+00:00"
     }
   }
 }
