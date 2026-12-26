@@ -3233,32 +3233,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Эстонию оштрафовали на €1 млн за несоблюдение законов ЕС",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28456261",
+      "category": "политика",
+      "posted_at": "2026-12-26T13:31:25.406161+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195903+00:00"
+      "last_ok": "2026-12-26T13:31:15.210383+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195918+00:00"
+      "last_ok": "2026-12-26T13:31:15.210398+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195919+00:00"
+      "last_ok": "2026-12-26T13:31:15.210401+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195921+00:00"
+      "last_ok": "2026-12-26T13:31:15.210403+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195922+00:00"
+      "last_ok": "2026-12-26T13:31:15.210405+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:01:23.195924+00:00"
+      "last_ok": "2026-12-26T13:31:15.210406+00:00"
     }
   }
 }
