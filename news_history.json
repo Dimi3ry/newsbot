@@ -3222,32 +3222,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "На Украине около 400 тысяч мужчин могут потерять отсрочку от мобилизации",
+      "link": "https://ria.ru/20261226/ukraina-2141526030.html",
+      "category": "общество",
+      "posted_at": "2026-12-26T13:01:32.165148+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447939+00:00"
+      "last_ok": "2026-12-26T13:01:23.195903+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447952+00:00"
+      "last_ok": "2026-12-26T13:01:23.195918+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447955+00:00"
+      "last_ok": "2026-12-26T13:01:23.195919+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447958+00:00"
+      "last_ok": "2026-12-26T13:01:23.195921+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447960+00:00"
+      "last_ok": "2026-12-26T13:01:23.195922+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:31:14.447962+00:00"
+      "last_ok": "2026-12-26T13:01:23.195924+00:00"
     }
   }
 }
