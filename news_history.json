@@ -3068,32 +3068,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Что будет с вкладами в 2027-м: прогноз по ставкам от экспертов",
+      "link": "https://www.rbc.ru/quote/26/12/2026/6b2ccb640460ac5e0c324808",
+      "category": "экономика",
+      "posted_at": "2026-12-26T06:01:30.520291+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110051+00:00"
+      "last_ok": "2026-12-26T06:01:19.017097+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110062+00:00"
+      "last_ok": "2026-12-26T06:01:19.017110+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110065+00:00"
+      "last_ok": "2026-12-26T06:01:19.017113+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110068+00:00"
+      "last_ok": "2026-12-26T06:01:19.017115+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110070+00:00"
+      "last_ok": "2026-12-26T06:01:19.017117+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:31:09.110072+00:00"
+      "last_ok": "2026-12-26T06:01:19.017118+00:00"
     }
   }
 }
