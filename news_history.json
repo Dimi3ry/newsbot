@@ -3244,32 +3244,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Три человека погибли в результате ДТП в Подмосковье",
+      "link": "https://www.rbc.ru/rbcfreenews/6b0910526b4725d246fdc71e",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T14:01:39.258253+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210383+00:00"
+      "last_ok": "2026-12-26T14:01:26.061667+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210398+00:00"
+      "last_ok": "2026-12-26T14:01:26.061680+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210401+00:00"
+      "last_ok": "2026-12-26T14:01:26.061683+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210403+00:00"
+      "last_ok": "2026-12-26T14:01:26.061685+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210405+00:00"
+      "last_ok": "2026-12-26T14:01:26.061687+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T13:31:15.210406+00:00"
+      "last_ok": "2026-12-26T14:01:26.061689+00:00"
     }
   }
 }
