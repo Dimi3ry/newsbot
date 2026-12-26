@@ -3200,32 +3200,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Визит главы ЦРУ, снятие «Яблока» и кризис в Сеуте: итоги августа 2026 год",
+      "link": "https://www.rbc.ru/radio/26/12/2026/6b2f7e572d27fdc8cec473a2",
+      "category": "политика",
+      "posted_at": "2026-12-26T12:01:35.979730+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595362+00:00"
+      "last_ok": "2026-12-26T12:01:24.168942+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595376+00:00"
+      "last_ok": "2026-12-26T12:01:24.168958+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595379+00:00"
+      "last_ok": "2026-12-26T12:01:24.168961+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595381+00:00"
+      "last_ok": "2026-12-26T12:01:24.168963+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595383+00:00"
+      "last_ok": "2026-12-26T12:01:24.168965+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T11:31:09.595384+00:00"
+      "last_ok": "2026-12-26T12:01:24.168966+00:00"
     }
   }
 }
