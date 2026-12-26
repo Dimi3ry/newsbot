@@ -3024,32 +3024,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "Ветеран морской пехоты рассказал о наследии Суворова в современных боях",
+      "link": "https://tass.ru/armiya-i-opk/28455595",
+      "category": "общество",
+      "posted_at": "2026-12-26T04:01:28.902083+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191271+00:00"
+      "last_ok": "2026-12-26T04:01:20.634390+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191285+00:00"
+      "last_ok": "2026-12-26T04:01:20.634422+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191288+00:00"
+      "last_ok": "2026-12-26T04:01:20.634426+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191290+00:00"
+      "last_ok": "2026-12-26T04:01:20.634427+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191292+00:00"
+      "last_ok": "2026-12-26T04:01:20.634429+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-25T20:31:13.191294+00:00"
+      "last_ok": "2026-12-26T04:01:20.634430+00:00"
     }
   }
 }
