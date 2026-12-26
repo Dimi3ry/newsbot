@@ -3167,32 +3167,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Глава херсонского правительства назначен врио губернатора Мурманской области",
+      "link": "https://www.kommersant.ru/doc/9224941",
+      "category": "политика",
+      "posted_at": "2026-12-26T10:32:05.414344+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:01:24.012364+00:00"
+      "last_ok": "2026-12-26T10:31:56.871100+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:01:24.012376+00:00"
+      "last_ok": "2026-12-26T10:31:56.871115+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:01:24.012380+00:00"
+      "last_ok": "2026-12-26T10:31:56.871117+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-26T10:01:24.012382+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:01:24.012384+00:00"
+      "last_ok": "2026-12-26T10:31:56.871120+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:01:24.012387+00:00"
+      "last_ok": "2026-12-26T10:31:56.871121+00:00"
     }
   }
 }
