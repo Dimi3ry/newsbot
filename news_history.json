@@ -3035,32 +3035,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Welt рассказала, как Германия незаметно готовится к возможной войне",
+      "link": "https://www.rbc.ru/politics/21/12/2026/6b28ac26e97ac5d15b696c2a",
+      "category": "политика",
+      "posted_at": "2026-12-26T04:31:25.764861+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634390+00:00"
+      "last_ok": "2026-12-26T04:31:12.034820+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634422+00:00"
+      "last_ok": "2026-12-26T04:31:12.034833+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634426+00:00"
+      "last_ok": "2026-12-26T04:31:12.034835+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634427+00:00"
+      "last_ok": "2026-12-26T04:31:12.034837+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634429+00:00"
+      "last_ok": "2026-12-26T04:31:12.034839+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T04:01:20.634430+00:00"
+      "last_ok": "2026-12-26T04:31:12.034840+00:00"
     }
   }
 }
