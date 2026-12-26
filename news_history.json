@@ -3354,32 +3354,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Эстония за время в составе ЕС выплатила €1,9 млн за нарушение его законов",
+      "link": "https://www.rbc.ru/business/20/07/2026/6a5dfdaa9a79470f30154f96",
+      "category": "политика",
+      "posted_at": "2026-12-26T19:01:36.845805+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551070+00:00"
+      "last_ok": "2026-12-26T19:01:21.488712+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551082+00:00"
+      "last_ok": "2026-12-26T19:01:21.488729+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551085+00:00"
+      "last_ok": "2026-12-26T19:01:21.488731+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551088+00:00"
+      "last_ok": "2026-12-26T19:01:21.488734+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551090+00:00"
+      "last_ok": "2026-12-26T19:01:21.488735+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:31:16.551092+00:00"
+      "last_ok": "2026-12-26T19:01:21.488736+00:00"
     }
   }
 }
