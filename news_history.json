@@ -3266,32 +3266,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Брянской области семилетний мальчик пострадал при взрыве устройства ВСУ",
+      "link": "https://ria.ru/20261226/vsu-2141542345.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T15:01:30.854709+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815479+00:00"
+      "last_ok": "2026-12-26T15:01:18.700377+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815494+00:00"
+      "last_ok": "2026-12-26T15:01:18.700397+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815497+00:00"
+      "last_ok": "2026-12-26T15:01:18.700400+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815500+00:00"
+      "last_ok": "2026-12-26T15:01:18.700403+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815502+00:00"
+      "last_ok": "2026-12-26T15:01:18.700405+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T14:31:10.815504+00:00"
+      "last_ok": "2026-12-26T15:01:18.700406+00:00"
     }
   }
 }
