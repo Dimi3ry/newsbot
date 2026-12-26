@@ -3178,32 +3178,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "До 72 дней ожидания. В каких регионах РФ задерживалась ротация их руководителей",
+      "link": "https://tass.ru/info/28456093",
+      "category": "политика",
+      "posted_at": "2026-12-26T11:01:25.034853+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:31:56.871100+00:00"
+      "last_ok": "2026-12-26T11:01:16.885807+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:31:56.871115+00:00"
+      "last_ok": "2026-12-26T11:01:16.885824+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:31:56.871117+00:00"
+      "last_ok": "2026-12-26T11:01:16.885827+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-26T10:01:24.012382+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-26T11:01:16.885830+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:31:56.871120+00:00"
+      "last_ok": "2026-12-26T11:01:16.885831+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T10:31:56.871121+00:00"
+      "last_ok": "2026-12-26T11:01:16.885833+00:00"
     }
   }
 }
