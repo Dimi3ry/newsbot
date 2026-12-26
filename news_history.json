@@ -3211,32 +3211,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В США указали на интересную деталь в подходе Путина к переговорам",
+      "link": "https://ria.ru/20261226/putin-2141520267.html",
+      "category": "политика",
+      "posted_at": "2026-12-26T12:31:25.996455+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168942+00:00"
+      "last_ok": "2026-12-26T12:31:14.447939+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168958+00:00"
+      "last_ok": "2026-12-26T12:31:14.447952+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168961+00:00"
+      "last_ok": "2026-12-26T12:31:14.447955+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168963+00:00"
+      "last_ok": "2026-12-26T12:31:14.447958+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168965+00:00"
+      "last_ok": "2026-12-26T12:31:14.447960+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T12:01:24.168966+00:00"
+      "last_ok": "2026-12-26T12:31:14.447962+00:00"
     }
   }
 }
