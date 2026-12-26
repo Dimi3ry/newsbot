@@ -3123,32 +3123,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В ДТП с микроавтобусом в Сочи пострадали три человека, один погиб",
+      "link": "https://www.kommersant.ru/doc/9224893",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T08:31:17.412557+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320737+00:00"
+      "last_ok": "2026-12-26T08:31:05.844044+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320749+00:00"
+      "last_ok": "2026-12-26T08:31:05.844052+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320752+00:00"
+      "last_ok": "2026-12-26T08:31:05.844055+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320755+00:00"
+      "last_ok": "2026-12-26T08:31:05.844057+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320757+00:00"
+      "last_ok": "2026-12-26T08:31:05.844058+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:01:26.320759+00:00"
+      "last_ok": "2026-12-26T08:31:05.844059+00:00"
     }
   }
 }
