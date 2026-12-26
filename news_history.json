@@ -3057,32 +3057,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "МИД Молдавии заявил о подготовке к возможным ответным санкциям России",
+      "link": "https://www.rbc.ru/rbcfreenews/6b2b95a593a9448d9e595d36",
+      "category": "политика",
+      "posted_at": "2026-12-26T05:31:17.464092+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427403+00:00"
+      "last_ok": "2026-12-26T05:31:09.110051+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427415+00:00"
+      "last_ok": "2026-12-26T05:31:09.110062+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427418+00:00"
+      "last_ok": "2026-12-26T05:31:09.110065+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427420+00:00"
+      "last_ok": "2026-12-26T05:31:09.110068+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427423+00:00"
+      "last_ok": "2026-12-26T05:31:09.110070+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T05:01:26.427424+00:00"
+      "last_ok": "2026-12-26T05:31:09.110072+00:00"
     }
   }
 }
