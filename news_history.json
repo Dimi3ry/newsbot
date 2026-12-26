@@ -3156,32 +3156,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Машкауцан рассказал Путину о проблемах с вывозом зерна в Херсонской области",
+      "link": "https://www.kommersant.ru/doc/9224950",
+      "category": "политика",
+      "posted_at": "2026-12-26T10:01:34.450100+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292361+00:00"
+      "last_ok": "2026-12-26T10:01:24.012364+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292379+00:00"
+      "last_ok": "2026-12-26T10:01:24.012376+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292382+00:00"
+      "last_ok": "2026-12-26T10:01:24.012380+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292385+00:00"
+      "last_ok": "2026-12-26T10:01:24.012382+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292387+00:00"
+      "last_ok": "2026-12-26T10:01:24.012384+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:31:18.292389+00:00"
+      "last_ok": "2026-12-26T10:01:24.012387+00:00"
     }
   }
 }
