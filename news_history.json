@@ -3134,32 +3134,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Рябков сообщил, что РФ ведет работу по назначению своего посла в Лондоне в плановом режиме",
+      "link": "https://www.interfax.ru/russia/1139068",
+      "category": "политика",
+      "posted_at": "2026-12-26T09:01:36.394930+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844044+00:00"
+      "last_ok": "2026-12-26T09:01:26.772457+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844052+00:00"
+      "last_ok": "2026-12-26T09:01:26.772474+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844055+00:00"
+      "last_ok": "2026-12-26T09:01:26.772477+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844057+00:00"
+      "last_ok": "2026-12-26T09:01:26.772479+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844058+00:00"
+      "last_ok": "2026-12-26T09:01:26.772481+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T08:31:05.844059+00:00"
+      "last_ok": "2026-12-26T09:01:26.772482+00:00"
     }
   }
 }
