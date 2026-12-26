@@ -3332,32 +3332,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Водитель «Нивы» погиб при столкновении с «Ласточкой» в Самарской области",
+      "link": "https://lenta.ru/news/2026/12/26/voditel-nivy-pogib-pri-stolknovenii-s-lastochkoy-v-samarskoy-oblasti/",
+      "category": "происшествия",
+      "posted_at": "2026-12-26T18:01:34.574111+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618779+00:00"
+      "last_ok": "2026-12-26T18:01:24.049307+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618792+00:00"
+      "last_ok": "2026-12-26T18:01:24.049322+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618795+00:00"
+      "last_ok": "2026-12-26T18:01:24.049326+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618798+00:00"
+      "last_ok": "2026-12-26T18:01:24.049328+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618800+00:00"
+      "last_ok": "2026-12-26T18:01:24.049330+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T17:31:12.618802+00:00"
+      "last_ok": "2026-12-26T18:01:24.049332+00:00"
     }
   }
 }
