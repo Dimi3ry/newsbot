@@ -3145,32 +3145,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Путин назначил Семена Машкауцана врио губернатора Мурманской области",
+      "link": "https://www.rbc.ru/politics/26/12/2026/6b2f88258ecd7a724d54eeac",
+      "category": "политика",
+      "posted_at": "2026-12-26T09:31:31.402941+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772457+00:00"
+      "last_ok": "2026-12-26T09:31:18.292361+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772474+00:00"
+      "last_ok": "2026-12-26T09:31:18.292379+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772477+00:00"
+      "last_ok": "2026-12-26T09:31:18.292382+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772479+00:00"
+      "last_ok": "2026-12-26T09:31:18.292385+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772481+00:00"
+      "last_ok": "2026-12-26T09:31:18.292387+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T09:01:26.772482+00:00"
+      "last_ok": "2026-12-26T09:31:18.292389+00:00"
     }
   }
 }
