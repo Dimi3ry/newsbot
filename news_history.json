@@ -3387,32 +3387,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Президент Финляндии призвал к диалогу с Путиным",
+      "link": "https://lenta.ru/news/2026/12/26/prezident-finlyandii-prizval-k-dialogu-s-putinym/",
+      "category": "политика",
+      "posted_at": "2026-12-26T20:31:28.550071+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321230+00:00"
+      "last_ok": "2026-12-26T20:31:19.264089+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321243+00:00"
+      "last_ok": "2026-12-26T20:31:19.264102+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321247+00:00"
+      "last_ok": "2026-12-26T20:31:19.264104+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321249+00:00"
+      "last_ok": "2026-12-26T20:31:19.264106+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321252+00:00"
+      "last_ok": "2026-12-26T20:31:19.264108+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T20:01:27.321254+00:00"
+      "last_ok": "2026-12-26T20:31:19.264110+00:00"
     }
   }
 }
