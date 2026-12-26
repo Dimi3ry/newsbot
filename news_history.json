@@ -3343,32 +3343,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Удары после перемирия. Новый глава Мурманской области. Главное за день",
+      "link": "https://www.rbc.ru/tv/26/12/2026/6b2fff726273cd14760cbc4f",
+      "category": "политика",
+      "posted_at": "2026-12-26T18:31:30.748678+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049307+00:00"
+      "last_ok": "2026-12-26T18:31:16.551070+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049322+00:00"
+      "last_ok": "2026-12-26T18:31:16.551082+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049326+00:00"
+      "last_ok": "2026-12-26T18:31:16.551085+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049328+00:00"
+      "last_ok": "2026-12-26T18:31:16.551088+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049330+00:00"
+      "last_ok": "2026-12-26T18:31:16.551090+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-26T18:01:24.049332+00:00"
+      "last_ok": "2026-12-26T18:31:16.551092+00:00"
     }
   }
 }
