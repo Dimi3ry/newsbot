@@ -3775,32 +3775,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Пушилин: коммунальщики в ДНР сделали все возможное для устранения аварий",
+      "link": "https://ria.ru/20261227/pushilin-2141723474.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T20:31:24.870568+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391821+00:00"
+      "last_ok": "2026-12-27T20:31:15.040907+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391833+00:00"
+      "last_ok": "2026-12-27T20:31:15.040920+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391836+00:00"
+      "last_ok": "2026-12-27T20:31:15.040923+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391839+00:00"
+      "last_ok": "2026-12-27T20:31:15.040926+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391842+00:00"
+      "last_ok": "2026-12-27T20:31:15.040928+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:01:30.391844+00:00"
+      "last_ok": "2026-12-27T20:31:15.040930+00:00"
     }
   },
   "failed": {}
