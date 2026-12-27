@@ -3679,32 +3679,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В ДНР за 11 месяцев уничтожили более 14 тысяч взрывоопасных предметов",
+      "link": "https://ria.ru/20261227/dnr-2141700894.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T16:31:31.373080+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811882+00:00"
+      "last_ok": "2026-12-27T16:31:20.565790+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811915+00:00"
+      "last_ok": "2026-12-27T16:31:20.565801+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811918+00:00"
+      "last_ok": "2026-12-27T16:31:20.565804+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811920+00:00"
+      "last_ok": "2026-12-27T16:31:20.565807+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811922+00:00"
+      "last_ok": "2026-12-27T16:31:20.565809+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:01:20.811924+00:00"
+      "last_ok": "2026-12-27T16:31:20.565812+00:00"
     }
   },
   "failed": {}
