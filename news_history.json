@@ -3585,32 +3585,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "\"Невероятные времена\": в Финляндии оценили слова Путина о мире",
+      "link": "https://ria.ru/20261227/putin-2141645314.html",
+      "category": "политика",
+      "posted_at": "2026-12-27T12:31:23.928955+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649739+00:00"
+      "last_ok": "2026-12-27T12:31:14.197739+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649749+00:00"
+      "last_ok": "2026-12-27T12:31:14.197750+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649752+00:00"
+      "last_ok": "2026-12-27T12:31:14.197753+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649754+00:00"
+      "last_ok": "2026-12-27T12:31:14.197755+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649757+00:00"
+      "last_ok": "2026-12-27T12:31:14.197757+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:01:39.649759+00:00"
+      "last_ok": "2026-12-27T12:31:14.197759+00:00"
     }
   }
 }
