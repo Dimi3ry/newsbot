@@ -3691,32 +3691,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Кремле пригрозили судом за попытки изъятия российских активов",
+      "link": "https://www.kommersant.ru/doc/9225215",
+      "category": "политика",
+      "posted_at": "2026-12-27T17:01:49.270988+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565790+00:00"
+      "last_ok": "2026-12-27T17:01:26.717568+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565801+00:00"
+      "last_ok": "2026-12-27T17:01:26.717579+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565804+00:00"
+      "last_ok": "2026-12-27T17:01:26.717582+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565807+00:00"
+      "last_ok": "2026-12-27T17:01:26.717585+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565809+00:00"
+      "last_ok": "2026-12-27T17:01:26.717587+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T16:31:20.565812+00:00"
+      "last_ok": "2026-12-27T17:01:26.717589+00:00"
     }
   },
   "failed": {}
