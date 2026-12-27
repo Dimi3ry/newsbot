@@ -3530,32 +3530,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "МИД России отреагировал на призыв Стубба вести переговоры с Путиным",
+      "link": "https://lenta.ru/news/2026/12/27/mid-rossii-otreagiroval-na-prizyv-stubba-vesti-peregovory-s-putinym/",
+      "category": "политика",
+      "posted_at": "2026-12-27T10:01:30.419825+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T09:31:46.348650+00:00"
+      "last_ok": "2026-12-27T10:01:21.315006+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T09:31:46.348662+00:00"
+      "last_ok": "2026-12-27T10:01:21.315023+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T09:31:46.348664+00:00"
+      "last_ok": "2026-12-27T10:01:21.315027+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T09:01:25.264157+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T10:01:21.315029+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T09:31:46.348667+00:00"
+      "last_ok": "2026-12-27T10:01:21.315032+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T09:31:46.348669+00:00"
+      "last_ok": "2026-12-27T10:01:21.315034+00:00"
     }
   }
 }
