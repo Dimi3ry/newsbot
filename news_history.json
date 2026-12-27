@@ -3631,32 +3631,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Девочка погибла в Запорожской области в ходе обстрела ВСУ",
+      "link": "https://www.interfax.ru/russia/1139218",
+      "category": "политика",
+      "posted_at": "2026-12-27T14:31:25.193108+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:02:04.854949+00:00"
+      "last_ok": "2026-12-27T14:31:15.030819+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:02:04.854963+00:00"
+      "last_ok": "2026-12-27T14:31:15.030830+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T13:31:10.160268+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T14:31:15.030833+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T13:31:10.160271+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T14:31:15.030836+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:02:04.854967+00:00"
+      "last_ok": "2026-12-27T14:31:15.030838+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:02:04.854969+00:00"
+      "last_ok": "2026-12-27T14:31:15.030840+00:00"
     }
   },
   "failed": {}
