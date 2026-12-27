@@ -3619,32 +3619,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "ТАСС: представление врио губернатора Мурманской области ожидают 28 декабря",
+      "link": "https://tass.ru/politika/28457737",
+      "category": "политика",
+      "posted_at": "2026-12-27T14:02:11.309632+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:31:10.160252+00:00"
+      "last_ok": "2026-12-27T14:02:04.854949+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:31:10.160266+00:00"
+      "last_ok": "2026-12-27T14:02:04.854963+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-27T13:31:10.160268+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-27T13:31:10.160271+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:31:10.160273+00:00"
+      "last_ok": "2026-12-27T14:02:04.854967+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:31:10.160274+00:00"
+      "last_ok": "2026-12-27T14:02:04.854969+00:00"
     }
   },
   "failed": {}
