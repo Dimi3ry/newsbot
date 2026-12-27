@@ -38,6 +38,16 @@ def add_item(history: dict, item: dict, limit: int = 500,
     return record
 
 
+def can_retry(record: dict, platform: str, max_attempts: int, max_age_hours: float) -> bool:
+    """Стоит ли ещё раз публиковать старую новость на платформу."""
+    posted_at = _parse_iso(record.get("posted_at"))
+    if posted_at:
+        age = (datetime.now(timezone.utc) - posted_at).total_seconds()
+        if age > max_age_hours * 3600:
+            return False
+    return record.get("attempts", {}).get(platform, 0) < max_attempts
+
+
 def _parse_iso(value) -> datetime | None:
     if not value:
         return None

@@ -8,6 +8,8 @@ from difflib import SequenceMatcher
 import feedparser
 import requests
 
+from summarize import strip_dateline
+
 logger = logging.getLogger(__name__)
 
 DESCRIPTION_LIMIT = 2000
@@ -405,7 +407,7 @@ def entry_timestamp(entry) -> float:
 
 def is_russia_related(title: str, description: str = "") -> bool:
     """Проверяет, есть ли в новости хотя бы один маркер «про Россию»."""
-    text = f"{title} {description}".lower()
+    text = f"{title} {strip_dateline(description)}".lower()
     return any(rx.search(text) for rx in _RUSSIA_RES)
 
 
@@ -428,7 +430,7 @@ def fetch_news(feeds: list, per_feed: int = 15, timeout: int = FEED_TIMEOUT
                 if not link or not title:
                     continue
                 raw_desc = entry.get("summary", entry.get("description", ""))
-                description = clean_html(raw_desc)[:DESCRIPTION_LIMIT]
+                description = strip_dateline(clean_html(raw_desc))[:DESCRIPTION_LIMIT]
                 items.append({
                     "source": source,
                     "title": title,

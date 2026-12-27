@@ -9,6 +9,7 @@ from news import (
     is_duplicate, is_quiet_time, is_russia_related,
 )
 from publishers import build_header, compose_post
+from summarize import strip_dateline
 
 ITEM = {
     "source": "ТАСС",
@@ -179,7 +180,7 @@ def test_compose_no_ellipsis_long_text():
     post = compose_post(item, 950)
     assert len(post) <= 950
     assert "…" not in post
-    assert post.rstrip()[-1] in ".!?"
+    assert post.removesuffix("\n\nИсточник: ТАСС")[-1] in ".!?"
 
 
 def test_compose_no_links():
@@ -339,9 +340,10 @@ def test_compose_summary_not_cut_mid_sentence():
     second = "Второе предложение тоже довольно длинное для проверки."
     item = dict(ITEM, summary=f"{first} {second}")
     limit = len(build_header("экономика")) + len(ITEM["title"]) + 2 + len(first) + 5
+    limit += len("\n\nИсточник: ТАСС")
     post = compose_post(item, limit)
     assert len(post) <= limit
-    assert post.endswith(first)
+    assert post.endswith(first + "\n\nИсточник: ТАСС")
 
 
 def test_compose_very_long_title_within_limit():
@@ -372,7 +374,7 @@ def test_run_news_retries_only_failed_platform(tmp_path, monkeypatch):
         "link": "https://example.com/news",
         "image": None,
         "category": "политика",
-        "published": 1.0,
+        "published": _time.time(),
     }
     hist_path = str(tmp_path / "history.json")
     monkeypatch.setattr(config, "HISTORY_FILE", hist_path)
@@ -497,7 +499,7 @@ def test_telegram_sends_photo_file_with_retry(monkeypatch):
         def send_photo(self, chat_id, photo, caption=None):
             calls.append(("photo", chat_id, getattr(photo, "name", str(photo))))
             if len(calls) == 1:
-                raise ConnectionError("temporary")
+                raise publishers.requests.ConnectTimeout("temporary")
             return True
 
         def send_message(self, *a, **k):
@@ -791,3 +793,66 @@ def test_run_news_publishes_most_important(tmp_path, monkeypatch):
     pub = FakePublisher()
     bot.run_news([pub], force=True)
     assert pub.published == ["Путин провёл совещание по санкциям"]
+
+
+@pytest.mark.parametrize("prefix", [
+    "МОСКВА, 27 декабря. /ТАСС/. ",
+    "НЬЮ-ЙОРК, 27 декабря. /Корр. ТАСС Иван Петров/. ",
+    "МОСКВА, 27 дек — РИА Новости. ",
+    "Москва. 27 декабря. INTERFAX.RU - ",
+])
+def test_strip_dateline(prefix):
+    assert strip_dateline(prefix + "Власти Японии объявили.") == "Власти Японии объявили."
+
+
+def test_dateline_does_not_pass_russia_filter():
+    assert not is_russia_related("Власти Японии помогут фермерам",
+                                 "МОСКВА, 27 декабря. /ТАСС/. Власти Японии объявили.")
+
+
+def test_source_in_post_within_limit():
+    post = compose_post(dict(ITEM, full_text="Текст статьи. " * 100), 950)
+    assert post.endswith("Источник: ТАСС")
+    assert len(post) <= 950
+
+
+def test_telegram_timeout_is_not_resent(monkeypatch):
+    import publishers
+    calls = []
+    monkeypatch.setattr(publishers, "prepare_image", lambda s, platform=None: (b"x", "i.jpg"))
+
+    class FakeBot:
+        def send_photo(self, *a, **k):
+            calls.append("photo")
+            raise publishers.requests.ReadTimeout("no answer")
+
+        def send_message(self, *a, **k):
+            calls.append("message")
+
+    pub = object.__new__(publishers.TelegramPublisher)
+    pub.bot, pub.channel_id = FakeBot(), "@c"
+    result = pub.publish({"title": "Заголовок", "summary": "Текст новости.", "image": "http://x/p"})
+    assert result == publishers.UNKNOWN
+    assert calls == ["photo"]
+
+
+def test_broken_image_replaced_by_card(monkeypatch):
+    import bot
+    monkeypatch.setattr(bot, "prepare_image", lambda s: None)
+    monkeypatch.setattr(bot, "make_card", lambda *a: "card.png")
+    item = {"title": "т", "category": "общество", "source": "ТАСС", "image": "http://x/404"}
+    bot.ensure_image(item)
+    assert item["image"] == "card.png"
+
+
+def test_age_and_retry_limits():
+    from datetime import datetime, timedelta, timezone
+
+    import bot
+    from history import can_retry
+    assert bot.is_too_old({"published": 1000.0}, 1000.0 + 13 * 3600)
+    assert not bot.is_too_old({"published": 0}, 10**10)
+    now = datetime.now(timezone.utc)
+    assert can_retry({"posted_at": now.isoformat()}, "vk", 3, 6)
+    assert not can_retry({"posted_at": now.isoformat(), "attempts": {"vk": 3}}, "vk", 3, 6)
+    assert not can_retry({"posted_at": (now - timedelta(hours=7)).isoformat()}, "vk", 3, 6)

@@ -1,3 +1,4 @@
+import hashlib
 import io
 import logging
 import time
@@ -6,7 +7,7 @@ import requests
 import telebot
 import vk_api
 from PIL import Image
-from telebot.apihelper import ApiTelegramException
+from telebot.apihelper import ApiHTTPException, ApiTelegramException
 from vk_api.exceptions import ApiError
 from vk_api.upload import VkUpload
 
@@ -24,6 +25,9 @@ from news import CATEGORY_EMOJI
 from summarize import summarize
 
 logger = logging.getLogger(__name__)
+
+# Отправили, но ответа нет: пост мог выйти, поэтому повторять нельзя.
+UNKNOWN = "unknown"
 
 IMAGE_HEADERS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -47,6 +51,31 @@ def is_transient_error(exc: Exception) -> bool:
     return isinstance(exc, (requests.RequestException, ConnectionError, TimeoutError, OSError))
 
 
+def _never_sent(exc: Exception) -> bool:
+    """Соединение не установилось, значит запрос точно не дошёл."""
+    if isinstance(exc, requests.ConnectTimeout):
+        return True
+    return isinstance(exc, requests.ConnectionError) and any(
+        mark in str(exc) for mark in ("NewConnectionError", "NameResolutionError"))
+
+
+def is_safe_to_resend(exc: Exception) -> bool:
+    """Можно ли повторить отправку в Telegram без риска дубля."""
+    if isinstance(exc, ApiTelegramException):
+        return exc.error_code == 429
+    return _never_sent(exc)
+
+
+def is_ambiguous(exc: Exception) -> bool:
+    """Неизвестно, принял ли Telegram сообщение."""
+    if isinstance(exc, ApiTelegramException):
+        return exc.error_code >= 500
+    if isinstance(exc, ApiHTTPException):
+        return getattr(exc.result, "status_code", 0) >= 500
+    return (isinstance(exc, (requests.RequestException, ConnectionError, TimeoutError))
+            and not _never_sent(exc))
+
+
 def _retry_after(exc: Exception) -> float | None:
     """Сколько секунд просит подождать сервер (если указал)."""
     if isinstance(exc, ApiTelegramException):
@@ -63,14 +92,15 @@ def _retry_after(exc: Exception) -> float | None:
     return None
 
 
-def call_with_retries(func, *args, attempts: int | None = None, **kwargs):
+def call_with_retries(func, *args, attempts: int | None = None,
+                      retry_if=is_transient_error, **kwargs):
     """Вызывает func с повторами при временных ошибках и экспоненциальной паузой."""
     total = max(int(attempts if attempts is not None else PUBLISH_RETRIES), 1)
     for attempt in range(total):
         try:
             return func(*args, **kwargs)
         except Exception as e:
-            if attempt >= total - 1 or not is_transient_error(e):
+            if attempt >= total - 1 or not retry_if(e):
                 raise
             delay = _retry_after(e)
             if delay is None:
@@ -159,22 +189,28 @@ def build_header(category: str = "общество") -> str:
     return f"📰 {BRAND_NAME}\n{emoji} #{category}\n\n"
 
 
+def build_footer(item: dict) -> str:
+    source = (item.get("source") or "").strip()
+    return f"\n\nИсточник: {source}" if source else ""
+
+
 def post_budget(item: dict, limit: int = POST_TEXT_LIMIT) -> int:
     """Сколько символов остаётся под выжимку (без шапки, заголовка и отступов)."""
     header = build_header(item.get("category", "общество"))
     title = (item.get("title") or "").strip()
-    return max(limit - len(header) - len(title) - 2, 0)
+    return max(limit - len(header) - len(title) - len(build_footer(item)) - 2, 0)
 
 
 def compose_post(item: dict, limit: int = POST_TEXT_LIMIT) -> str:
-    """Шапка + заголовок + выжимка. Без ссылок, без многоточий,
-    заканчивается целым предложением. Гарантированно <= limit."""
+    """Шапка + заголовок + выжимка. Без ссылок и многоточий,
+    выжимка из целых предложений, в конце источник. Гарантированно <= limit."""
     category = item.get("category", "общество")
     header = build_header(category)
     title = (item.get("title") or "").strip()
 
     # Если даже заголовок не влезает — аккуратно укорачиваем его.
-    max_title = max(limit - len(header) - 2, 0)
+    footer = build_footer(item)
+    max_title = max(limit - len(header) - len(footer) - 2, 0)
     if len(title) > max_title:
         title = title[:max_title].rstrip(" ,;:—")
 
@@ -185,13 +221,13 @@ def compose_post(item: dict, limit: int = POST_TEXT_LIMIT) -> str:
             or item.get("full_text")
             or item.get("description")
             or "").strip()
-    budget = max(limit - len(header) - len(title) - 2, 0)
+    budget = max(limit - len(header) - len(title) - len(footer) - 2, 0)
     body = summarize(body, budget, title=title)
 
     post = header + title
     if body:
         post += "\n\n" + body
-    return post
+    return post + footer
 
 
 class TelegramPublisher:
@@ -201,46 +237,39 @@ class TelegramPublisher:
         self.bot = telebot.TeleBot(token)
         self.channel_id = channel_id
 
-    def _send_photo(self, image: str, text: str) -> bool:
+    def _send(self, send, what: str) -> bool | str:
+        """True — отправлено, False — точно нет, UNKNOWN — неизвестно."""
+        try:
+            call_with_retries(send, retry_if=is_safe_to_resend)
+            return True
+        except Exception as e:
+            logger.warning("TG: %s не отправилось (%s)", what, e)
+            return UNKNOWN if is_ambiguous(e) else False
+
+    def _send_photo(self, image: str, text: str) -> bool | str:
         prepared = prepare_image(image, platform="telegram")
         if prepared:
             data, _filename = prepared
-            try:
-                call_with_retries(
-                    lambda: self.bot.send_photo(
-                        self.channel_id, _NamedBytesIO(data), caption=text
-                    )
-                )
-                return True
-            except Exception as e:
-                logger.warning("TG: фото файлом не отправилось (%s)", e)
+            result = self._send(lambda: self.bot.send_photo(
+                self.channel_id, _NamedBytesIO(data), caption=text), "фото файлом")
+            if result:
+                return result
         # Запасной вариант — пусть Telegram сам сходит по URL.
         if str(image).startswith(("http://", "https://")):
-            try:
-                call_with_retries(
-                    lambda: self.bot.send_photo(self.channel_id, image, caption=text)
-                )
-                return True
-            except Exception as e:
-                logger.warning("TG: фото по URL не отправилось (%s)", e)
+            return self._send(lambda: self.bot.send_photo(
+                self.channel_id, image, caption=text), "фото по URL")
         return False
 
-    def publish(self, item: dict) -> bool:
+    def publish(self, item: dict) -> bool | str:
         text = compose_post(item)
         # 1) Фото + текст в подписи = одно сообщение
-        if item.get("image") and self._send_photo(item["image"], text):
-            return True
+        if item.get("image"):
+            result = self._send_photo(item["image"], text)
+            if result:  # True или UNKNOWN: второй раз не шлём
+                return result
         # 2) Запасной вариант: одно текстовое сообщение
-        try:
-            call_with_retries(
-                lambda: self.bot.send_message(
-                    self.channel_id, text, disable_web_page_preview=True
-                )
-            )
-            return True
-        except Exception as e:
-            logger.error("Telegram: %s", e)
-            return False
+        return self._send(lambda: self.bot.send_message(
+            self.channel_id, text, disable_web_page_preview=True), "сообщение")
 
 
 class VKPublisher:
@@ -274,6 +303,7 @@ class VKPublisher:
                 "owner_id": -self.group_id,
                 "from_group": 1,
                 "message": compose_post(item),
+                "guid": hashlib.md5(item.get("link", item.get("title", "")).encode()).hexdigest(),
             }
             if item.get("image"):
                 attachment = self._upload_image(item["image"])

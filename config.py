@@ -36,6 +36,13 @@ QUIET_END = 7
 FEED_FAIL_THRESHOLD = 6
 FEED_TIMEOUT = 15
 
+# Новости старше не публикуем
+MAX_NEWS_AGE_HOURS = 12
+# Повтор неудачной публикации: не больше попыток на платформу и не позже N часов
+MAX_PLATFORM_ATTEMPTS = 3
+RETRY_MAX_AGE_HOURS = 6
+MAX_FAILED_PER_RUN = 3     # новых новостей, не ушедших никуда, за один запуск
+
 # Алерт, если публикаций не было N часов подряд (в активные часы)
 NO_POST_ALERT_HOURS = 6
 

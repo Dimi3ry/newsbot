@@ -4,6 +4,7 @@ import requests
 import trafilatura
 
 from config import FULLTEXT_MIN_CHARS
+from summarize import strip_dateline
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +31,7 @@ def fetch_full_text(url: str, timeout: int = 15) -> str | None:
             favor_precision=True,
         )
         if text and len(text.strip()) >= FULLTEXT_MIN_CHARS:
-            return text.strip()
+            return strip_dateline(text.strip())
         logger.info("Полный текст пустой/короткий: %s", url)
         return None
     except Exception as e:

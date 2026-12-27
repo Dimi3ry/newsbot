@@ -41,7 +41,25 @@ _STOP = {
 }
 
 
+_MONTH = r"(?:янв|фев|мар|апр|ма[йя]|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?"
+# «МОСКВА, 27 декабря. /ТАСС/.», «МОСКВА, 27 дек — РИА Новости.»,
+# «Москва. 27 декабря. INTERFAX.RU -»
+_DATELINE = re.compile(
+    r"^\s*[А-ЯЁ][А-ЯЁа-яё\- ]{1,40}[,.]\s*\d{1,2}\s+" + _MONTH
+    + r"(?:\s+\d{4}(?:\s*г\.)?)?[\s.,]*"
+    r"(?:/[^/]{1,60}/\.?"
+    r"|[—–-]\s*РИА Новости(?:[/,][^.]{1,60})?\."
+    r"|INTERFAX\.RU\s*[—–-])\s*"
+)
+
+
+def strip_dateline(text: str) -> str:
+    """Убирает служебное начало агентской заметки (город, дата, агентство)."""
+    return _DATELINE.sub("", text or "")
+
+
 def _clean_text(text: str) -> str:
+    text = strip_dateline(text)
     text = _URL_RE.sub(" ", text or "")
     return re.sub(r"\s+", " ", text).strip()
 
