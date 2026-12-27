@@ -3497,32 +3497,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Новом Уренгое 14 человек пострадали при взрыва газа в многоквартирном доме",
+      "link": "https://www.interfax.ru/russia/1139168",
+      "category": "экономика",
+      "posted_at": "2026-12-27T08:31:18.047240+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:01:52.083703+00:00"
+      "last_ok": "2026-12-27T08:31:10.385078+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:01:52.083717+00:00"
+      "last_ok": "2026-12-27T08:31:10.385090+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:01:52.083719+00:00"
+      "last_ok": "2026-12-27T08:31:10.385093+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T07:31:12.462806+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T08:31:10.385096+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:01:52.083723+00:00"
+      "last_ok": "2026-12-27T08:31:10.385099+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:01:52.083725+00:00"
+      "last_ok": "2026-12-27T08:31:10.385101+00:00"
     }
   }
 }
