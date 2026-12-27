@@ -3703,32 +3703,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Москве предложили назвать улицу в честь Татьяны Тарасовой",
+      "link": "https://tass.ru/obschestvo/28457913",
+      "category": "политика",
+      "posted_at": "2026-12-27T17:31:34.571188+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717568+00:00"
+      "last_ok": "2026-12-27T17:31:25.958987+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717579+00:00"
+      "last_ok": "2026-12-27T17:31:25.958999+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717582+00:00"
+      "last_ok": "2026-12-27T17:31:25.959002+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717585+00:00"
+      "last_ok": "2026-12-27T17:31:25.959005+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717587+00:00"
+      "last_ok": "2026-12-27T17:31:25.959007+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:01:26.717589+00:00"
+      "last_ok": "2026-12-27T17:31:25.959009+00:00"
     }
   },
   "failed": {}
