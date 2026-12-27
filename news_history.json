@@ -3475,32 +3475,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Выборы в Госдуму, «адские санкции» США и 5G: итоги сентября 2026-го",
+      "link": "https://www.rbc.ru/radio/27/12/2026/6b30bc581f4239db61dd571a",
+      "category": "политика",
+      "posted_at": "2026-12-27T07:31:25.699689+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541766+00:00"
+      "last_ok": "2026-12-27T07:31:12.462788+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541780+00:00"
+      "last_ok": "2026-12-27T07:31:12.462800+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541784+00:00"
+      "last_ok": "2026-12-27T07:31:12.462803+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541787+00:00"
+      "last_ok": "2026-12-27T07:31:12.462806+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541789+00:00"
+      "last_ok": "2026-12-27T07:31:12.462808+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T07:01:22.541791+00:00"
+      "last_ok": "2026-12-27T07:31:12.462810+00:00"
     }
   }
 }
