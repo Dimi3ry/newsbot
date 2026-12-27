@@ -3442,32 +3442,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Удар по автобусу Мелитополь — Москва. Протесты в Израиле. Главное за ночь",
+      "link": "https://www.rbc.ru/tv/27/12/2026/6b309dc76273cd14760cbc77",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T06:01:37.481657+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553341+00:00"
+      "last_ok": "2026-12-27T06:01:21.947874+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553350+00:00"
+      "last_ok": "2026-12-27T06:01:21.947885+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553353+00:00"
+      "last_ok": "2026-12-27T06:01:21.947888+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553355+00:00"
+      "last_ok": "2026-12-27T06:01:21.947891+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553358+00:00"
+      "last_ok": "2026-12-27T06:01:21.947893+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:31:09.553360+00:00"
+      "last_ok": "2026-12-27T06:01:21.947894+00:00"
     }
   }
 }
