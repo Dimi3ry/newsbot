@@ -3552,32 +3552,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Путин рассказал, какую строчку хотели вставить в гимн России",
+      "link": "https://www.rbc.ru/rbcfreenews/6b21995c1d78452d43674f27",
+      "category": "политика",
+      "posted_at": "2026-12-27T11:01:43.717723+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611168+00:00"
+      "last_ok": "2026-12-27T11:01:25.311259+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611184+00:00"
+      "last_ok": "2026-12-27T11:01:25.311270+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611187+00:00"
+      "last_ok": "2026-12-27T11:01:25.311273+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611190+00:00"
+      "last_ok": "2026-12-27T11:01:25.311275+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611192+00:00"
+      "last_ok": "2026-12-27T11:01:25.311277+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T10:31:15.611194+00:00"
+      "last_ok": "2026-12-27T11:01:25.311278+00:00"
     }
   }
 }
