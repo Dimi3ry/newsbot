@@ -3431,32 +3431,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РБК",
+      "title": "Фадеев выразил надежду на скорое помилование осужденных с инвалидностью",
+      "link": "https://www.rbc.ru/rbcfreenews/6b1a4db06eee4adcb7da17f6",
+      "category": "политика",
+      "posted_at": "2026-12-27T05:31:17.407664+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:01:54.011755+00:00"
+      "last_ok": "2026-12-27T05:31:09.553341+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:01:54.011767+00:00"
+      "last_ok": "2026-12-27T05:31:09.553350+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T04:31:10.512090+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T05:31:09.553353+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T04:31:10.512092+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T05:31:09.553355+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:01:54.011771+00:00"
+      "last_ok": "2026-12-27T05:31:09.553358+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T05:01:54.011772+00:00"
+      "last_ok": "2026-12-27T05:31:09.553360+00:00"
     }
   }
 }
