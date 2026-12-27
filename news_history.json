@@ -3715,32 +3715,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "МВД Латвии предложило запретить детям двойное гражданство с Россией и Белоруссией",
+      "link": "https://www.kommersant.ru/doc/9225232",
+      "category": "политика",
+      "posted_at": "2026-12-27T18:02:02.736102+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:31:25.958987+00:00"
+      "last_ok": "2026-12-27T18:01:51.294236+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:31:25.958999+00:00"
+      "last_ok": "2026-12-27T18:01:51.294250+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:31:25.959002+00:00"
+      "last_ok": "2026-12-27T18:01:51.294252+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-27T17:31:25.959005+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:31:25.959007+00:00"
+      "last_ok": "2026-12-27T18:01:51.294255+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T17:31:25.959009+00:00"
+      "last_ok": "2026-12-27T18:01:51.294257+00:00"
     }
   },
   "failed": {}
