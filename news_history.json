@@ -3667,32 +3667,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин выразил соболезнования родным Татьяны Тарасовой",
+      "link": "https://ria.ru/20261227/sport-2141698437.html",
+      "category": "политика",
+      "posted_at": "2026-12-27T16:01:30.359139+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471142+00:00"
+      "last_ok": "2026-12-27T16:01:20.811882+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471153+00:00"
+      "last_ok": "2026-12-27T16:01:20.811915+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471156+00:00"
+      "last_ok": "2026-12-27T16:01:20.811918+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471158+00:00"
+      "last_ok": "2026-12-27T16:01:20.811920+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471160+00:00"
+      "last_ok": "2026-12-27T16:01:20.811922+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:31:16.471162+00:00"
+      "last_ok": "2026-12-27T16:01:20.811924+00:00"
     }
   },
   "failed": {}
