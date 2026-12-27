@@ -3464,32 +3464,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Над Курской областью за прошедшие сутки сбиты 172 БПЛА",
+      "link": "https://www.interfax.ru/russia/1139171",
+      "category": "политика",
+      "posted_at": "2026-12-27T07:01:36.581420+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468744+00:00"
+      "last_ok": "2026-12-27T07:01:22.541766+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468756+00:00"
+      "last_ok": "2026-12-27T07:01:22.541780+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468759+00:00"
+      "last_ok": "2026-12-27T07:01:22.541784+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468762+00:00"
+      "last_ok": "2026-12-27T07:01:22.541787+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468764+00:00"
+      "last_ok": "2026-12-27T07:01:22.541789+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T06:31:12.468766+00:00"
+      "last_ok": "2026-12-27T07:01:22.541791+00:00"
     }
   }
 }
