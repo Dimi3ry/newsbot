@@ -3508,32 +3508,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Минобороны России заявило о взятии Святогоровки и Лимана в ДНР",
+      "link": "https://www.kommersant.ru/doc/9225129",
+      "category": "общество",
+      "posted_at": "2026-12-27T09:01:36.214043+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385078+00:00"
+      "last_ok": "2026-12-27T09:01:25.264134+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385090+00:00"
+      "last_ok": "2026-12-27T09:01:25.264151+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385093+00:00"
+      "last_ok": "2026-12-27T09:01:25.264154+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385096+00:00"
+      "last_ok": "2026-12-27T09:01:25.264157+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385099+00:00"
+      "last_ok": "2026-12-27T09:01:25.264159+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T08:31:10.385101+00:00"
+      "last_ok": "2026-12-27T09:01:25.264162+00:00"
     }
   }
 }
