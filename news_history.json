@@ -3643,32 +3643,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин рассказал о критике придуманной им строчки гимна России",
+      "link": "https://www.kommersant.ru/doc/9225163",
+      "category": "политика",
+      "posted_at": "2026-12-27T15:01:36.023383+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030819+00:00"
+      "last_ok": "2026-12-27T15:01:24.318400+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030830+00:00"
+      "last_ok": "2026-12-27T15:01:24.318412+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030833+00:00"
+      "last_ok": "2026-12-27T15:01:24.318415+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030836+00:00"
+      "last_ok": "2026-12-27T15:01:24.318417+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030838+00:00"
+      "last_ok": "2026-12-27T15:01:24.318419+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T14:31:15.030840+00:00"
+      "last_ok": "2026-12-27T15:01:24.318420+00:00"
     }
   },
   "failed": {}
