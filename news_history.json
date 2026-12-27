@@ -3574,32 +3574,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "ТАСС",
+      "title": "В музее декоративного искусства рассказали о выставке, которую осмотрел Путин",
+      "link": "https://tass.ru/kultura/28457563",
+      "category": "политика",
+      "posted_at": "2026-12-27T12:01:50.145884+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272401+00:00"
+      "last_ok": "2026-12-27T12:01:39.649739+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272412+00:00"
+      "last_ok": "2026-12-27T12:01:39.649749+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272415+00:00"
+      "last_ok": "2026-12-27T12:01:39.649752+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272417+00:00"
+      "last_ok": "2026-12-27T12:01:39.649754+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272419+00:00"
+      "last_ok": "2026-12-27T12:01:39.649757+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T11:31:15.272421+00:00"
+      "last_ok": "2026-12-27T12:01:39.649759+00:00"
     }
   }
 }
