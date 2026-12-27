@@ -3607,32 +3607,45 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В результате обстрела ВСУ Запорожской области погиб ребенок",
+      "link": "https://ria.ru/20261227/vsu-2141656838.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T13:31:20.208512+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288263+00:00"
+      "last_ok": "2026-12-27T13:31:10.160252+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288275+00:00"
+      "last_ok": "2026-12-27T13:31:10.160266+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288278+00:00"
+      "last_ok": "2026-12-27T13:31:10.160268+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288280+00:00"
+      "last_ok": "2026-12-27T13:31:10.160271+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288282+00:00"
+      "last_ok": "2026-12-27T13:31:10.160273+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T13:01:21.288284+00:00"
+      "last_ok": "2026-12-27T13:31:10.160274+00:00"
     }
-  }
+  },
+  "failed": {}
 }
