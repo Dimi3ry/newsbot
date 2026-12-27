@@ -3727,32 +3727,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Липецкой области в ДТП погибли четыре человека",
+      "link": "https://www.interfax.ru/russia/1139242",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T18:31:30.544030+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:01:51.294236+00:00"
+      "last_ok": "2026-12-27T18:31:21.200166+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:01:51.294250+00:00"
+      "last_ok": "2026-12-27T18:31:21.200178+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:01:51.294252+00:00"
+      "last_ok": "2026-12-27T18:31:21.200182+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T17:31:25.959005+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T18:31:21.200184+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:01:51.294255+00:00"
+      "last_ok": "2026-12-27T18:31:21.200187+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:01:51.294257+00:00"
+      "last_ok": "2026-12-27T18:31:21.200189+00:00"
     }
   },
   "failed": {}
