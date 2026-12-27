@@ -3763,32 +3763,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Путин сделал заявление о восстановлении отношений с Европой",
+      "link": "https://lenta.ru/news/2026/12/27/putin-sdelal-zayavlenie-o-vosstanovlenii-otnosheniy-s-evropoy/",
+      "category": "политика",
+      "posted_at": "2026-12-27T20:01:43.285275+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:31:39.724680+00:00"
+      "last_ok": "2026-12-27T20:01:30.391821+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:31:39.724691+00:00"
+      "last_ok": "2026-12-27T20:01:30.391833+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:31:39.724693+00:00"
+      "last_ok": "2026-12-27T20:01:30.391836+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-27T19:01:22.605314+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-27T20:01:30.391839+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:31:39.724696+00:00"
+      "last_ok": "2026-12-27T20:01:30.391842+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:31:39.724697+00:00"
+      "last_ok": "2026-12-27T20:01:30.391844+00:00"
     }
   },
   "failed": {}
