@@ -3655,32 +3655,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Землетрясение магнитудой 4,8 произошло в Казахстане у границы с Россией",
+      "link": "https://www.rbc.ru/rbcfreenews/6b153d9dada81f285da98e0c",
+      "category": "происшествия",
+      "posted_at": "2026-12-27T15:31:27.657449+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318400+00:00"
+      "last_ok": "2026-12-27T15:31:16.471142+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318412+00:00"
+      "last_ok": "2026-12-27T15:31:16.471153+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318415+00:00"
+      "last_ok": "2026-12-27T15:31:16.471156+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318417+00:00"
+      "last_ok": "2026-12-27T15:31:16.471158+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318419+00:00"
+      "last_ok": "2026-12-27T15:31:16.471160+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T15:01:24.318420+00:00"
+      "last_ok": "2026-12-27T15:31:16.471162+00:00"
     }
   },
   "failed": {}
