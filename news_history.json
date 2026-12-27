@@ -3596,32 +3596,43 @@
         "telegram",
         "vk"
       ]
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин проведет несколько важных встреч перед Новым годом",
+      "link": "https://ria.ru/20261227/putin-2141655035.html",
+      "category": "политика",
+      "posted_at": "2026-12-27T13:01:34.834479+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ]
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197739+00:00"
+      "last_ok": "2026-12-27T13:01:21.288263+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197750+00:00"
+      "last_ok": "2026-12-27T13:01:21.288275+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197753+00:00"
+      "last_ok": "2026-12-27T13:01:21.288278+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197755+00:00"
+      "last_ok": "2026-12-27T13:01:21.288280+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197757+00:00"
+      "last_ok": "2026-12-27T13:01:21.288282+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T12:31:14.197759+00:00"
+      "last_ok": "2026-12-27T13:01:21.288284+00:00"
     }
   }
 }
