@@ -3739,32 +3739,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Путин раскрыл свои планы на новогоднюю ночь",
+      "link": "https://lenta.ru/news/2026/12/27/putin-raskryl-svoi-plany-na-provedenie-novogo-goda/",
+      "category": "политика",
+      "posted_at": "2026-12-27T19:01:35.262470+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200166+00:00"
+      "last_ok": "2026-12-27T19:01:22.605298+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200178+00:00"
+      "last_ok": "2026-12-27T19:01:22.605309+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200182+00:00"
+      "last_ok": "2026-12-27T19:01:22.605312+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200184+00:00"
+      "last_ok": "2026-12-27T19:01:22.605314+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200187+00:00"
+      "last_ok": "2026-12-27T19:01:22.605315+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T18:31:21.200189+00:00"
+      "last_ok": "2026-12-27T19:01:22.605316+00:00"
     }
   },
   "failed": {}
