@@ -3751,32 +3751,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "В Финляндии сравнили заявления Путина и риторику ЕС",
+      "link": "https://lenta.ru/news/2026/12/27/v-finlyandii-sravnili-zayavleniya-putina-i-ritoriku-es/",
+      "category": "политика",
+      "posted_at": "2026-12-27T19:31:54.753293+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:01:22.605298+00:00"
+      "last_ok": "2026-12-27T19:31:39.724680+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:01:22.605309+00:00"
+      "last_ok": "2026-12-27T19:31:39.724691+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:01:22.605312+00:00"
+      "last_ok": "2026-12-27T19:31:39.724693+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-27T19:01:22.605314+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:01:22.605315+00:00"
+      "last_ok": "2026-12-27T19:31:39.724696+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T19:01:22.605316+00:00"
+      "last_ok": "2026-12-27T19:31:39.724697+00:00"
     }
   },
   "failed": {}
