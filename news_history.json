@@ -4111,32 +4111,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Путин подписал закон о возврате неиспользованных бюджетных инвестиций",
+      "link": "https://www.rbc.ru/economics/24/11/2026/6b054643609a68053f9532fa",
+      "category": "политика",
+      "posted_at": "2026-12-28T17:31:30.113709+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764545+00:00"
+      "last_ok": "2026-12-28T17:31:15.186164+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764552+00:00"
+      "last_ok": "2026-12-28T17:31:15.186175+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764554+00:00"
+      "last_ok": "2026-12-28T17:31:15.186178+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764556+00:00"
+      "last_ok": "2026-12-28T17:31:15.186180+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764557+00:00"
+      "last_ok": "2026-12-28T17:31:15.186182+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:01:24.764558+00:00"
+      "last_ok": "2026-12-28T17:31:15.186184+00:00"
     }
   },
   "failed": {}
