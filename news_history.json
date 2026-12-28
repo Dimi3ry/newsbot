@@ -3907,32 +3907,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Ликвидировать ущерб экологии от деятельности Байкальского ЦБК поручено к 2030 году",
+      "link": "https://www.interfax.ru/russia/1139327",
+      "category": "политика",
+      "posted_at": "2026-12-28T09:01:37.935325+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205876+00:00"
+      "last_ok": "2026-12-28T09:01:25.483414+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205887+00:00"
+      "last_ok": "2026-12-28T09:01:25.483426+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205889+00:00"
+      "last_ok": "2026-12-28T09:01:25.483429+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205891+00:00"
+      "last_ok": "2026-12-28T09:01:25.483431+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205893+00:00"
+      "last_ok": "2026-12-28T09:01:25.483433+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T08:31:14.205895+00:00"
+      "last_ok": "2026-12-28T09:01:25.483435+00:00"
     }
   },
   "failed": {}
