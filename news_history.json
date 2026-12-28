@@ -4123,32 +4123,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Президент подписал закон об освобождении сделок с USDT от НДС с обратной силой с 1 сентября",
+      "link": "https://www.interfax.ru/business/1139475",
+      "category": "политика",
+      "posted_at": "2026-12-28T18:01:37.825449+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186164+00:00"
+      "last_ok": "2026-12-28T18:01:29.219176+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186175+00:00"
+      "last_ok": "2026-12-28T18:01:29.219190+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186178+00:00"
+      "last_ok": "2026-12-28T18:01:29.219193+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186180+00:00"
+      "last_ok": "2026-12-28T18:01:29.219196+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186182+00:00"
+      "last_ok": "2026-12-28T18:01:29.219198+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T17:31:15.186184+00:00"
+      "last_ok": "2026-12-28T18:01:29.219200+00:00"
     }
   },
   "failed": {}
