@@ -4063,32 +4063,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Набиуллина заявила, что снижение ставки приостановили, поскольку инфляция по итогам года составит около 8%",
+      "link": "https://www.interfax.ru/business/1139440",
+      "category": "экономика",
+      "posted_at": "2026-12-28T15:31:24.217211+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445661+00:00"
+      "last_ok": "2026-12-28T15:31:16.466022+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445676+00:00"
+      "last_ok": "2026-12-28T15:31:16.466034+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445679+00:00"
+      "last_ok": "2026-12-28T15:31:16.466036+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445681+00:00"
+      "last_ok": "2026-12-28T15:31:16.466039+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445684+00:00"
+      "last_ok": "2026-12-28T15:31:16.466041+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:01:26.445686+00:00"
+      "last_ok": "2026-12-28T15:31:16.466042+00:00"
     }
   },
   "failed": {}
