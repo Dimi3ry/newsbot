@@ -4171,32 +4171,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин подписал закон об отмене пятилетней стратегии Сириуса",
+      "link": "https://tass.ru/obschestvo/28462173",
+      "category": "политика",
+      "posted_at": "2026-12-28T20:01:56.029048+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:31:13.808786+00:00"
+      "last_ok": "2026-12-28T20:01:46.593722+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:31:13.808797+00:00"
+      "last_ok": "2026-12-28T20:01:46.593735+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:31:13.808800+00:00"
+      "last_ok": "2026-12-28T20:01:46.593737+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-28T19:31:13.808803+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:31:13.808805+00:00"
+      "last_ok": "2026-12-28T20:01:46.593740+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:31:13.808807+00:00"
+      "last_ok": "2026-12-28T20:01:46.593742+00:00"
     }
   },
   "failed": {}
