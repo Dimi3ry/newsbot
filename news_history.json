@@ -3883,32 +3883,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин поручил обеспечить поддержание долгосрочной устойчивости экономики",
+      "link": "https://ria.ru/20261228/putin-2141790282.html",
+      "category": "политика",
+      "posted_at": "2026-12-28T08:01:40.613206+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570359+00:00"
+      "last_ok": "2026-12-28T08:01:26.943909+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570371+00:00"
+      "last_ok": "2026-12-28T08:01:26.943921+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570375+00:00"
+      "last_ok": "2026-12-28T08:01:26.943924+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570377+00:00"
+      "last_ok": "2026-12-28T08:01:26.943926+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570380+00:00"
+      "last_ok": "2026-12-28T08:01:26.943928+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:31:22.570410+00:00"
+      "last_ok": "2026-12-28T08:01:26.943930+00:00"
     }
   },
   "failed": {}
