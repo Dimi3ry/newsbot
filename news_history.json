@@ -4015,32 +4015,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Владелец сыроварни в Адыгее, где погибли люди, арестован до 24 февраля",
+      "link": "https://www.kommersant.ru/doc/9225809",
+      "category": "происшествия",
+      "posted_at": "2026-12-28T13:31:26.808406+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934436+00:00"
+      "last_ok": "2026-12-28T13:31:18.165052+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934447+00:00"
+      "last_ok": "2026-12-28T13:31:18.165067+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934450+00:00"
+      "last_ok": "2026-12-28T13:31:18.165069+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934452+00:00"
+      "last_ok": "2026-12-28T13:31:18.165072+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934454+00:00"
+      "last_ok": "2026-12-28T13:31:18.165080+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T13:01:26.934455+00:00"
+      "last_ok": "2026-12-28T13:31:18.165082+00:00"
     }
   },
   "failed": {}
