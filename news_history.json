@@ -3979,32 +3979,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Поздравление Владимира Путина с Новым годом 2027: трансляция и текст",
+      "link": "https://ria.ru/20261228/novogodnee-obrashchenie-prezidenta-rossii-2141468815.html",
+      "category": "политика",
+      "posted_at": "2026-12-28T12:01:30.531544+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606076+00:00"
+      "last_ok": "2026-12-28T12:01:21.511022+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606086+00:00"
+      "last_ok": "2026-12-28T12:01:21.511034+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606090+00:00"
+      "last_ok": "2026-12-28T12:01:21.511037+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606092+00:00"
+      "last_ok": "2026-12-28T12:01:21.511040+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606094+00:00"
+      "last_ok": "2026-12-28T12:01:21.511042+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:31:14.606096+00:00"
+      "last_ok": "2026-12-28T12:01:21.511044+00:00"
     }
   },
   "failed": {}
