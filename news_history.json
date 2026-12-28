@@ -3955,32 +3955,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Путин потребовал снизить инфляцию в два раза",
+      "link": "https://lenta.ru/news/2026/12/28/putin-poruchil/",
+      "category": "политика",
+      "posted_at": "2026-12-28T11:01:34.717580+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176390+00:00"
+      "last_ok": "2026-12-28T11:01:24.003542+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176401+00:00"
+      "last_ok": "2026-12-28T11:01:24.003554+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176404+00:00"
+      "last_ok": "2026-12-28T11:01:24.003556+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176406+00:00"
+      "last_ok": "2026-12-28T11:01:24.003558+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176409+00:00"
+      "last_ok": "2026-12-28T11:01:24.003559+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T10:31:20.176411+00:00"
+      "last_ok": "2026-12-28T11:01:24.003560+00:00"
     }
   },
   "failed": {}
