@@ -3823,32 +3823,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "СКР начал проверку из-за смерти школьника во время драки в Забайкалье",
+      "link": "https://www.kommersant.ru/doc/9225370",
+      "category": "происшествия",
+      "posted_at": "2026-12-28T05:31:19.777276+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491658+00:00"
+      "last_ok": "2026-12-28T05:31:11.752641+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491669+00:00"
+      "last_ok": "2026-12-28T05:31:11.752656+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491673+00:00"
+      "last_ok": "2026-12-28T05:31:11.752660+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491675+00:00"
+      "last_ok": "2026-12-28T05:31:11.752662+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491678+00:00"
+      "last_ok": "2026-12-28T05:31:11.752664+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T05:01:19.491680+00:00"
+      "last_ok": "2026-12-28T05:31:11.752665+00:00"
     }
   },
   "failed": {}
