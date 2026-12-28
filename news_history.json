@@ -4159,32 +4159,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Удар США по Кубе. ЦБ сдерживает рост цен. Главное за день",
+      "link": "https://www.rbc.ru/tv/28/12/2026/6b32a6aab1a2c6eefa0f9d13",
+      "category": "политика",
+      "posted_at": "2026-12-28T19:31:31.994317+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963345+00:00"
+      "last_ok": "2026-12-28T19:31:13.808786+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963358+00:00"
+      "last_ok": "2026-12-28T19:31:13.808797+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963361+00:00"
+      "last_ok": "2026-12-28T19:31:13.808800+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963364+00:00"
+      "last_ok": "2026-12-28T19:31:13.808803+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963366+00:00"
+      "last_ok": "2026-12-28T19:31:13.808805+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T19:01:41.963368+00:00"
+      "last_ok": "2026-12-28T19:31:13.808807+00:00"
     }
   },
   "failed": {}
