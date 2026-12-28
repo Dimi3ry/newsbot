@@ -3967,32 +3967,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Дети из ДНР и ЛНР побывали на Новогодней елке в Кремле",
+      "link": "https://tass.ru/obschestvo/28460385",
+      "category": "политика",
+      "posted_at": "2026-12-28T11:31:23.426980+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003542+00:00"
+      "last_ok": "2026-12-28T11:31:14.606076+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003554+00:00"
+      "last_ok": "2026-12-28T11:31:14.606086+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003556+00:00"
+      "last_ok": "2026-12-28T11:31:14.606090+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003558+00:00"
+      "last_ok": "2026-12-28T11:31:14.606092+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003559+00:00"
+      "last_ok": "2026-12-28T11:31:14.606094+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T11:01:24.003560+00:00"
+      "last_ok": "2026-12-28T11:31:14.606096+00:00"
     }
   },
   "failed": {}
