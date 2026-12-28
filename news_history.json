@@ -3871,32 +3871,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Новак сказал, что инфляция в РФ в 2026 году ожидается в интервале 7,5-8%",
+      "link": "https://www.interfax.ru/business/1139306",
+      "category": "экономика",
+      "posted_at": "2026-12-28T07:31:31.527709+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830540+00:00"
+      "last_ok": "2026-12-28T07:31:22.570359+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830550+00:00"
+      "last_ok": "2026-12-28T07:31:22.570371+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830552+00:00"
+      "last_ok": "2026-12-28T07:31:22.570375+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830554+00:00"
+      "last_ok": "2026-12-28T07:31:22.570377+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830555+00:00"
+      "last_ok": "2026-12-28T07:31:22.570380+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T07:01:18.830556+00:00"
+      "last_ok": "2026-12-28T07:31:22.570410+00:00"
     }
   },
   "failed": {}
