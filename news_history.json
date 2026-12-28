@@ -4075,32 +4075,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Bloomberg сообщил о телефонном разговоре Стубба и Путина",
+      "link": "https://www.interfax.ru/russia/1139443",
+      "category": "политика",
+      "posted_at": "2026-12-28T16:01:35.256377+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466022+00:00"
+      "last_ok": "2026-12-28T16:01:26.420078+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466034+00:00"
+      "last_ok": "2026-12-28T16:01:26.420088+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466036+00:00"
+      "last_ok": "2026-12-28T16:01:26.420091+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466039+00:00"
+      "last_ok": "2026-12-28T16:01:26.420094+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466041+00:00"
+      "last_ok": "2026-12-28T16:01:26.420096+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T15:31:16.466042+00:00"
+      "last_ok": "2026-12-28T16:01:26.420098+00:00"
     }
   },
   "failed": {}
