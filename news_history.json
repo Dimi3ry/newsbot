@@ -3787,32 +3787,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "СК начал проверку после гибели ребенка в драке в школе Забайкалья",
+      "link": "https://www.rbc.ru/society/27/12/2026/6b30ae1eae515b8851cb073a",
+      "category": "происшествия",
+      "posted_at": "2026-12-28T04:01:31.039229+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040907+00:00"
+      "last_ok": "2026-12-28T04:01:23.369400+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040920+00:00"
+      "last_ok": "2026-12-28T04:01:23.369413+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040923+00:00"
+      "last_ok": "2026-12-28T04:01:23.369435+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040926+00:00"
+      "last_ok": "2026-12-28T04:01:23.369438+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040928+00:00"
+      "last_ok": "2026-12-28T04:01:23.369440+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-27T20:31:15.040930+00:00"
+      "last_ok": "2026-12-28T04:01:23.369442+00:00"
     }
   },
   "failed": {}
