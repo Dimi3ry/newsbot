@@ -3991,32 +3991,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Удары США по Кубе. Реакция Москвы и Гаваны. Встреча Фицо и Путина",
+      "link": "https://www.rbc.ru/tv/28/12/2026/6b3245486273cd14760cbd37",
+      "category": "политика",
+      "posted_at": "2026-12-28T12:31:29.119379+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511022+00:00"
+      "last_ok": "2026-12-28T12:31:13.955763+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511034+00:00"
+      "last_ok": "2026-12-28T12:31:13.955776+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511037+00:00"
+      "last_ok": "2026-12-28T12:31:13.955780+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511040+00:00"
+      "last_ok": "2026-12-28T12:31:13.955782+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511042+00:00"
+      "last_ok": "2026-12-28T12:31:13.955785+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T12:01:21.511044+00:00"
+      "last_ok": "2026-12-28T12:31:13.955787+00:00"
     }
   },
   "failed": {}
