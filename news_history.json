@@ -3919,32 +3919,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Выборы в США, скандал в Nvidia и GTA VI: итоги ноября 2026 года",
+      "link": "https://www.rbc.ru/radio/28/12/2026/6b3226538e374d29e6991f33",
+      "category": "политика",
+      "posted_at": "2026-12-28T09:31:39.376698+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483414+00:00"
+      "last_ok": "2026-12-28T09:31:16.544117+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483426+00:00"
+      "last_ok": "2026-12-28T09:31:16.544129+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483429+00:00"
+      "last_ok": "2026-12-28T09:31:16.544132+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483431+00:00"
+      "last_ok": "2026-12-28T09:31:16.544135+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483433+00:00"
+      "last_ok": "2026-12-28T09:31:16.544137+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T09:01:25.483435+00:00"
+      "last_ok": "2026-12-28T09:31:16.544139+00:00"
     }
   },
   "failed": {}
