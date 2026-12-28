@@ -4135,32 +4135,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин подписал закон об обработке персональных данных осужденных без их согласия",
+      "link": "https://tass.ru/obschestvo/28462019",
+      "category": "политика",
+      "posted_at": "2026-12-28T18:31:27.160376+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219176+00:00"
+      "last_ok": "2026-12-28T18:31:17.740737+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219190+00:00"
+      "last_ok": "2026-12-28T18:31:17.740748+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219193+00:00"
+      "last_ok": "2026-12-28T18:31:17.740751+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219196+00:00"
+      "last_ok": "2026-12-28T18:31:17.740753+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219198+00:00"
+      "last_ok": "2026-12-28T18:31:17.740755+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:01:29.219200+00:00"
+      "last_ok": "2026-12-28T18:31:17.740757+00:00"
     }
   },
   "failed": {}
