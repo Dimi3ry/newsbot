@@ -4147,32 +4147,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин подписал закон о совершенствовании регулирования ОЭЗ",
+      "link": "https://tass.ru/ekonomika/28462075",
+      "category": "политика",
+      "posted_at": "2026-12-28T19:01:49.487427+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740737+00:00"
+      "last_ok": "2026-12-28T19:01:41.963345+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740748+00:00"
+      "last_ok": "2026-12-28T19:01:41.963358+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740751+00:00"
+      "last_ok": "2026-12-28T19:01:41.963361+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740753+00:00"
+      "last_ok": "2026-12-28T19:01:41.963364+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740755+00:00"
+      "last_ok": "2026-12-28T19:01:41.963366+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T18:31:17.740757+00:00"
+      "last_ok": "2026-12-28T19:01:41.963368+00:00"
     }
   },
   "failed": {}
