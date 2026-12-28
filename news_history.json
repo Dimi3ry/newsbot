@@ -4051,32 +4051,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Фицо пообещал содействовать скорейшей встрече ЕС и РФ по Украине",
+      "link": "https://www.kommersant.ru/doc/9225899",
+      "category": "политика",
+      "posted_at": "2026-12-28T15:01:36.116985+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223915+00:00"
+      "last_ok": "2026-12-28T15:01:26.445661+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223927+00:00"
+      "last_ok": "2026-12-28T15:01:26.445676+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223929+00:00"
+      "last_ok": "2026-12-28T15:01:26.445679+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223931+00:00"
+      "last_ok": "2026-12-28T15:01:26.445681+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223933+00:00"
+      "last_ok": "2026-12-28T15:01:26.445684+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T14:31:17.223935+00:00"
+      "last_ok": "2026-12-28T15:01:26.445686+00:00"
     }
   },
   "failed": {}
