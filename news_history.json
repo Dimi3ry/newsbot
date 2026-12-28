@@ -4183,32 +4183,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Путин подписал закон о бесплатных прививках от ВПЧ",
+      "link": "https://www.rbc.ru/rbcfreenews/69537bb79a794750e6e42484",
+      "category": "политика",
+      "posted_at": "2026-12-28T20:31:25.756256+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:01:46.593722+00:00"
+      "last_ok": "2026-12-28T20:31:16.204461+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:01:46.593735+00:00"
+      "last_ok": "2026-12-28T20:31:16.204471+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:01:46.593737+00:00"
+      "last_ok": "2026-12-28T20:31:16.204474+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-28T19:31:13.808803+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-28T20:31:16.204476+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:01:46.593740+00:00"
+      "last_ok": "2026-12-28T20:31:16.204478+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:01:46.593742+00:00"
+      "last_ok": "2026-12-28T20:31:16.204480+00:00"
     }
   },
   "failed": {}
