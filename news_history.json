@@ -4471,32 +4471,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин в разговоре с главой Кубы дал принципиальную оценку силовой акции США",
+      "link": "https://www.interfax.ru/russia/1139642",
+      "category": "политика",
+      "posted_at": "2026-12-29T15:32:56.182531+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:01:29.811152+00:00"
+      "last_ok": "2026-12-29T15:32:41.247434+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:01:29.811164+00:00"
+      "last_ok": "2026-12-29T15:32:41.247447+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T15:01:29.811167+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T15:01:29.811170+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:01:29.811173+00:00"
+      "last_ok": "2026-12-29T15:32:41.247450+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:01:29.811175+00:00"
+      "last_ok": "2026-12-29T15:32:41.247451+00:00"
     }
   },
   "failed": {}
