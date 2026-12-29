@@ -4339,32 +4339,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "ЦБ почти в 3,5 раза нарастит продажи валюты без учета бюджетного правила",
+      "link": "https://www.rbc.ru/quote/01/12/2026/6b0ec2b0e92e796d35a37912",
+      "category": "экономика",
+      "posted_at": "2026-12-29T10:01:32.002133+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904278+00:00"
+      "last_ok": "2026-12-29T10:01:21.927296+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904292+00:00"
+      "last_ok": "2026-12-29T10:01:21.927310+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904294+00:00"
+      "last_ok": "2026-12-29T10:01:21.927313+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904297+00:00"
+      "last_ok": "2026-12-29T10:01:21.927315+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904299+00:00"
+      "last_ok": "2026-12-29T10:01:21.927317+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:31:20.904300+00:00"
+      "last_ok": "2026-12-29T10:01:21.927319+00:00"
     }
   },
   "failed": {}
