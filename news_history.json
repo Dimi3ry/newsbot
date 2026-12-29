@@ -4327,32 +4327,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин и Фицо на переговорах обсудили тему поставок газа в Словакию",
+      "link": "https://ria.ru/20261229/peskov-2142153856.html",
+      "category": "политика",
+      "posted_at": "2026-12-29T09:31:33.178044+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:01:36.895295+00:00"
+      "last_ok": "2026-12-29T09:31:20.904278+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T08:31:17.354606+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T09:31:20.904292+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:01:36.895310+00:00"
+      "last_ok": "2026-12-29T09:31:20.904294+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:01:36.895313+00:00"
+      "last_ok": "2026-12-29T09:31:20.904297+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:01:36.895316+00:00"
+      "last_ok": "2026-12-29T09:31:20.904299+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T09:01:36.895318+00:00"
+      "last_ok": "2026-12-29T09:31:20.904300+00:00"
     }
   },
   "failed": {}
