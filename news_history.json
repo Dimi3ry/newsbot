@@ -4195,32 +4195,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Галузин: диалог России и США служит движущей силой в переговорах по Украине",
+      "link": "https://www.kommersant.ru/doc/9226047",
+      "category": "политика",
+      "posted_at": "2026-12-29T04:02:10.027974+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:31:16.204461+00:00"
+      "last_ok": "2026-12-29T04:01:56.102845+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:31:16.204471+00:00"
+      "last_ok": "2026-12-29T04:01:56.102857+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:31:16.204474+00:00"
+      "last_ok": "2026-12-29T04:01:56.102859+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-28T20:31:16.204476+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:31:16.204478+00:00"
+      "last_ok": "2026-12-29T04:01:56.102862+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-28T20:31:16.204480+00:00"
+      "last_ok": "2026-12-29T04:01:56.102863+00:00"
     }
   },
   "failed": {}
