@@ -4363,32 +4363,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин похвалил Госдуму за профессионализм при работе над бюджетом",
+      "link": "https://www.interfax.ru/russia/1139584",
+      "category": "политика",
+      "posted_at": "2026-12-29T11:01:39.137516+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551319+00:00"
+      "last_ok": "2026-12-29T11:01:29.969461+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551334+00:00"
+      "last_ok": "2026-12-29T11:01:29.969474+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551336+00:00"
+      "last_ok": "2026-12-29T11:01:29.969477+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551338+00:00"
+      "last_ok": "2026-12-29T11:01:29.969480+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551340+00:00"
+      "last_ok": "2026-12-29T11:01:29.969482+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T10:31:15.551342+00:00"
+      "last_ok": "2026-12-29T11:01:29.969484+00:00"
     }
   },
   "failed": {}
