@@ -4219,32 +4219,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Путин разрешил применять боевое оружие для охраны предприятий",
+      "link": "https://lenta.ru/news/2026/12/29/putin-razreshil-primenyat-boevoe-oruzhie-dlya-ohrany-predpriyatiy/",
+      "category": "политика",
+      "posted_at": "2026-12-29T05:01:31.484329+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041760+00:00"
+      "last_ok": "2026-12-29T05:01:22.098909+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041771+00:00"
+      "last_ok": "2026-12-29T05:01:22.098937+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041774+00:00"
+      "last_ok": "2026-12-29T05:01:22.098941+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041777+00:00"
+      "last_ok": "2026-12-29T05:01:22.098944+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041779+00:00"
+      "last_ok": "2026-12-29T05:01:22.098947+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T04:31:26.041781+00:00"
+      "last_ok": "2026-12-29T05:01:22.098949+00:00"
     }
   },
   "failed": {}
