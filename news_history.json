@@ -4447,32 +4447,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Минфин заложил в бюджет следующего года ключевую ставку в 13 процентов",
+      "link": "https://ria.ru/20261229/minfin-2142268854.html",
+      "category": "экономика",
+      "posted_at": "2026-12-29T14:31:27.689672+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159183+00:00"
+      "last_ok": "2026-12-29T14:31:16.274824+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159205+00:00"
+      "last_ok": "2026-12-29T14:31:16.274839+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159208+00:00"
+      "last_ok": "2026-12-29T14:31:16.274842+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159211+00:00"
+      "last_ok": "2026-12-29T14:31:16.274844+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159213+00:00"
+      "last_ok": "2026-12-29T14:31:16.274845+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:01:20.159214+00:00"
+      "last_ok": "2026-12-29T14:31:16.274847+00:00"
     }
   },
   "failed": {}
