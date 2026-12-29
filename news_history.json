@@ -4279,32 +4279,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "В ВТБ допустили сохранение ставки 14% на весь 2027 год",
+      "link": "https://www.rbc.ru/rbcfreenews/6b253771f6c8dd389ab7c71a",
+      "category": "экономика",
+      "posted_at": "2026-12-29T07:31:30.701304+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351250+00:00"
+      "last_ok": "2026-12-29T07:31:16.923058+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351261+00:00"
+      "last_ok": "2026-12-29T07:31:16.923074+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351263+00:00"
+      "last_ok": "2026-12-29T07:31:16.923077+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351264+00:00"
+      "last_ok": "2026-12-29T07:31:16.923079+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351266+00:00"
+      "last_ok": "2026-12-29T07:31:16.923080+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T07:01:19.351267+00:00"
+      "last_ok": "2026-12-29T07:31:16.923082+00:00"
     }
   },
   "failed": {}
