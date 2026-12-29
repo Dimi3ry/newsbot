@@ -4543,32 +4543,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Путин подписал законы о ПДС, рекламе и майнинге",
+      "link": "https://www.rbc.ru/tv/29/12/2026/6b33ef49b1a2c6eefa0f9db3",
+      "category": "экономика",
+      "posted_at": "2026-12-29T18:31:32.165648+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T18:02:12.746538+00:00"
+      "last_ok": "2026-12-29T18:31:15.952491+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T18:02:12.746553+00:00"
+      "last_ok": "2026-12-29T18:31:15.952504+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T17:31:17.807540+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T18:31:15.952506+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T17:31:17.807542+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T18:31:15.952508+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T18:02:12.746557+00:00"
+      "last_ok": "2026-12-29T18:31:15.952510+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T18:02:12.746559+00:00"
+      "last_ok": "2026-12-29T18:31:15.952512+00:00"
     }
   },
   "failed": {}
