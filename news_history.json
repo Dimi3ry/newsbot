@@ -4375,32 +4375,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Получивший выговор после прямой линии Путина саратовский министр лишился поста",
+      "link": "https://www.kommersant.ru/doc/9226482",
+      "category": "политика",
+      "posted_at": "2026-12-29T11:32:45.575911+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:01:29.969461+00:00"
+      "last_ok": "2026-12-29T11:32:37.001128+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:01:29.969474+00:00"
+      "last_ok": "2026-12-29T11:32:37.001141+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T11:01:29.969477+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T11:01:29.969480+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:01:29.969482+00:00"
+      "last_ok": "2026-12-29T11:32:37.001146+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:01:29.969484+00:00"
+      "last_ok": "2026-12-29T11:32:37.001148+00:00"
     }
   },
   "failed": {}
