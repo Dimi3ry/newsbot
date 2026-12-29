@@ -4567,32 +4567,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Камеруне боевики убили 12 военных",
+      "link": "https://tass.ru/proisshestviya/28465463",
+      "category": "происшествия",
+      "posted_at": "2026-12-29T19:31:26.708743+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899086+00:00"
+      "last_ok": "2026-12-29T19:31:18.721557+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899099+00:00"
+      "last_ok": "2026-12-29T19:31:18.721569+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899102+00:00"
+      "last_ok": "2026-12-29T19:31:18.721572+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899104+00:00"
+      "last_ok": "2026-12-29T19:31:18.721574+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899106+00:00"
+      "last_ok": "2026-12-29T19:31:18.721576+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T19:01:26.899128+00:00"
+      "last_ok": "2026-12-29T19:31:18.721578+00:00"
     }
   },
   "failed": {}
