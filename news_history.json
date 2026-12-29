@@ -4459,32 +4459,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин созвонился с президентом Кубы",
+      "link": "https://tass.ru/politika/28464851",
+      "category": "политика",
+      "posted_at": "2026-12-29T15:01:38.840328+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274824+00:00"
+      "last_ok": "2026-12-29T15:01:29.811152+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274839+00:00"
+      "last_ok": "2026-12-29T15:01:29.811164+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274842+00:00"
+      "last_ok": "2026-12-29T15:01:29.811167+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274844+00:00"
+      "last_ok": "2026-12-29T15:01:29.811170+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274845+00:00"
+      "last_ok": "2026-12-29T15:01:29.811173+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T14:31:16.274847+00:00"
+      "last_ok": "2026-12-29T15:01:29.811175+00:00"
     }
   },
   "failed": {}
