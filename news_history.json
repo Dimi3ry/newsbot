@@ -4423,32 +4423,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Конституционный суд РФ за пять лет поступило порядка 60 тыс. жалоб",
+      "link": "https://tass.ru/obschestvo/28464433",
+      "category": "экономика",
+      "posted_at": "2026-12-29T13:31:27.874181+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795200+00:00"
+      "last_ok": "2026-12-29T13:31:18.081888+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795222+00:00"
+      "last_ok": "2026-12-29T13:31:18.081900+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795225+00:00"
+      "last_ok": "2026-12-29T13:31:18.081903+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795227+00:00"
+      "last_ok": "2026-12-29T13:31:18.081905+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795229+00:00"
+      "last_ok": "2026-12-29T13:31:18.081907+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:01:27.795231+00:00"
+      "last_ok": "2026-12-29T13:31:18.081909+00:00"
     }
   },
   "failed": {}
