@@ -4387,32 +4387,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Британия продлила исключение из санкций для «Сахалина-2»",
+      "link": "https://www.kommersant.ru/doc/9226541",
+      "category": "экономика",
+      "posted_at": "2026-12-29T12:01:38.911902+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:32:37.001128+00:00"
+      "last_ok": "2026-12-29T12:01:24.732072+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:32:37.001141+00:00"
+      "last_ok": "2026-12-29T12:01:24.732085+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T11:01:29.969477+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T12:01:24.732089+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T11:01:29.969480+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T12:01:24.732091+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:32:37.001146+00:00"
+      "last_ok": "2026-12-29T12:01:24.732093+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T11:32:37.001148+00:00"
+      "last_ok": "2026-12-29T12:01:24.732095+00:00"
     }
   },
   "failed": {}
