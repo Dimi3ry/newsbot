@@ -4303,32 +4303,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Диверсификация больше не работает? Стратегия в акциях на 2027",
+      "link": "https://www.rbc.ru/tv/29/12/2026/6b33541bb1a2c6eefa0f9d37",
+      "category": "экономика",
+      "posted_at": "2026-12-29T08:31:31.691133+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069702+00:00"
+      "last_ok": "2026-12-29T08:31:17.354596+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069716+00:00"
+      "last_ok": "2026-12-29T08:31:17.354606+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069719+00:00"
+      "last_ok": "2026-12-29T08:31:17.354609+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069721+00:00"
+      "last_ok": "2026-12-29T08:31:17.354612+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069723+00:00"
+      "last_ok": "2026-12-29T08:31:17.354614+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:01:26.069725+00:00"
+      "last_ok": "2026-12-29T08:31:17.354616+00:00"
     }
   },
   "failed": {}
