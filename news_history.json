@@ -4435,32 +4435,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Госбанки Киргизии закрыли счета 381 компании с повышенными санкционными рисками",
+      "link": "https://www.interfax.ru/business/1139627",
+      "category": "экономика",
+      "posted_at": "2026-12-29T14:01:27.436140+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081888+00:00"
+      "last_ok": "2026-12-29T14:01:20.159183+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081900+00:00"
+      "last_ok": "2026-12-29T14:01:20.159205+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081903+00:00"
+      "last_ok": "2026-12-29T14:01:20.159208+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081905+00:00"
+      "last_ok": "2026-12-29T14:01:20.159211+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081907+00:00"
+      "last_ok": "2026-12-29T14:01:20.159213+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T13:31:18.081909+00:00"
+      "last_ok": "2026-12-29T14:01:20.159214+00:00"
     }
   },
   "failed": {}
