@@ -4315,32 +4315,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Суд изъял активы экс-председателей судов Ставрополья и Кубани на 167 млрд руб.",
+      "link": "https://www.interfax.ru/russia/1139551",
+      "category": "политика",
+      "posted_at": "2026-12-29T09:01:44.113226+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:31:17.354596+00:00"
+      "last_ok": "2026-12-29T09:01:36.895295+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T08:31:17.354606+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:31:17.354609+00:00"
+      "last_ok": "2026-12-29T09:01:36.895310+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:31:17.354612+00:00"
+      "last_ok": "2026-12-29T09:01:36.895313+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:31:17.354614+00:00"
+      "last_ok": "2026-12-29T09:01:36.895316+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T08:31:17.354616+00:00"
+      "last_ok": "2026-12-29T09:01:36.895318+00:00"
     }
   },
   "failed": {}
