@@ -4399,32 +4399,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "В Сербии допустили участие России в расследовании взрыва в Бариче",
+      "link": "https://www.rbc.ru/tv/20/12/2026/6b28c49bfb7949982e9f530e",
+      "category": "происшествия",
+      "posted_at": "2026-12-29T12:31:31.877726+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732072+00:00"
+      "last_ok": "2026-12-29T12:31:17.902900+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732085+00:00"
+      "last_ok": "2026-12-29T12:31:17.902916+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732089+00:00"
+      "last_ok": "2026-12-29T12:31:17.902919+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732091+00:00"
+      "last_ok": "2026-12-29T12:31:17.902921+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732093+00:00"
+      "last_ok": "2026-12-29T12:31:17.902922+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T12:01:24.732095+00:00"
+      "last_ok": "2026-12-29T12:31:17.902924+00:00"
     }
   },
   "failed": {}
