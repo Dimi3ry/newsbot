@@ -4231,32 +4231,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Кожемяко: на Чукотке семье погибшего участника СВО предоставят жилье в 2027 году",
+      "link": "https://tass.ru/obschestvo/28462881",
+      "category": "политика",
+      "posted_at": "2026-12-29T05:31:20.563836+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098909+00:00"
+      "last_ok": "2026-12-29T05:31:12.557903+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098937+00:00"
+      "last_ok": "2026-12-29T05:31:12.557915+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098941+00:00"
+      "last_ok": "2026-12-29T05:31:12.557918+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098944+00:00"
+      "last_ok": "2026-12-29T05:31:12.557921+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098947+00:00"
+      "last_ok": "2026-12-29T05:31:12.557923+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:01:22.098949+00:00"
+      "last_ok": "2026-12-29T05:31:12.557925+00:00"
     }
   },
   "failed": {}
