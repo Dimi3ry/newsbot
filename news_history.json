@@ -4531,32 +4531,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Что произошло за день: вторник, 29 декабря",
+      "link": "https://www.interfax.ru/russia/1139655",
+      "category": "политика",
+      "posted_at": "2026-12-29T18:02:28.081019+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T17:31:17.807520+00:00"
+      "last_ok": "2026-12-29T18:02:12.746538+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T17:31:17.807536+00:00"
+      "last_ok": "2026-12-29T18:02:12.746553+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T17:31:17.807540+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-29T17:31:17.807542+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T17:31:17.807545+00:00"
+      "last_ok": "2026-12-29T18:02:12.746557+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T17:31:17.807547+00:00"
+      "last_ok": "2026-12-29T18:02:12.746559+00:00"
     }
   },
   "failed": {}
