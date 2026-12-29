@@ -4483,32 +4483,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Финский политик высказался о разговоре Путина и Стубба",
+      "link": "https://ria.ru/20261229/putin-2142295249.html",
+      "category": "политика",
+      "posted_at": "2026-12-29T16:01:39.351350+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:32:41.247434+00:00"
+      "last_ok": "2026-12-29T16:01:26.333627+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:32:41.247447+00:00"
+      "last_ok": "2026-12-29T16:01:26.333640+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T15:01:29.811167+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T16:01:26.333642+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-29T15:01:29.811170+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-29T16:01:26.333644+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:32:41.247450+00:00"
+      "last_ok": "2026-12-29T16:01:26.333645+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T15:32:41.247451+00:00"
+      "last_ok": "2026-12-29T16:01:26.333646+00:00"
     }
   },
   "failed": {}
