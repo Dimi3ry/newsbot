@@ -4243,32 +4243,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Шохин объяснил, почему ключевая ставка в России вдвое выше инфляции",
+      "link": "https://ria.ru/20261229/shohin-2142095761.html",
+      "category": "экономика",
+      "posted_at": "2026-12-29T06:01:29.872599+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557903+00:00"
+      "last_ok": "2026-12-29T06:01:21.007173+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557915+00:00"
+      "last_ok": "2026-12-29T06:01:21.007190+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557918+00:00"
+      "last_ok": "2026-12-29T06:01:21.007192+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557921+00:00"
+      "last_ok": "2026-12-29T06:01:21.007195+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557923+00:00"
+      "last_ok": "2026-12-29T06:01:21.007197+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T05:31:12.557925+00:00"
+      "last_ok": "2026-12-29T06:01:21.007198+00:00"
     }
   },
   "failed": {}
