@@ -4255,32 +4255,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "С 1 февраля 2027 года в России проиндексируют 40 соцвыплат",
+      "link": "https://www.kommersant.ru/doc/9226105",
+      "category": "политика",
+      "posted_at": "2026-12-29T06:31:27.143647+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007173+00:00"
+      "last_ok": "2026-12-29T06:31:16.322515+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007190+00:00"
+      "last_ok": "2026-12-29T06:31:16.322532+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007192+00:00"
+      "last_ok": "2026-12-29T06:31:16.322536+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007195+00:00"
+      "last_ok": "2026-12-29T06:31:16.322538+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007197+00:00"
+      "last_ok": "2026-12-29T06:31:16.322540+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T06:01:21.007198+00:00"
+      "last_ok": "2026-12-29T06:31:16.322543+00:00"
     }
   },
   "failed": {}
