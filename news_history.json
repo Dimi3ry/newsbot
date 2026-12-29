@@ -4507,32 +4507,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Президент Кубы поблагодарил Путина за поддержку республики после агрессии США",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28465171",
+      "category": "политика",
+      "posted_at": "2026-12-29T17:01:45.527083+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212044+00:00"
+      "last_ok": "2026-12-29T17:01:34.737137+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212056+00:00"
+      "last_ok": "2026-12-29T17:01:34.737151+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212059+00:00"
+      "last_ok": "2026-12-29T17:01:34.737155+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212062+00:00"
+      "last_ok": "2026-12-29T17:01:34.737157+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212064+00:00"
+      "last_ok": "2026-12-29T17:01:34.737160+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T16:31:20.212066+00:00"
+      "last_ok": "2026-12-29T17:01:34.737163+00:00"
     }
   },
   "failed": {}
