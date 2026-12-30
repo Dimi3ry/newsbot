@@ -4975,32 +4975,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Шесть сотрудников ЗАЭС пострадали при атаке на автобус «Росатома»",
+      "link": "https://www.kommersant.ru/doc/9227452",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T19:31:23.484564+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066587+00:00"
+      "last_ok": "2026-12-30T19:31:14.192314+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066599+00:00"
+      "last_ok": "2026-12-30T19:31:14.192323+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066603+00:00"
+      "last_ok": "2026-12-30T19:31:14.192325+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066605+00:00"
+      "last_ok": "2026-12-30T19:31:14.192327+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066607+00:00"
+      "last_ok": "2026-12-30T19:31:14.192329+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:01:25.066608+00:00"
+      "last_ok": "2026-12-30T19:31:14.192330+00:00"
     }
   },
   "failed": {}
