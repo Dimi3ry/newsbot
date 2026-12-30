@@ -4879,32 +4879,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин и Трамп дали позитивную оценку переговорам в Китае, сообщил Ушаков",
+      "link": "https://ria.ru/20261230/peregovory-2142591788.html",
+      "category": "политика",
+      "posted_at": "2026-12-30T15:31:30.857708+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.596987+00:00"
+      "last_ok": "2026-12-30T15:31:19.146579+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.597007+00:00"
+      "last_ok": "2026-12-30T15:31:19.146591+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.597011+00:00"
+      "last_ok": "2026-12-30T15:31:19.146593+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.597013+00:00"
+      "last_ok": "2026-12-30T15:31:19.146595+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.597015+00:00"
+      "last_ok": "2026-12-30T15:31:19.146597+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T15:01:29.597018+00:00"
+      "last_ok": "2026-12-30T15:31:19.146598+00:00"
     }
   },
   "failed": {}
