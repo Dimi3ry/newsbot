@@ -4771,32 +4771,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В ЛНР в результате атак за сутки погибли двое и шестеро ранены",
+      "link": "https://www.interfax.ru/russia/1139802",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T11:01:35.072318+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082978+00:00"
+      "last_ok": "2026-12-30T11:01:26.880753+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082991+00:00"
+      "last_ok": "2026-12-30T11:01:26.880763+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082994+00:00"
+      "last_ok": "2026-12-30T11:01:26.880766+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082996+00:00"
+      "last_ok": "2026-12-30T11:01:26.880768+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082997+00:00"
+      "last_ok": "2026-12-30T11:01:26.880771+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:31:16.082999+00:00"
+      "last_ok": "2026-12-30T11:01:26.880773+00:00"
     }
   },
   "failed": {}
