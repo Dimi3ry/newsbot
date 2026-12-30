@@ -4651,32 +4651,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Силы ПВО за ночь сбили над Россией 69 БПЛА",
+      "link": "https://www.kommersant.ru/doc/9226901",
+      "category": "общество",
+      "posted_at": "2026-12-30T06:01:33.869522+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522405+00:00"
+      "last_ok": "2026-12-30T06:01:24.293019+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522423+00:00"
+      "last_ok": "2026-12-30T06:01:24.293030+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522426+00:00"
+      "last_ok": "2026-12-30T06:01:24.293033+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522429+00:00"
+      "last_ok": "2026-12-30T06:01:24.293035+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522431+00:00"
+      "last_ok": "2026-12-30T06:01:24.293038+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T05:31:20.522433+00:00"
+      "last_ok": "2026-12-30T06:01:24.293040+00:00"
     }
   },
   "failed": {}
