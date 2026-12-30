@@ -4903,32 +4903,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Число погибших при атаке на Льгов выросло до 15",
+      "link": "https://www.rbc.ru/politics/30/12/2026/6b352c5bf3358681218658e0",
+      "category": "политика",
+      "posted_at": "2026-12-30T16:31:28.427620+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424501+00:00"
+      "last_ok": "2026-12-30T16:31:15.326975+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424513+00:00"
+      "last_ok": "2026-12-30T16:31:15.327013+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424516+00:00"
+      "last_ok": "2026-12-30T16:31:15.327015+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424518+00:00"
+      "last_ok": "2026-12-30T16:31:15.327017+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424520+00:00"
+      "last_ok": "2026-12-30T16:31:15.327019+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:01:22.424521+00:00"
+      "last_ok": "2026-12-30T16:31:15.327020+00:00"
     }
   },
   "failed": {}
