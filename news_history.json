@@ -4819,32 +4819,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Сторонники ужесточения ДКП в декабре предлагали повысить ставку ЦБ до 15-16%",
+      "link": "https://www.interfax.ru/business/1139827",
+      "category": "экономика",
+      "posted_at": "2026-12-30T13:01:34.281398+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974106+00:00"
+      "last_ok": "2026-12-30T13:01:26.430438+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974117+00:00"
+      "last_ok": "2026-12-30T13:01:26.430456+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974120+00:00"
+      "last_ok": "2026-12-30T13:01:26.430460+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974122+00:00"
+      "last_ok": "2026-12-30T13:01:26.430463+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974124+00:00"
+      "last_ok": "2026-12-30T13:01:26.430465+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T12:31:22.974125+00:00"
+      "last_ok": "2026-12-30T13:01:26.430468+00:00"
     }
   },
   "failed": {}
