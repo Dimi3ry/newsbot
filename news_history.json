@@ -4915,32 +4915,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин и Трамп договорились о новом раунде переговоров по Украине в январе",
+      "link": "https://www.kommersant.ru/doc/9227401",
+      "category": "политика",
+      "posted_at": "2026-12-30T17:01:37.905350+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.326975+00:00"
+      "last_ok": "2026-12-30T17:01:26.839281+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.327013+00:00"
+      "last_ok": "2026-12-30T17:01:26.839292+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.327015+00:00"
+      "last_ok": "2026-12-30T17:01:26.839296+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.327017+00:00"
+      "last_ok": "2026-12-30T17:01:26.839298+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.327019+00:00"
+      "last_ok": "2026-12-30T17:01:26.839301+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T16:31:15.327020+00:00"
+      "last_ok": "2026-12-30T17:01:26.839303+00:00"
     }
   },
   "failed": {}
