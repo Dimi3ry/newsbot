@@ -4747,32 +4747,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Силуанов рассказал, кого затронет налог на доход по вкладам",
+      "link": "https://www.rbc.ru/quote/25/12/2026/6b2d3125c468813ebd23c9e2",
+      "category": "экономика",
+      "posted_at": "2026-12-30T10:01:37.729115+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699584+00:00"
+      "last_ok": "2026-12-30T10:01:26.773020+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699595+00:00"
+      "last_ok": "2026-12-30T10:01:26.773035+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699598+00:00"
+      "last_ok": "2026-12-30T10:01:26.773039+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699601+00:00"
+      "last_ok": "2026-12-30T10:01:26.773042+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699603+00:00"
+      "last_ok": "2026-12-30T10:01:26.773045+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T09:31:19.699605+00:00"
+      "last_ok": "2026-12-30T10:01:26.773047+00:00"
     }
   },
   "failed": {}
