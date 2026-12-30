@@ -4987,32 +4987,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "От атак ВСУ в Белгородской области погибли два человека",
+      "link": "https://ria.ru/20261230/ataki-2142626858.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T20:01:36.413805+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192314+00:00"
+      "last_ok": "2026-12-30T20:01:26.676974+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192323+00:00"
+      "last_ok": "2026-12-30T20:01:26.676987+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192325+00:00"
+      "last_ok": "2026-12-30T20:01:26.676990+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192327+00:00"
+      "last_ok": "2026-12-30T20:01:26.676991+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192329+00:00"
+      "last_ok": "2026-12-30T20:01:26.676993+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T19:31:14.192330+00:00"
+      "last_ok": "2026-12-30T20:01:26.676994+00:00"
     }
   },
   "failed": {}
