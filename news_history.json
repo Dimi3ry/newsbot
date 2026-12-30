@@ -4855,32 +4855,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "ЦБ допустил превышение прогноза по инфляции в 7,6% по итогам 2026 года",
+      "link": "https://www.kommersant.ru/doc/9227348",
+      "category": "экономика",
+      "posted_at": "2026-12-30T14:31:28.593310+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221651+00:00"
+      "last_ok": "2026-12-30T14:31:19.244377+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221663+00:00"
+      "last_ok": "2026-12-30T14:31:19.244387+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221665+00:00"
+      "last_ok": "2026-12-30T14:31:19.244391+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221667+00:00"
+      "last_ok": "2026-12-30T14:31:19.244393+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221668+00:00"
+      "last_ok": "2026-12-30T14:31:19.244396+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:01:21.221670+00:00"
+      "last_ok": "2026-12-30T14:31:19.244398+00:00"
     }
   },
   "failed": {}
