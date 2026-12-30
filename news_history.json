@@ -4963,32 +4963,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Обмен пленными. Разговор Путина и Трампа. Главное за день",
+      "link": "https://www.rbc.ru/tv/30/12/2026/6b354910b1a2c6eefa0f9e73",
+      "category": "политика",
+      "posted_at": "2026-12-30T19:01:41.781250+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:31:41.772689+00:00"
+      "last_ok": "2026-12-30T19:01:25.066587+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:31:41.772701+00:00"
+      "last_ok": "2026-12-30T19:01:25.066599+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:31:41.772703+00:00"
+      "last_ok": "2026-12-30T19:01:25.066603+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-30T18:01:20.379952+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-30T19:01:25.066605+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:31:41.772705+00:00"
+      "last_ok": "2026-12-30T19:01:25.066607+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:31:41.772707+00:00"
+      "last_ok": "2026-12-30T19:01:25.066608+00:00"
     }
   },
   "failed": {}
