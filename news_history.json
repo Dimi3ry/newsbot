@@ -4867,32 +4867,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Ведев на примере курицы объяснил, почему ставка ЦБ не влияет на продукты",
+      "link": "https://www.rbc.ru/finances/01/12/2026/6b0e7d680509cf11bee09048",
+      "category": "экономика",
+      "posted_at": "2026-12-30T15:01:41.105391+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244377+00:00"
+      "last_ok": "2026-12-30T15:01:29.596987+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244387+00:00"
+      "last_ok": "2026-12-30T15:01:29.597007+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244391+00:00"
+      "last_ok": "2026-12-30T15:01:29.597011+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244393+00:00"
+      "last_ok": "2026-12-30T15:01:29.597013+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244396+00:00"
+      "last_ok": "2026-12-30T15:01:29.597015+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T14:31:19.244398+00:00"
+      "last_ok": "2026-12-30T15:01:29.597018+00:00"
     }
   },
   "failed": {}
