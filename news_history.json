@@ -4783,32 +4783,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "СК сообщил о завершении расследования дела о теракте в Старобельске",
+      "link": "https://www.rbc.ru/rbcfreenews/6b34e561fef0aae90af8f781",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T11:31:24.757172+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880753+00:00"
+      "last_ok": "2026-12-30T11:31:11.941690+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880763+00:00"
+      "last_ok": "2026-12-30T11:31:11.941707+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880766+00:00"
+      "last_ok": "2026-12-30T11:31:11.941711+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880768+00:00"
+      "last_ok": "2026-12-30T11:31:11.941714+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880771+00:00"
+      "last_ok": "2026-12-30T11:31:11.941716+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T11:01:26.880773+00:00"
+      "last_ok": "2026-12-30T11:31:11.941719+00:00"
     }
   },
   "failed": {}
