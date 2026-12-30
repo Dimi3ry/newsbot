@@ -4759,32 +4759,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В курском Льгове десять человек погибли при атаке ВСУ",
+      "link": "https://ria.ru/20261230/khinshteyn-2142442723.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T10:31:25.688680+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773020+00:00"
+      "last_ok": "2026-12-30T10:31:16.082978+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773035+00:00"
+      "last_ok": "2026-12-30T10:31:16.082991+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773039+00:00"
+      "last_ok": "2026-12-30T10:31:16.082994+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773042+00:00"
+      "last_ok": "2026-12-30T10:31:16.082996+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773045+00:00"
+      "last_ok": "2026-12-30T10:31:16.082997+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T10:01:26.773047+00:00"
+      "last_ok": "2026-12-30T10:31:16.082999+00:00"
     }
   },
   "failed": {}
