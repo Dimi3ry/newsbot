@@ -4831,32 +4831,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Брянском селе в результате атаки БПЛА погибли двое",
+      "link": "https://www.interfax.ru/russia/1139825",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T13:32:05.107936+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T13:01:26.430438+00:00"
+      "last_ok": "2026-12-30T13:31:53.408309+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T13:01:26.430456+00:00"
+      "last_ok": "2026-12-30T13:31:53.408322+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-30T13:01:26.430460+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-30T13:01:26.430463+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T13:01:26.430465+00:00"
+      "last_ok": "2026-12-30T13:31:53.408326+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T13:01:26.430468+00:00"
+      "last_ok": "2026-12-30T13:31:53.408328+00:00"
     }
   },
   "failed": {}
