@@ -4603,32 +4603,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Двое детей и пожилая женщина погибли при пожаре в Хабаровском крае",
+      "link": "https://www.interfax.ru/russia/1139702",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T04:01:28.989381+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170873+00:00"
+      "last_ok": "2026-12-30T04:01:20.784362+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170885+00:00"
+      "last_ok": "2026-12-30T04:01:20.784373+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170888+00:00"
+      "last_ok": "2026-12-30T04:01:20.784376+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170891+00:00"
+      "last_ok": "2026-12-30T04:01:20.784379+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170893+00:00"
+      "last_ok": "2026-12-30T04:01:20.784381+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-29T20:31:13.170895+00:00"
+      "last_ok": "2026-12-30T04:01:20.784383+00:00"
     }
   },
   "failed": {}
