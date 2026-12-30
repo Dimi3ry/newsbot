@@ -4723,32 +4723,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Врачи рассказали о состоянии женщины, чьи дети погибли при пожаре в Тюмени",
+      "link": "https://ria.ru/20261230/sostojanie-2142411827.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T09:01:38.747946+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874561+00:00"
+      "last_ok": "2026-12-30T09:01:29.079551+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874573+00:00"
+      "last_ok": "2026-12-30T09:01:29.079565+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874575+00:00"
+      "last_ok": "2026-12-30T09:01:29.079568+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874578+00:00"
+      "last_ok": "2026-12-30T09:01:29.079570+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874580+00:00"
+      "last_ok": "2026-12-30T09:01:29.079572+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:31:16.874583+00:00"
+      "last_ok": "2026-12-30T09:01:29.079575+00:00"
     }
   },
   "failed": {}
