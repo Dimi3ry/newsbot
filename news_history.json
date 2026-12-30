@@ -4951,32 +4951,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Украинские СМИ сообщили о новых взрывах в подконтрольном ВСУ Запорожье",
+      "link": "https://ria.ru/20261230/ukraina-2142619438.html",
+      "category": "происшествия",
+      "posted_at": "2026-12-30T18:31:55.901470+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:01:20.379932+00:00"
+      "last_ok": "2026-12-30T18:31:41.772689+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:01:20.379946+00:00"
+      "last_ok": "2026-12-30T18:31:41.772701+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:01:20.379949+00:00"
+      "last_ok": "2026-12-30T18:31:41.772703+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-30T18:01:20.379952+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:01:20.379954+00:00"
+      "last_ok": "2026-12-30T18:31:41.772705+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T18:01:20.379956+00:00"
+      "last_ok": "2026-12-30T18:31:41.772707+00:00"
     }
   },
   "failed": {}
