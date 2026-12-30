@@ -4711,32 +4711,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Буданов заявил о возможности «внезапного мира» на Украине",
+      "link": "https://www.rbc.ru/politics/25/12/2026/6b2e8c6f2e91eebf5562af81",
+      "category": "политика",
+      "posted_at": "2026-12-30T08:31:30.631848+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680241+00:00"
+      "last_ok": "2026-12-30T08:31:16.874561+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680252+00:00"
+      "last_ok": "2026-12-30T08:31:16.874573+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680256+00:00"
+      "last_ok": "2026-12-30T08:31:16.874575+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680258+00:00"
+      "last_ok": "2026-12-30T08:31:16.874578+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680260+00:00"
+      "last_ok": "2026-12-30T08:31:16.874580+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T08:01:31.680262+00:00"
+      "last_ok": "2026-12-30T08:31:16.874583+00:00"
     }
   },
   "failed": {}
