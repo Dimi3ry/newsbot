@@ -4687,32 +4687,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Белгородской области при атаках ВСУ погиб человек, девять пострадали",
+      "link": "https://www.kommersant.ru/doc/9226968",
+      "category": "политика",
+      "posted_at": "2026-12-30T07:31:51.677373+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T07:01:26.294714+00:00"
+      "last_ok": "2026-12-30T07:31:41.773963+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T07:01:26.294730+00:00"
+      "last_ok": "2026-12-30T07:31:41.773976+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T07:01:26.294733+00:00"
+      "last_ok": "2026-12-30T07:31:41.773978+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-30T07:01:26.294735+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T07:01:26.294737+00:00"
+      "last_ok": "2026-12-30T07:31:41.773981+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T07:01:26.294739+00:00"
+      "last_ok": "2026-12-30T07:31:41.773983+00:00"
     }
   },
   "failed": {}
