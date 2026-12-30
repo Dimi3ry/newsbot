@@ -4927,32 +4927,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Начальник управления МВД погиб при ударе по Льгову в Курской области",
+      "link": "https://www.rbc.ru/rbcfreenews/6b34e566cd72ecada17bee35",
+      "category": "политика",
+      "posted_at": "2026-12-30T17:31:47.878659+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839281+00:00"
+      "last_ok": "2026-12-30T17:31:27.542260+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839292+00:00"
+      "last_ok": "2026-12-30T17:31:27.542271+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839296+00:00"
+      "last_ok": "2026-12-30T17:31:27.542274+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839298+00:00"
+      "last_ok": "2026-12-30T17:31:27.542277+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839301+00:00"
+      "last_ok": "2026-12-30T17:31:27.542280+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T17:01:26.839303+00:00"
+      "last_ok": "2026-12-30T17:31:27.542282+00:00"
     }
   },
   "failed": {}
