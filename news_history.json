@@ -4627,32 +4627,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "РБК х Сергей Чемезов: «Сказ о Ростехславе, Ставке и лиходее Санкции»",
+      "link": "https://www.rbc.ru/tv/30/12/2026/6b2cc9338e250747bdae7e54",
+      "category": "экономика",
+      "posted_at": "2026-12-30T05:01:41.989546+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T04:32:02.844752+00:00"
+      "last_ok": "2026-12-30T05:01:26.215272+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T04:32:02.844763+00:00"
+      "last_ok": "2026-12-30T05:01:26.215284+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-30T04:01:20.784376+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-30T05:01:26.215287+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-30T04:01:20.784379+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-30T05:01:26.215289+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T04:32:02.844767+00:00"
+      "last_ok": "2026-12-30T05:01:26.215290+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T04:32:02.844769+00:00"
+      "last_ok": "2026-12-30T05:01:26.215292+00:00"
     }
   },
   "failed": {}
