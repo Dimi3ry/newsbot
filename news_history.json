@@ -5143,32 +5143,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Белгородская область получила 2,1 млрд рублей на жилье для жителей приграничья",
+      "link": "https://www.interfax.ru/russia/1139941",
+      "category": "экономика",
+      "posted_at": "2026-12-31T09:31:20.867078+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208349+00:00"
+      "last_ok": "2026-12-31T09:31:11.073083+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208363+00:00"
+      "last_ok": "2026-12-31T09:31:11.073097+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208366+00:00"
+      "last_ok": "2026-12-31T09:31:11.073100+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208368+00:00"
+      "last_ok": "2026-12-31T09:31:11.073103+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208371+00:00"
+      "last_ok": "2026-12-31T09:31:11.073104+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:01:29.208373+00:00"
+      "last_ok": "2026-12-31T09:31:11.073106+00:00"
     }
   },
   "failed": {}
