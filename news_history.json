@@ -5323,32 +5323,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Путин создал комиссию по развитию экосистемы цифровой экономики",
+      "link": "https://tass.ru/ekonomika/28470197",
+      "category": "политика",
+      "posted_at": "2026-12-31T17:01:41.875337+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590759+00:00"
+      "last_ok": "2026-12-31T17:01:29.692439+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590771+00:00"
+      "last_ok": "2026-12-31T17:01:29.692454+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590774+00:00"
+      "last_ok": "2026-12-31T17:01:29.692457+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590777+00:00"
+      "last_ok": "2026-12-31T17:01:29.692459+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590779+00:00"
+      "last_ok": "2026-12-31T17:01:29.692460+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T16:31:10.590781+00:00"
+      "last_ok": "2026-12-31T17:01:29.692462+00:00"
     }
   },
   "failed": {}
