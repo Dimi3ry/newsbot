@@ -5335,32 +5335,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "В Курске создали стихийный мемориал в память о погибших во Льгове. Фото",
+      "link": "https://www.rbc.ru/rbcfreenews/6b30065b09067a154783e597",
+      "category": "политика",
+      "posted_at": "2026-12-31T17:31:30.563228+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692439+00:00"
+      "last_ok": "2026-12-31T17:31:18.042861+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692454+00:00"
+      "last_ok": "2026-12-31T17:31:18.042874+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692457+00:00"
+      "last_ok": "2026-12-31T17:31:18.042876+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692459+00:00"
+      "last_ok": "2026-12-31T17:31:18.042878+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692460+00:00"
+      "last_ok": "2026-12-31T17:31:18.042880+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T17:01:29.692462+00:00"
+      "last_ok": "2026-12-31T17:31:18.042882+00:00"
     }
   },
   "failed": {}
