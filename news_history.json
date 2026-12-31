@@ -5011,32 +5011,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Си Цзиньпин заявил о готовности к тесному контакту с Путиным в 2027 году",
+      "link": "https://www.interfax.ru/world/1139908",
+      "category": "политика",
+      "posted_at": "2026-12-31T04:01:40.890960+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694476+00:00"
+      "last_ok": "2026-12-31T04:01:24.391361+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694491+00:00"
+      "last_ok": "2026-12-31T04:01:24.391373+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694494+00:00"
+      "last_ok": "2026-12-31T04:01:24.391376+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694496+00:00"
+      "last_ok": "2026-12-31T04:01:24.391378+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694499+00:00"
+      "last_ok": "2026-12-31T04:01:24.391379+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-30T20:31:14.694501+00:00"
+      "last_ok": "2026-12-31T04:01:24.391381+00:00"
     }
   },
   "failed": {}
