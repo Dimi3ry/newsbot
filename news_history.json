@@ -5359,32 +5359,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин назначил нового председателя Верховного суда Дагестана",
+      "link": "https://ria.ru/20261231/putin-2142743679.html",
+      "category": "политика",
+      "posted_at": "2026-12-31T18:31:38.065944+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T18:03:15.218308+00:00"
+      "last_ok": "2026-12-31T18:31:24.154891+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T18:03:15.218320+00:00"
+      "last_ok": "2026-12-31T18:31:24.154902+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T17:31:18.042876+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T18:31:24.154905+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T17:31:18.042878+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T18:31:24.154907+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T17:31:18.042880+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T18:31:24.154909+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T18:03:15.218324+00:00"
+      "last_ok": "2026-12-31T18:31:24.154912+00:00"
     }
   },
   "failed": {}
