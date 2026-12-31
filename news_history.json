@@ -5299,32 +5299,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Стубб назвал условие для переговоров об архитектуре безопасности в Европе",
+      "link": "https://www.rbc.ru/politics/30/12/2026/6b34cec7821e065d68b99cbb",
+      "category": "политика",
+      "posted_at": "2026-12-31T16:01:39.393848+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912885+00:00"
+      "last_ok": "2026-12-31T16:01:25.970181+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912901+00:00"
+      "last_ok": "2026-12-31T16:01:25.970193+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912904+00:00"
+      "last_ok": "2026-12-31T16:01:25.970196+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912906+00:00"
+      "last_ok": "2026-12-31T16:01:25.970199+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912909+00:00"
+      "last_ok": "2026-12-31T16:01:25.970201+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T15:31:12.912911+00:00"
+      "last_ok": "2026-12-31T16:01:25.970203+00:00"
     }
   },
   "failed": {}
