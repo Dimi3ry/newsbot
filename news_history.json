@@ -5407,32 +5407,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Журналист раскритиковал Туска за выпады в адрес Путина",
+      "link": "https://lenta.ru/news/2027/01/01/zhurnalist-raskritikoval-tuska-za-vypady-v-adres-putina/",
+      "category": "политика",
+      "posted_at": "2026-12-31T20:31:28.317003+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411737+00:00"
+      "last_ok": "2026-12-31T20:31:14.764148+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411749+00:00"
+      "last_ok": "2026-12-31T20:31:14.764161+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411752+00:00"
+      "last_ok": "2026-12-31T20:31:14.764163+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411755+00:00"
+      "last_ok": "2026-12-31T20:31:14.764165+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411757+00:00"
+      "last_ok": "2026-12-31T20:31:14.764167+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:01:18.411759+00:00"
+      "last_ok": "2026-12-31T20:31:14.764168+00:00"
     }
   },
   "failed": {}
