@@ -5035,32 +5035,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Охват детей дополнительным образованием в ДНР достиг 75%",
+      "link": "https://tass.ru/obschestvo/28469275",
+      "category": "политика",
+      "posted_at": "2026-12-31T05:03:13.837684+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T04:31:16.025879+00:00"
+      "last_ok": "2026-12-31T05:02:56.853903+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T04:31:16.025888+00:00"
+      "last_ok": "2026-12-31T05:02:56.853917+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T04:31:16.025891+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T04:31:16.025894+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T04:31:16.025896+00:00"
+      "last_ok": "2026-12-31T05:02:56.853921+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T04:31:16.025898+00:00"
+      "last_ok": "2026-12-31T05:02:56.853923+00:00"
     }
   },
   "failed": {}
