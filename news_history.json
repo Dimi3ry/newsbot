@@ -5275,32 +5275,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин продлил запрет резидентам покупать без ЦБ доли в иностранных компаниях",
+      "link": "https://www.kommersant.ru/doc/9227646",
+      "category": "политика",
+      "posted_at": "2026-12-31T15:01:40.554725+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115546+00:00"
+      "last_ok": "2026-12-31T15:01:30.507001+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115558+00:00"
+      "last_ok": "2026-12-31T15:01:30.507013+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115561+00:00"
+      "last_ok": "2026-12-31T15:01:30.507016+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115563+00:00"
+      "last_ok": "2026-12-31T15:01:30.507018+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115566+00:00"
+      "last_ok": "2026-12-31T15:01:30.507020+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T14:31:10.115568+00:00"
+      "last_ok": "2026-12-31T15:01:30.507023+00:00"
     }
   },
   "failed": {}
