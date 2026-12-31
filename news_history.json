@@ -5095,32 +5095,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "ВСУ более 90 раз за сутки атаковали Белгородскую область, пять человек погибли",
+      "link": "https://www.interfax.ru/russia/1139929",
+      "category": "политика",
+      "posted_at": "2026-12-31T07:31:29.736289+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315271+00:00"
+      "last_ok": "2026-12-31T07:31:20.284273+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315285+00:00"
+      "last_ok": "2026-12-31T07:31:20.284286+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315288+00:00"
+      "last_ok": "2026-12-31T07:31:20.284290+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315291+00:00"
+      "last_ok": "2026-12-31T07:31:20.284292+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315292+00:00"
+      "last_ok": "2026-12-31T07:31:20.284294+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T07:01:23.315295+00:00"
+      "last_ok": "2026-12-31T07:31:20.284296+00:00"
     }
   },
   "failed": {}
