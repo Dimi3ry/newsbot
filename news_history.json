@@ -5203,32 +5203,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Правительство выделило 2,1 млрд руб. на выплаты жителям белгородского приграничья",
+      "link": "https://www.kommersant.ru/doc/9227611",
+      "category": "политика",
+      "posted_at": "2026-12-31T12:01:48.703602+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137189+00:00"
+      "last_ok": "2026-12-31T12:01:34.167043+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137202+00:00"
+      "last_ok": "2026-12-31T12:01:34.167056+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137205+00:00"
+      "last_ok": "2026-12-31T12:01:34.167059+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137208+00:00"
+      "last_ok": "2026-12-31T12:01:34.167062+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137211+00:00"
+      "last_ok": "2026-12-31T12:01:34.167063+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T11:31:16.137213+00:00"
+      "last_ok": "2026-12-31T12:01:34.167065+00:00"
     }
   },
   "failed": {}
