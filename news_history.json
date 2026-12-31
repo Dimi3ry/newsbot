@@ -5395,32 +5395,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин разрешил сотрудникам Центробанка работать за рубежом",
+      "link": "https://www.kommersant.ru/doc/9227669",
+      "category": "политика",
+      "posted_at": "2026-12-31T20:01:28.684297+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146506+00:00"
+      "last_ok": "2026-12-31T20:01:18.411737+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146520+00:00"
+      "last_ok": "2026-12-31T20:01:18.411749+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146523+00:00"
+      "last_ok": "2026-12-31T20:01:18.411752+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146525+00:00"
+      "last_ok": "2026-12-31T20:01:18.411755+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146527+00:00"
+      "last_ok": "2026-12-31T20:01:18.411757+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T19:31:19.146529+00:00"
+      "last_ok": "2026-12-31T20:01:18.411759+00:00"
     }
   },
   "failed": {}
