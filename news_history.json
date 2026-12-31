@@ -5179,32 +5179,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Сальдо без колебаний поддержал инициативу установки памятного знака в Хорлах",
+      "link": "https://tass.ru/obschestvo/28469773",
+      "category": "политика",
+      "posted_at": "2026-12-31T11:02:14.269512+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T10:31:11.777425+00:00"
+      "last_ok": "2026-12-31T11:02:04.933037+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T10:31:11.777440+00:00"
+      "last_ok": "2026-12-31T11:02:04.933053+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T10:31:11.777442+00:00"
+      "last_ok": "2026-12-31T11:02:04.933055+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T10:31:11.777444+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T10:31:11.777446+00:00"
+      "last_ok": "2026-12-31T11:02:04.933059+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T10:31:11.777447+00:00"
+      "last_ok": "2026-12-31T11:02:04.933061+00:00"
     }
   },
   "failed": {}
