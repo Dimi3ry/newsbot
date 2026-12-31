@@ -5119,32 +5119,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "ТАСС: Путин и Трамп в 2026 году суммарно общались более 10 часов",
+      "link": "https://tass.ru/politika/28469539",
+      "category": "политика",
+      "posted_at": "2026-12-31T08:31:20.817316+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210485+00:00"
+      "last_ok": "2026-12-31T08:31:12.301624+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210499+00:00"
+      "last_ok": "2026-12-31T08:31:12.301638+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210502+00:00"
+      "last_ok": "2026-12-31T08:31:12.301641+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210504+00:00"
+      "last_ok": "2026-12-31T08:31:12.301644+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210506+00:00"
+      "last_ok": "2026-12-31T08:31:12.301646+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T08:01:25.210507+00:00"
+      "last_ok": "2026-12-31T08:31:12.301648+00:00"
     }
   },
   "failed": {}
