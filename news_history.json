@@ -5251,32 +5251,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Суд дал шесть лет экс-главе района Дагестана, чей сын участвовал в теракте",
+      "link": "https://ria.ru/20261231/dagestan-2142721198.html",
+      "category": "общество",
+      "posted_at": "2026-12-31T14:01:32.390494+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T13:31:45.982250+00:00"
+      "last_ok": "2026-12-31T14:01:23.687554+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T13:31:45.982263+00:00"
+      "last_ok": "2026-12-31T14:01:23.687570+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T13:01:25.957434+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T14:01:23.687574+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T13:01:25.957437+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T14:01:23.687577+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T13:31:45.982267+00:00"
+      "last_ok": "2026-12-31T14:01:23.687580+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T13:31:45.982269+00:00"
+      "last_ok": "2026-12-31T14:01:23.687582+00:00"
     }
   },
   "failed": {}
