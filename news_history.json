@@ -5071,32 +5071,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Что случилось этой ночью: четверг, 31 декабря",
+      "link": "https://www.interfax.ru/world/1139917",
+      "category": "политика",
+      "posted_at": "2026-12-31T06:31:31.501411+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T06:02:56.066415+00:00"
+      "last_ok": "2026-12-31T06:31:14.581234+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T06:02:56.066428+00:00"
+      "last_ok": "2026-12-31T06:31:14.581248+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2026-12-31T05:31:50.576377+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T06:31:14.581251+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 3,
-      "last_ok": "2026-12-31T04:31:16.025894+00:00"
+      "fail_count": 0,
+      "last_ok": "2026-12-31T06:31:14.581253+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T06:02:56.066432+00:00"
+      "last_ok": "2026-12-31T06:31:14.581255+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T06:02:56.066434+00:00"
+      "last_ok": "2026-12-31T06:31:14.581257+00:00"
     }
   },
   "failed": {}
