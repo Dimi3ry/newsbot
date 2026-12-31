@@ -5215,32 +5215,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "После удара ВСУ по Льгову возбудили дело о теракте",
+      "link": "https://www.kommersant.ru/doc/9227620",
+      "category": "происшествия",
+      "posted_at": "2026-12-31T12:31:26.494085+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167043+00:00"
+      "last_ok": "2026-12-31T12:31:18.710356+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167056+00:00"
+      "last_ok": "2026-12-31T12:31:18.710368+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167059+00:00"
+      "last_ok": "2026-12-31T12:31:18.710371+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167062+00:00"
+      "last_ok": "2026-12-31T12:31:18.710373+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167063+00:00"
+      "last_ok": "2026-12-31T12:31:18.710376+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T12:01:34.167065+00:00"
+      "last_ok": "2026-12-31T12:31:18.710378+00:00"
     }
   },
   "failed": {}
