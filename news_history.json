@@ -5155,32 +5155,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Жертв, предварительно, среди заблокированных в красноярской пещере нет",
+      "link": "https://www.interfax.ru/russia/1139942",
+      "category": "происшествия",
+      "posted_at": "2026-12-31T10:01:35.459795+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:31:11.073083+00:00"
+      "last_ok": "2026-12-31T10:01:27.389750+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:31:11.073097+00:00"
+      "last_ok": "2026-12-31T10:01:27.389758+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:31:11.073100+00:00"
+      "last_ok": "2026-12-31T10:01:27.389761+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:31:11.073103+00:00"
+      "last_ok": "2026-12-31T10:01:27.389763+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T09:31:11.073104+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T09:31:11.073106+00:00"
+      "last_ok": "2026-12-31T10:01:27.389765+00:00"
     }
   },
   "failed": {}
