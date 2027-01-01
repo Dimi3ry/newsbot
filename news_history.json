@@ -5455,32 +5455,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Как в 2026 году двигался переговорный процесс между Россией и Украиной",
+      "link": "https://www.rbc.ru/politics/24/12/2026/6b2ca6b25a70d0b33201e7b0",
+      "category": "политика",
+      "posted_at": "2027-01-01T05:31:24.170709+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089293+00:00"
+      "last_ok": "2027-01-01T05:31:11.186326+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089308+00:00"
+      "last_ok": "2027-01-01T05:31:11.186342+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089311+00:00"
+      "last_ok": "2027-01-01T05:31:11.186345+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089314+00:00"
+      "last_ok": "2027-01-01T05:31:11.186347+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089316+00:00"
+      "last_ok": "2027-01-01T05:31:11.186350+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:01:23.089318+00:00"
+      "last_ok": "2027-01-01T05:31:11.186352+00:00"
     }
   },
   "failed": {}
