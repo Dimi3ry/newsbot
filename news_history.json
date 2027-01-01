@@ -5467,32 +5467,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "ЗАЭС в 2027 году ожидает лицензий на оставшиеся три энергоблока",
+      "link": "https://tass.ru/ekonomika/28470645",
+      "category": "общество",
+      "posted_at": "2027-01-01T06:01:27.163332+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186326+00:00"
+      "last_ok": "2027-01-01T06:01:17.645059+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186342+00:00"
+      "last_ok": "2027-01-01T06:01:17.645071+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186345+00:00"
+      "last_ok": "2027-01-01T06:01:17.645074+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186347+00:00"
+      "last_ok": "2027-01-01T06:01:17.645077+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186350+00:00"
+      "last_ok": "2027-01-01T06:01:17.645080+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T05:31:11.186352+00:00"
+      "last_ok": "2027-01-01T06:01:17.645082+00:00"
     }
   },
   "failed": {}
