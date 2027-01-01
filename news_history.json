@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "Интерфакс",
-      "title": "Автобус с 43 пассажирами попал в ДТП в Тюменской области, один человек погиб",
-      "link": "https://www.interfax.ru/russia/1136401",
-      "category": "происшествия",
-      "posted_at": "2026-12-18T05:01:31.597493+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "Интерфакс",
       "title": "В Москве осуждены лжебанкиры, заработавшие 15 млн руб. на финансовых операциях",
       "link": "https://www.interfax.ru/russia/1136403",
       "category": "общество",
@@ -5674,32 +5663,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Калининградской области ребенок получил травмы из-за взрыва петарды",
+      "link": "https://ria.ru/20270101/petarda-2142846741.html",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T16:01:30.739662+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255678+00:00"
+      "last_ok": "2027-01-01T16:01:19.337505+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255692+00:00"
+      "last_ok": "2027-01-01T16:01:19.337517+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255695+00:00"
+      "last_ok": "2027-01-01T16:01:19.337520+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255697+00:00"
+      "last_ok": "2027-01-01T16:01:19.337522+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255699+00:00"
+      "last_ok": "2027-01-01T16:01:19.337523+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T15:31:13.255701+00:00"
+      "last_ok": "2027-01-01T16:01:19.337524+00:00"
     }
   },
   "failed": {}
