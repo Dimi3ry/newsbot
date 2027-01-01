@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "В Москве осуждены лжебанкиры, заработавшие 15 млн руб. на финансовых операциях",
-      "link": "https://www.interfax.ru/russia/1136403",
-      "category": "общество",
-      "posted_at": "2026-12-18T05:31:11.396331+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "РБК",
       "title": "Ключевая ставка ЦБ, акции, облигации и рубль: дайджест инвестора",
       "link": "https://www.rbc.ru/quote/18/12/2026/6b242bce83776b32721268cc",
@@ -5675,32 +5664,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин разрешил сделки с акциями Россетей \"Центр\" и \"Центр и Приволжье\" фонда New Russian Generation",
+      "link": "https://www.interfax.ru/business/1140068",
+      "category": "политика",
+      "posted_at": "2027-01-01T16:31:27.424592+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337505+00:00"
+      "last_ok": "2027-01-01T16:31:16.192203+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337517+00:00"
+      "last_ok": "2027-01-01T16:31:16.192214+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337520+00:00"
+      "last_ok": "2027-01-01T16:31:16.192218+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337522+00:00"
+      "last_ok": "2027-01-01T16:31:16.192220+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337523+00:00"
+      "last_ok": "2027-01-01T16:31:16.192223+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:01:19.337524+00:00"
+      "last_ok": "2027-01-01T16:31:16.192225+00:00"
     }
   },
   "failed": {}
