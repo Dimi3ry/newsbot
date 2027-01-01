@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "РБК",
-      "title": "Ключевая ставка ЦБ, акции, облигации и рубль: дайджест инвестора",
-      "link": "https://www.rbc.ru/quote/18/12/2026/6b242bce83776b32721268cc",
-      "category": "экономика",
-      "posted_at": "2026-12-18T06:01:29.031147+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "РБК",
       "title": "Военная операция на Украине. Онлайн",
       "link": "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
       "category": "политика",
@@ -5676,32 +5665,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин разрешил сделки с пакетами акций двух «дочек» «Россетей»",
+      "link": "https://www.kommersant.ru/doc/9227835",
+      "category": "политика",
+      "posted_at": "2027-01-01T17:01:44.060447+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192203+00:00"
+      "last_ok": "2027-01-01T17:01:25.632723+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192214+00:00"
+      "last_ok": "2027-01-01T17:01:25.632734+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192218+00:00"
+      "last_ok": "2027-01-01T17:01:25.632737+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192220+00:00"
+      "last_ok": "2027-01-01T17:01:25.632740+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192223+00:00"
+      "last_ok": "2027-01-01T17:01:25.632742+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T16:31:16.192225+00:00"
+      "last_ok": "2027-01-01T17:01:25.632745+00:00"
     }
   },
   "failed": {}
