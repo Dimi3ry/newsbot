@@ -5479,32 +5479,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин в 2026 году подписал более тысячи указов и распоряжений",
+      "link": "https://ria.ru/20270101/putin-2142786758.html",
+      "category": "политика",
+      "posted_at": "2027-01-01T06:33:00.004580+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T06:01:17.645059+00:00"
+      "last_ok": "2027-01-01T06:32:49.444170+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T06:01:17.645071+00:00"
+      "last_ok": "2027-01-01T06:32:49.444183+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T06:01:17.645074+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T06:01:17.645077+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T06:01:17.645080+00:00"
+      "last_ok": "2027-01-01T06:32:49.444187+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T06:01:17.645082+00:00"
+      "last_ok": "2027-01-01T06:32:49.444188+00:00"
     }
   },
   "failed": {}
