@@ -5647,32 +5647,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин уточнил сроки выплаты страховых компенсаций добровольцам и их семьям",
+      "link": "https://ria.ru/20270101/putin-2142834229.html",
+      "category": "политика",
+      "posted_at": "2027-01-01T13:31:58.402411+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:01:20.071308+00:00"
+      "last_ok": "2027-01-01T13:31:38.638650+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:01:20.071320+00:00"
+      "last_ok": "2027-01-01T13:31:38.638663+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:01:20.071323+00:00"
+      "last_ok": "2027-01-01T13:31:38.638665+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T13:01:20.071325+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:01:20.071327+00:00"
+      "last_ok": "2027-01-01T13:31:38.638668+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:01:20.071329+00:00"
+      "last_ok": "2027-01-01T13:31:38.638670+00:00"
     }
   },
   "failed": {}
