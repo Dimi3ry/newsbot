@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "Житель Ставрополья получил 23 года заключения по делу о подготовке теракта",
-      "link": "https://www.interfax.ru/russia/1136449",
-      "category": "общество",
-      "posted_at": "2026-12-18T09:01:39.974236+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Коммерсантъ",
       "title": "Путин призвал западных политиков успокоиться и не провоцировать Россию",
       "link": "https://www.kommersant.ru/doc/9188269",
@@ -5682,32 +5671,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Более 1 тыс. иностранцев оказались в полиции по итогам рейда в центре Петербурга",
+      "link": "https://www.kommersant.ru/doc/9227846",
+      "category": "общество",
+      "posted_at": "2027-01-01T20:03:09.297223+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T19:31:40.784236+00:00"
+      "last_ok": "2027-01-01T20:02:59.838561+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T19:31:40.784249+00:00"
+      "last_ok": "2027-01-01T20:02:59.838573+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T19:31:40.784251+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
+      "fail_count": 2,
       "last_ok": "2027-01-01T19:01:21.601079+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T19:31:40.784254+00:00"
+      "last_ok": "2027-01-01T20:02:59.838577+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T19:31:40.784256+00:00"
+      "last_ok": "2027-01-01T20:02:59.838579+00:00"
     }
   },
   "failed": {}
