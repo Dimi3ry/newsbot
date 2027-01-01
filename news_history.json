@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РИА Новости",
-      "title": "В подконтрольном ВСУ Запорожье прогремел взрыв",
-      "link": "https://ria.ru/20261218/vzryv-2139393194.html",
-      "category": "происшествия",
-      "posted_at": "2026-12-18T08:01:32.555506+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Супруги из Владивостока осуждены за инсценировку почти 30 ДТП ради страховок",
       "link": "https://www.interfax.ru/russia/1136435",
@@ -5680,32 +5669,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Финляндия подключилась к системе НАТО по наблюдению за небом",
+      "link": "https://www.rbc.ru/rbcfreenews/6b3291260af2cec7a091b777",
+      "category": "политика",
+      "posted_at": "2027-01-01T19:01:39.062278+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:32:45.460868+00:00"
+      "last_ok": "2027-01-01T19:01:21.601065+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:32:45.460880+00:00"
+      "last_ok": "2027-01-01T19:01:21.601075+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T18:01:23.845651+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T19:01:21.601077+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T18:01:23.845653+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T19:01:21.601079+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:32:45.460884+00:00"
+      "last_ok": "2027-01-01T19:01:21.601080+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:32:45.460886+00:00"
+      "last_ok": "2027-01-01T19:01:21.601082+00:00"
     }
   },
   "failed": {}
