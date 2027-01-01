@@ -5419,32 +5419,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Иркутской области при использовании пиротехники в квартире погиб человек",
+      "link": "https://ria.ru/20270101/pozhar-2142778786.html",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T04:03:09.556331+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:31:14.764148+00:00"
+      "last_ok": "2027-01-01T04:02:58.723327+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:31:14.764161+00:00"
+      "last_ok": "2027-01-01T04:02:58.723338+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T20:31:14.764163+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2026-12-31T20:31:14.764165+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:31:14.764167+00:00"
+      "last_ok": "2027-01-01T04:02:58.723342+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2026-12-31T20:31:14.764168+00:00"
+      "last_ok": "2027-01-01T04:02:58.723343+00:00"
     }
   },
   "failed": {}
