@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РБК",
-      "title": "Военная операция на Украине. Онлайн",
-      "link": "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
-      "category": "политика",
-      "posted_at": "2026-12-18T06:31:20.928454+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Коммерсантъ",
       "title": "В Луганске при атаке ВСУ на маршрутку погибли три человека",
       "link": "https://www.kommersant.ru/doc/9188100",
@@ -5677,32 +5666,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РБК",
+      "title": "Во Льгове простились с погибшими при атаке ВСУ",
+      "link": "https://www.rbc.ru/rbcfreenews/6b36556b4c3d016aaf452e8e",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T17:31:32.381135+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632723+00:00"
+      "last_ok": "2027-01-01T17:31:16.165101+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632734+00:00"
+      "last_ok": "2027-01-01T17:31:16.165111+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632737+00:00"
+      "last_ok": "2027-01-01T17:31:16.165114+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632740+00:00"
+      "last_ok": "2027-01-01T17:31:16.165116+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632742+00:00"
+      "last_ok": "2027-01-01T17:31:16.165117+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T17:01:25.632745+00:00"
+      "last_ok": "2027-01-01T17:31:16.165119+00:00"
     }
   },
   "failed": {}
