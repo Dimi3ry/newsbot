@@ -5431,32 +5431,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Axios: главы МИД пяти стран соберутся на переговоры в Тегеране",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28470615",
+      "category": "политика",
+      "posted_at": "2027-01-01T04:32:44.251914+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:02:58.723327+00:00"
+      "last_ok": "2027-01-01T04:32:36.055175+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:02:58.723338+00:00"
+      "last_ok": "2027-01-01T04:32:36.055187+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
+      "fail_count": 2,
       "last_ok": "2026-12-31T20:31:14.764163+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
+      "fail_count": 2,
       "last_ok": "2026-12-31T20:31:14.764165+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:02:58.723342+00:00"
+      "last_ok": "2027-01-01T04:32:36.055190+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:02:58.723343+00:00"
+      "last_ok": "2027-01-01T04:32:36.055192+00:00"
     }
   },
   "failed": {}
