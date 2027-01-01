@@ -5635,32 +5635,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин подписал указ о праздновании 80-летия российского общества \"Знание\"",
+      "link": "https://ria.ru/20270101/putin-2142828746.html",
+      "category": "политика",
+      "posted_at": "2027-01-01T13:01:29.783947+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T12:31:55.616165+00:00"
+      "last_ok": "2027-01-01T13:01:20.071308+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T12:31:55.616179+00:00"
+      "last_ok": "2027-01-01T13:01:20.071320+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T12:01:21.396116+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T13:01:20.071323+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T12:01:21.396118+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T13:01:20.071325+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T12:31:55.616183+00:00"
+      "last_ok": "2027-01-01T13:01:20.071327+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T12:31:55.616185+00:00"
+      "last_ok": "2027-01-01T13:01:20.071329+00:00"
     }
   },
   "failed": {}
