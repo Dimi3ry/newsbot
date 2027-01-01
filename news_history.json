@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Коммерсантъ",
-      "title": "Путин призвал западных политиков успокоиться и не провоцировать Россию",
-      "link": "https://www.kommersant.ru/doc/9188269",
-      "category": "политика",
-      "posted_at": "2026-12-18T09:31:50.531215+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "РБК",
       "title": "Росреестр назвал, когда капитализация России превысит квадриллион рублей",
       "link": "https://www.rbc.ru/finances/11/09/2026/6aa299809a79473322967ee0",
@@ -5683,32 +5672,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "У берегов Камчатки произошло землетрясение",
+      "link": "https://ria.ru/20270101/kamchatka-2142862160.html",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T20:31:24.397595+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:02:59.838561+00:00"
+      "last_ok": "2027-01-01T20:31:14.812673+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:02:59.838573+00:00"
+      "last_ok": "2027-01-01T20:31:14.812685+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T19:31:40.784251+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T20:31:14.812689+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 2,
-      "last_ok": "2027-01-01T19:01:21.601079+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T20:31:14.812691+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:02:59.838577+00:00"
+      "last_ok": "2027-01-01T20:31:14.812693+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:02:59.838579+00:00"
+      "last_ok": "2027-01-01T20:31:14.812695+00:00"
     }
   },
   "failed": {}
