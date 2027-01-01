@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "РИА Новости",
-      "title": "Опрос показал, сколько россиян доверяют Путину",
-      "link": "https://ria.ru/20261218/putin-2139377815.html",
-      "category": "политика",
-      "posted_at": "2026-12-18T07:31:48.847943+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "РИА Новости",
       "title": "В подконтрольном ВСУ Запорожье прогремел взрыв",
       "link": "https://ria.ru/20261218/vzryv-2139393194.html",
       "category": "происшествия",
@@ -5679,32 +5668,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Что произошло за день: пятница, 1 января",
+      "link": "https://www.interfax.ru/russia/1140065",
+      "category": "общество",
+      "posted_at": "2027-01-01T18:32:56.204953+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:01:23.845633+00:00"
+      "last_ok": "2027-01-01T18:32:45.460868+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:01:23.845647+00:00"
+      "last_ok": "2027-01-01T18:32:45.460880+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T18:01:23.845651+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T18:01:23.845653+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:01:23.845655+00:00"
+      "last_ok": "2027-01-01T18:32:45.460884+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T18:01:23.845657+00:00"
+      "last_ok": "2027-01-01T18:32:45.460886+00:00"
     }
   },
   "failed": {}
