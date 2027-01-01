@@ -5611,32 +5611,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Запрет на «прославление Путина» салютами в Риге не сработал",
+      "link": "https://lenta.ru/news/2027/01/01/zapret-na-proslavlenie-putina-salyutami-v-rige-ne-srabotal/",
+      "category": "политика",
+      "posted_at": "2027-01-01T12:01:33.286199+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428148+00:00"
+      "last_ok": "2027-01-01T12:01:21.396101+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428157+00:00"
+      "last_ok": "2027-01-01T12:01:21.396112+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428159+00:00"
+      "last_ok": "2027-01-01T12:01:21.396116+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428161+00:00"
+      "last_ok": "2027-01-01T12:01:21.396118+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428163+00:00"
+      "last_ok": "2027-01-01T12:01:21.396121+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:31:11.428164+00:00"
+      "last_ok": "2027-01-01T12:01:21.396123+00:00"
     }
   },
   "failed": {}
