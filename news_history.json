@@ -5551,32 +5551,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Пожар на складе полиэтилена в Казани потушен",
+      "link": "https://www.interfax.ru/russia/1140034",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T09:31:20.367347+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T09:02:55.111699+00:00"
+      "last_ok": "2027-01-01T09:31:11.125564+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T09:02:55.111713+00:00"
+      "last_ok": "2027-01-01T09:31:11.125594+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T08:31:10.697181+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T09:31:11.125597+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T08:31:10.697184+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T09:31:11.125599+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T09:02:55.111717+00:00"
+      "last_ok": "2027-01-01T09:31:11.125601+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T09:02:55.111718+00:00"
+      "last_ok": "2027-01-01T09:31:11.125603+00:00"
     }
   },
   "failed": {}
