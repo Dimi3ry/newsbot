@@ -5575,32 +5575,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "В Дудинке восстановили теплоснабжение в 121 жилом доме",
+      "link": "https://www.kommersant.ru/doc/9227747",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T10:31:50.520943+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T10:01:22.444781+00:00"
+      "last_ok": "2027-01-01T10:31:39.052413+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T10:01:22.444793+00:00"
+      "last_ok": "2027-01-01T10:31:39.052424+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T10:01:22.444796+00:00"
+      "last_ok": "2027-01-01T10:31:39.052426+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-01T10:01:22.444797+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T10:01:22.444799+00:00"
+      "last_ok": "2027-01-01T10:31:39.052429+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T10:01:22.444800+00:00"
+      "last_ok": "2027-01-01T10:31:39.052431+00:00"
     }
   },
   "failed": {}
