@@ -5527,32 +5527,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Эстонии ввели запрет на покупку недвижимости гражданами РФ и Белоруссии",
+      "link": "https://tass.ru/nedvizhimost/28470785",
+      "category": "общество",
+      "posted_at": "2027-01-01T08:31:22.780985+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194906+00:00"
+      "last_ok": "2027-01-01T08:31:10.697164+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194917+00:00"
+      "last_ok": "2027-01-01T08:31:10.697178+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194921+00:00"
+      "last_ok": "2027-01-01T08:31:10.697181+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194923+00:00"
+      "last_ok": "2027-01-01T08:31:10.697184+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194926+00:00"
+      "last_ok": "2027-01-01T08:31:10.697186+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T08:01:19.194928+00:00"
+      "last_ok": "2027-01-01T08:31:10.697188+00:00"
     }
   },
   "failed": {}
