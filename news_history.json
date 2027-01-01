@@ -5503,32 +5503,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Володин напомнил о вступающих в силу с января законах",
+      "link": "https://www.kommersant.ru/doc/9227693",
+      "category": "политика",
+      "posted_at": "2027-01-01T07:31:19.960844+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547332+00:00"
+      "last_ok": "2027-01-01T07:31:09.841500+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547343+00:00"
+      "last_ok": "2027-01-01T07:31:09.841512+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547346+00:00"
+      "last_ok": "2027-01-01T07:31:09.841516+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547348+00:00"
+      "last_ok": "2027-01-01T07:31:09.841518+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547349+00:00"
+      "last_ok": "2027-01-01T07:31:09.841520+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T07:01:19.547351+00:00"
+      "last_ok": "2027-01-01T07:31:09.841522+00:00"
     }
   },
   "failed": {}
