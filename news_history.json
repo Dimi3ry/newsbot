@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "Интерфакс",
-      "title": "Более 20 землетрясений произошло на Камчатке за неделю",
-      "link": "https://www.interfax.ru/russia/1136392",
-      "category": "происшествия",
-      "posted_at": "2026-12-18T04:01:30.173238+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "Интерфакс",
       "title": "Рынок акций РФ открылся в утреннюю сессию снижением индексов МосБиржи и РТС на 0,1%",
       "link": "https://www.interfax.ru/russia/1136396",
       "category": "экономика",
@@ -5672,32 +5661,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин наградил замминистра культуры Вьетнама орденом Дружбы",
+      "link": "https://ria.ru/20270101/putin-2142844433.html",
+      "category": "политика",
+      "posted_at": "2027-01-01T15:01:33.758383+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144545+00:00"
+      "last_ok": "2027-01-01T15:01:24.250413+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144556+00:00"
+      "last_ok": "2027-01-01T15:01:24.250425+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144560+00:00"
+      "last_ok": "2027-01-01T15:01:24.250427+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144562+00:00"
+      "last_ok": "2027-01-01T15:01:24.250429+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144565+00:00"
+      "last_ok": "2027-01-01T15:01:24.250431+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T14:31:08.144567+00:00"
+      "last_ok": "2027-01-01T15:01:24.250433+00:00"
     }
   },
   "failed": {}
