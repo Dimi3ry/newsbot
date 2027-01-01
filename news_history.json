@@ -5443,32 +5443,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "В российском регионе из-за пиротехники погиб человек",
+      "link": "https://lenta.ru/news/2027/01/01/v-rossiyskom-regione-iz-za-pirotehniki-v-kvartire-pogib-chelovek/",
+      "category": "происшествия",
+      "posted_at": "2027-01-01T05:01:35.235356+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:32:36.055175+00:00"
+      "last_ok": "2027-01-01T05:01:23.089293+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:32:36.055187+00:00"
+      "last_ok": "2027-01-01T05:01:23.089308+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 2,
-      "last_ok": "2026-12-31T20:31:14.764163+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T05:01:23.089311+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 2,
-      "last_ok": "2026-12-31T20:31:14.764165+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T05:01:23.089314+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:32:36.055190+00:00"
+      "last_ok": "2027-01-01T05:01:23.089316+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T04:32:36.055192+00:00"
+      "last_ok": "2027-01-01T05:01:23.089318+00:00"
     }
   },
   "failed": {}
