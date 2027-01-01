@@ -5599,32 +5599,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Путин в день юбилея артиста Шакурова назвал его талантливым, многогранным актером",
+      "link": "https://www.interfax.ru/culture/1140047",
+      "category": "политика",
+      "posted_at": "2027-01-01T11:31:22.793087+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769405+00:00"
+      "last_ok": "2027-01-01T11:31:11.428148+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769415+00:00"
+      "last_ok": "2027-01-01T11:31:11.428157+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769417+00:00"
+      "last_ok": "2027-01-01T11:31:11.428159+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769419+00:00"
+      "last_ok": "2027-01-01T11:31:11.428161+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769421+00:00"
+      "last_ok": "2027-01-01T11:31:11.428163+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T11:01:21.769422+00:00"
+      "last_ok": "2027-01-01T11:31:11.428164+00:00"
     }
   },
   "failed": {}
