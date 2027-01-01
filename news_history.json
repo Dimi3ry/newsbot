@@ -5659,32 +5659,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Путин назначил Дмитрия Иванова замглавы Россотрудничества",
+      "link": "https://ria.ru/20270101/naznachenie-2142836027.html",
+      "category": "политика",
+      "posted_at": "2027-01-01T14:01:28.073249+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:31:38.638650+00:00"
+      "last_ok": "2027-01-01T14:01:19.048794+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:31:38.638663+00:00"
+      "last_ok": "2027-01-01T14:01:19.048805+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:31:38.638665+00:00"
+      "last_ok": "2027-01-01T14:01:19.048808+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-01T13:01:20.071325+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-01T14:01:19.048810+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:31:38.638668+00:00"
+      "last_ok": "2027-01-01T14:01:19.048812+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T13:31:38.638670+00:00"
+      "last_ok": "2027-01-01T14:01:19.048814+00:00"
     }
   },
   "failed": {}
