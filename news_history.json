@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "РБК",
-      "title": "Росреестр назвал, когда капитализация России превысит квадриллион рублей",
-      "link": "https://www.rbc.ru/finances/11/09/2026/6aa299809a79473322967ee0",
-      "category": "политика",
-      "posted_at": "2026-12-18T10:01:28.246613+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "РБК",
       "title": "Банк России сохранил ключевую ставку в 14% третий раз подряд",
       "link": "https://www.rbc.ru/politics/10/12/2026/6b1aacc7514928ea0af34e56",
       "category": "экономика",
@@ -5684,32 +5673,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Сальдо назвал уловкой Запада идею о вступлении Украины в ЕС",
+      "link": "https://tass.ru/politika/28471747",
+      "category": "политика",
+      "posted_at": "2027-01-02T04:01:31.656289+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812673+00:00"
+      "last_ok": "2027-01-02T04:01:20.410723+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812685+00:00"
+      "last_ok": "2027-01-02T04:01:20.410739+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812689+00:00"
+      "last_ok": "2027-01-02T04:01:20.410742+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812691+00:00"
+      "last_ok": "2027-01-02T04:01:20.410745+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812693+00:00"
+      "last_ok": "2027-01-02T04:01:20.410746+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-01T20:31:14.812695+00:00"
+      "last_ok": "2027-01-02T04:01:20.410748+00:00"
     }
   },
   "failed": {}
