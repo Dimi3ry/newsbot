@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Коммерсантъ",
-      "title": "Набиуллина допустила повышение ключевой ставки в 2027 году",
-      "link": "https://www.kommersant.ru/doc/9202825",
-      "category": "экономика",
-      "posted_at": "2026-12-18T13:31:14.811365+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Набиуллина предупредила о риске сохранения ставки весь 2027 год",
       "link": "https://www.interfax.ru/business/1137533",
@@ -5691,32 +5680,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Часть Курской области осталась без воды из-за атак ВСУ",
+      "link": "https://www.kommersant.ru/doc/9227905",
+      "category": "политика",
+      "posted_at": "2027-01-02T07:31:13.683417+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T07:02:46.960339+00:00"
+      "last_ok": "2027-01-02T07:31:06.066816+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T07:02:46.960352+00:00"
+      "last_ok": "2027-01-02T07:31:06.066830+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-02T06:31:07.651568+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-02T07:31:06.066833+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
-      "last_ok": "2027-01-02T06:31:07.651571+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-02T07:31:06.066836+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T07:02:46.960356+00:00"
+      "last_ok": "2027-01-02T07:31:06.066838+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T07:02:46.960357+00:00"
+      "last_ok": "2027-01-02T07:31:06.066840+00:00"
     }
   },
   "failed": {}
