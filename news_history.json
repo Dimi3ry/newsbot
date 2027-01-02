@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РБК",
-      "title": "Главный экономист «Эксперт РА» назвал сценарий роста ставки ЦБ до 16%",
-      "link": "https://www.rbc.ru/finances/18/12/2026/6b254b2df3e43ba3589fdd3d",
-      "category": "экономика",
-      "posted_at": "2026-12-18T19:01:28.766076+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "ДКП рискует сменить вектор монотонности. Заявление Банка России",
       "link": "https://www.interfax.ru/business/1137612",
@@ -5702,32 +5691,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Кабмин до 1 июня должен утвердить \"дорожную карту\" по сотрудничеству с Казахстаном в сфере ИИ",
+      "link": "https://www.interfax.ru/russia/1140191",
+      "category": "политика",
+      "posted_at": "2027-01-02T13:01:31.513342+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785474+00:00"
+      "last_ok": "2027-01-02T13:01:20.874109+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785488+00:00"
+      "last_ok": "2027-01-02T13:01:20.874121+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785492+00:00"
+      "last_ok": "2027-01-02T13:01:20.874125+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785494+00:00"
+      "last_ok": "2027-01-02T13:01:20.874128+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785497+00:00"
+      "last_ok": "2027-01-02T13:01:20.874130+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:31:07.785499+00:00"
+      "last_ok": "2027-01-02T13:01:20.874132+00:00"
     }
   },
   "failed": {}
