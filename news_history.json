@@ -2,17 +2,6 @@
   "items": [
     {
       "source": "РБК",
-      "title": "Банк России сохранил ключевую ставку в 14% третий раз подряд",
-      "link": "https://www.rbc.ru/politics/10/12/2026/6b1aacc7514928ea0af34e56",
-      "category": "экономика",
-      "posted_at": "2026-12-18T10:31:27.487770+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
-      "source": "РБК",
       "title": "ЦБ оценит целесообразность повышения ключевой ставки в ближайшее время",
       "link": "https://www.rbc.ru/rbcfreenews/6b250d92d8f010c1f4873aa4",
       "category": "экономика",
@@ -5685,32 +5674,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Правительство прогнозирует курс доллара на уровне 126,5 рубля к 2042 году",
+      "link": "https://tass.ru/ekonomika/28471821",
+      "category": "экономика",
+      "posted_at": "2027-01-02T04:31:20.927937+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410723+00:00"
+      "last_ok": "2027-01-02T04:31:08.957036+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410739+00:00"
+      "last_ok": "2027-01-02T04:31:08.957052+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410742+00:00"
+      "last_ok": "2027-01-02T04:31:08.957055+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410745+00:00"
+      "last_ok": "2027-01-02T04:31:08.957057+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410746+00:00"
+      "last_ok": "2027-01-02T04:31:08.957059+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:01:20.410748+00:00"
+      "last_ok": "2027-01-02T04:31:08.957061+00:00"
     }
   },
   "failed": {}
