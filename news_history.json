@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "Рубль в пятницу почти не изменился к юаню после заседания ЦБ РФ по ставке",
-      "link": "https://www.interfax.ru/business/1137595",
-      "category": "экономика",
-      "posted_at": "2026-12-18T17:31:41.485234+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Коммерсантъ",
       "title": "ЦБ ужесточил сигнал о своих будущих действиях",
       "link": "https://www.kommersant.ru/doc/9203070",
@@ -5699,32 +5688,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В ЛНР за сутки в результате атак погиб один человек и пятеро ранены",
+      "link": "https://www.interfax.ru/russia/1140172",
+      "category": "происшествия",
+      "posted_at": "2027-01-02T11:32:42.435060+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T11:01:20.973370+00:00"
+      "last_ok": "2027-01-02T11:32:35.013165+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T11:01:20.973383+00:00"
+      "last_ok": "2027-01-02T11:32:35.013178+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-02T11:01:20.973387+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 1,
+      "fail_count": 2,
       "last_ok": "2027-01-02T10:31:06.160990+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-02T11:01:20.973390+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T11:01:20.973392+00:00"
+      "last_ok": "2027-01-02T11:32:35.013182+00:00"
     }
   },
   "failed": {}
