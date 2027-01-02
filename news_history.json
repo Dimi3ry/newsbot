@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "Владимир Путин осмотрел коллекцию струнных инструментов Большого театра",
-      "link": "https://www.interfax.ru/russia/1137617",
-      "category": "политика",
-      "posted_at": "2026-12-18T20:13:26.026430+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Lenta.ru",
       "title": "Решение Путина увеличить штатную численность ВС России объяснили",
       "link": "https://lenta.ru/news/2026/12/18/reshenie-putina-uvelichit-shtatnuyu-chislennost-vs-rossii-ob-yasnili/",
@@ -5706,32 +5695,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Коммерсантъ",
+      "title": "Путин поручил утвердить к 1 июля план внедрения искусственного интеллекта",
+      "link": "https://www.kommersant.ru/doc/9228030",
+      "category": "политика",
+      "posted_at": "2027-01-02T15:01:38.846977+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052184+00:00"
+      "last_ok": "2027-01-02T15:01:28.011423+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052198+00:00"
+      "last_ok": "2027-01-02T15:01:28.011440+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052202+00:00"
+      "last_ok": "2027-01-02T15:01:28.011444+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052204+00:00"
+      "last_ok": "2027-01-02T15:01:28.011446+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052205+00:00"
+      "last_ok": "2027-01-02T15:01:28.011449+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:31:11.052207+00:00"
+      "last_ok": "2027-01-02T15:01:28.011451+00:00"
     }
   },
   "failed": {}
