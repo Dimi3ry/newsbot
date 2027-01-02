@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "Что произошло за день: пятница, 18 декабря",
-      "link": "https://www.interfax.ru/russia/1137598",
-      "category": "экономика",
-      "posted_at": "2026-12-18T18:32:05.311044+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "РБК",
       "title": "Главный экономист «Эксперт РА» назвал сценарий роста ставки ЦБ до 16%",
       "link": "https://www.rbc.ru/finances/18/12/2026/6b254b2df3e43ba3589fdd3d",
@@ -5701,32 +5690,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Минпромторгу до 1 марта поручено представить предложения по установке в машинах FM-приемников",
+      "link": "https://www.interfax.ru/russia/1140179",
+      "category": "политика",
+      "posted_at": "2027-01-02T12:31:16.409738+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:03:02.820883+00:00"
+      "last_ok": "2027-01-02T12:31:07.785474+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:03:02.820896+00:00"
+      "last_ok": "2027-01-02T12:31:07.785488+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 2,
-      "last_ok": "2027-01-02T11:01:20.973387+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-02T12:31:07.785492+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 3,
-      "last_ok": "2027-01-02T10:31:06.160990+00:00"
+      "fail_count": 0,
+      "last_ok": "2027-01-02T12:31:07.785494+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:03:02.820900+00:00"
+      "last_ok": "2027-01-02T12:31:07.785497+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T12:03:02.820902+00:00"
+      "last_ok": "2027-01-02T12:31:07.785499+00:00"
     }
   },
   "failed": {}
