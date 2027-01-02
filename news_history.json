@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РБК",
-      "title": "Путин пошутил, что лучшие в мире скрипки Страдивари — «секонд-хенд»",
-      "link": "https://www.rbc.ru/politics/18/12/2026/6b2565cacedf230b1f159bf5",
-      "category": "политика",
-      "posted_at": "2026-12-18T20:12:13.580647+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Владимир Путин осмотрел коллекцию струнных инструментов Большого театра",
       "link": "https://www.interfax.ru/russia/1137617",
@@ -5705,32 +5694,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "В Белгородской области при взрыве FPV‑дрона ранен 11-летний мальчик",
+      "link": "https://www.interfax.ru/russia/1140209",
+      "category": "происшествия",
+      "posted_at": "2027-01-02T14:31:21.000024+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171414+00:00"
+      "last_ok": "2027-01-02T14:31:11.052184+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171424+00:00"
+      "last_ok": "2027-01-02T14:31:11.052198+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171427+00:00"
+      "last_ok": "2027-01-02T14:31:11.052202+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171429+00:00"
+      "last_ok": "2027-01-02T14:31:11.052204+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171431+00:00"
+      "last_ok": "2027-01-02T14:31:11.052205+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T14:01:19.171433+00:00"
+      "last_ok": "2027-01-02T14:31:11.052207+00:00"
     }
   },
   "failed": {}
