@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Коммерсантъ",
-      "title": "Набиуллина рассказала о перспективах понижения ключевой ставки",
-      "link": "https://www.kommersant.ru/doc/9202911",
-      "category": "экономика",
-      "posted_at": "2026-12-18T14:31:18.423970+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "РИА Новости",
       "title": "В ЛНР экс-сотрудника таможни приговорили к 16 годам колонии за госизмену",
       "link": "https://ria.ru/20261218/lnr-2139588660.html",
@@ -5693,32 +5682,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В России в 2026 году произошло почти 5 тыс. пожаров из-за электрообогревателей",
+      "link": "https://tass.ru/proisshestviya/28472211",
+      "category": "происшествия",
+      "posted_at": "2027-01-02T08:31:15.023213+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962364+00:00"
+      "last_ok": "2027-01-02T08:31:06.828840+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962377+00:00"
+      "last_ok": "2027-01-02T08:31:06.828857+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962380+00:00"
+      "last_ok": "2027-01-02T08:31:06.828860+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962382+00:00"
+      "last_ok": "2027-01-02T08:31:06.828862+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962383+00:00"
+      "last_ok": "2027-01-02T08:31:06.828864+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:01:18.962385+00:00"
+      "last_ok": "2027-01-02T08:31:06.828865+00:00"
     }
   },
   "failed": {}
