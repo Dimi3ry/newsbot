@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Интерфакс",
-      "title": "ДКП рискует сменить вектор монотонности. Заявление Банка России",
-      "link": "https://www.interfax.ru/business/1137612",
-      "category": "экономика",
-      "posted_at": "2026-12-18T19:31:28.854507+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Коммерсантъ",
       "title": "Банк России и ФНС создадут механизм выявления теневых доходов бизнеса",
       "link": "https://www.kommersant.ru/doc/9203090",
@@ -5703,32 +5692,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "РИА Новости",
+      "title": "В Татарстане две женщины погибли во время пожара в жилом доме",
+      "link": "https://ria.ru/20270102/tatarstan-2142991379.html",
+      "category": "происшествия",
+      "posted_at": "2027-01-02T13:31:25.498526+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874109+00:00"
+      "last_ok": "2027-01-02T13:31:10.951448+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874121+00:00"
+      "last_ok": "2027-01-02T13:31:10.951464+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874125+00:00"
+      "last_ok": "2027-01-02T13:31:10.951467+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874128+00:00"
+      "last_ok": "2027-01-02T13:31:10.951470+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874130+00:00"
+      "last_ok": "2027-01-02T13:31:10.951472+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T13:01:20.874132+00:00"
+      "last_ok": "2027-01-02T13:31:10.951475+00:00"
     }
   },
   "failed": {}
