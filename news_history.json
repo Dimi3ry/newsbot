@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Коммерсантъ",
-      "title": "Жесткие заявления главы ЦБ обвалили индекс Московской биржи",
-      "link": "https://www.kommersant.ru/doc/9203043",
-      "category": "экономика",
-      "posted_at": "2026-12-18T17:01:34.576852+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Рубль в пятницу почти не изменился к юаню после заседания ЦБ РФ по ставке",
       "link": "https://www.interfax.ru/business/1137595",
@@ -5698,32 +5687,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В Госдуме рассказали о проблеме зимних лесных пожаров",
+      "link": "https://tass.ru/obschestvo/28472409",
+      "category": "политика",
+      "posted_at": "2027-01-02T11:01:31.401058+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:31:06.160965+00:00"
+      "last_ok": "2027-01-02T11:01:20.973370+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:31:06.160983+00:00"
+      "last_ok": "2027-01-02T11:01:20.973383+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:31:06.160987+00:00"
+      "last_ok": "2027-01-02T11:01:20.973387+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-02T10:31:06.160990+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:31:06.160992+00:00"
+      "last_ok": "2027-01-02T11:01:20.973390+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:31:06.160994+00:00"
+      "last_ok": "2027-01-02T11:01:20.973392+00:00"
     }
   },
   "failed": {}
