@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "Коммерсантъ",
-      "title": "Набиуллина объяснила сохранение ключевой ставки на уровне 14% // Набиуллина: ЦБ решил сохранить ключевую ставку из-за ускорения инфляции",
-      "link": "https://www.kommersant.ru/doc/9202800",
-      "category": "экономика",
-      "posted_at": "2026-12-18T12:31:18.460387+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Банк России, скорее всего, повысит прогноз по ключевой ставке на 2027 год",
       "link": "https://www.interfax.ru/business/1137528",
@@ -5689,32 +5678,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Интерфакс",
+      "title": "Более 20 беспилотников уничтожены в Тульской области",
+      "link": "https://www.interfax.ru/russia/1140119",
+      "category": "политика",
+      "posted_at": "2027-01-02T06:31:17.038300+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159658+00:00"
+      "last_ok": "2027-01-02T06:31:07.651550+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159673+00:00"
+      "last_ok": "2027-01-02T06:31:07.651565+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159676+00:00"
+      "last_ok": "2027-01-02T06:31:07.651568+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159679+00:00"
+      "last_ok": "2027-01-02T06:31:07.651571+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159681+00:00"
+      "last_ok": "2027-01-02T06:31:07.651573+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T06:01:14.159683+00:00"
+      "last_ok": "2027-01-02T06:31:07.651575+00:00"
     }
   },
   "failed": {}
