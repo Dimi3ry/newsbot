@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РБК",
-      "title": "ЦБ оценит целесообразность повышения ключевой ставки в ближайшее время",
-      "link": "https://www.rbc.ru/rbcfreenews/6b250d92d8f010c1f4873aa4",
-      "category": "экономика",
-      "posted_at": "2026-12-18T11:01:26.383312+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "ЦБ прогнозирует возвращение инфляции в России к целевым 4% в 2027 году",
       "link": "https://www.interfax.ru/business/1137489",
@@ -5686,32 +5675,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "В РФ сохранили 20-минутный норматив прибытия скорой на экстренный вызов",
+      "link": "https://tass.ru/obschestvo/28471841",
+      "category": "общество",
+      "posted_at": "2027-01-02T05:02:53.445198+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:31:08.957036+00:00"
+      "last_ok": "2027-01-02T05:02:42.829888+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:31:08.957052+00:00"
+      "last_ok": "2027-01-02T05:02:42.829901+00:00"
     },
     "https://lenta.ru/rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-02T04:31:08.957055+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
-      "fail_count": 0,
+      "fail_count": 1,
       "last_ok": "2027-01-02T04:31:08.957057+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:31:08.957059+00:00"
+      "last_ok": "2027-01-02T05:02:42.829905+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T04:31:08.957061+00:00"
+      "last_ok": "2027-01-02T05:02:42.829906+00:00"
     }
   },
   "failed": {}
