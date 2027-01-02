@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РБК",
-      "title": "«Таблетки оптимизма»: сигнал ЦБ, курс рубля и стратегии для инвестиций",
-      "link": "https://www.rbc.ru/radio/18/12/2026/6b255f1d04586a377161793f",
-      "category": "экономика",
-      "posted_at": "2026-12-18T16:31:38.895438+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Коммерсантъ",
       "title": "Жесткие заявления главы ЦБ обвалили индекс Московской биржи",
       "link": "https://www.kommersant.ru/doc/9203043",
@@ -5697,32 +5686,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "ТАСС",
+      "title": "Арагчи: Иран будет наносить удары по базам США в целях самообороны",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28472597",
+      "category": "политика",
+      "posted_at": "2027-01-02T10:31:15.429745+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858600+00:00"
+      "last_ok": "2027-01-02T10:31:06.160965+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858610+00:00"
+      "last_ok": "2027-01-02T10:31:06.160983+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858612+00:00"
+      "last_ok": "2027-01-02T10:31:06.160987+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858613+00:00"
+      "last_ok": "2027-01-02T10:31:06.160990+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858614+00:00"
+      "last_ok": "2027-01-02T10:31:06.160992+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T10:01:20.858616+00:00"
+      "last_ok": "2027-01-02T10:31:06.160994+00:00"
     }
   },
   "failed": {}
