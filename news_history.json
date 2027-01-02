@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "source": "РИА Новости",
-      "title": "В ЛНР экс-сотрудника таможни приговорили к 16 годам колонии за госизмену",
-      "link": "https://ria.ru/20261218/lnr-2139588660.html",
-      "category": "общество",
-      "posted_at": "2026-12-18T15:01:36.720346+00:00",
-      "published_to": [
-        "telegram",
-        "vk"
-      ]
-    },
-    {
       "source": "Интерфакс",
       "title": "Лидеры СНГ 21 декабря проведут в Петербурге традиционную неформальную встречу",
       "link": "https://www.interfax.ru/russia/1137583",
@@ -5694,32 +5683,44 @@
         "vk"
       ],
       "attempts": {}
+    },
+    {
+      "source": "Lenta.ru",
+      "title": "Семеро детей стали жертвами сильного пожара в российском регионе",
+      "link": "https://lenta.ru/news/2027/01/02/semero-detey-stali-zhertvami-krupnogo-pozhara-v-rossiyskom-regione/",
+      "category": "происшествия",
+      "posted_at": "2027-01-02T09:01:33.772832+00:00",
+      "published_to": [
+        "telegram",
+        "vk"
+      ],
+      "attempts": {}
     }
   ],
   "feed_health": {
     "https://ria.ru/export/rss2/archive/index.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828840+00:00"
+      "last_ok": "2027-01-02T09:01:21.200995+00:00"
     },
     "https://tass.ru/rss/v2.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828857+00:00"
+      "last_ok": "2027-01-02T09:01:21.201011+00:00"
     },
     "https://lenta.ru/rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828860+00:00"
+      "last_ok": "2027-01-02T09:01:21.201014+00:00"
     },
     "https://rssexport.rbc.ru/rbcnews/news/30/full.rss": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828862+00:00"
+      "last_ok": "2027-01-02T09:01:21.201017+00:00"
     },
     "https://www.kommersant.ru/RSS/news.xml": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828864+00:00"
+      "last_ok": "2027-01-02T09:01:21.201019+00:00"
     },
     "https://www.interfax.ru/rss.asp": {
       "fail_count": 0,
-      "last_ok": "2027-01-02T08:31:06.828865+00:00"
+      "last_ok": "2027-01-02T09:01:21.201021+00:00"
     }
   },
   "failed": {}
